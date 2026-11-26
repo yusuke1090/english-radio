@@ -1,332 +1,232 @@
-title: Flatmates: The Inspection (Sitcom)
+title: Thanksgiving in Croydon (Sitcom)
 date: 2026-11-14
-description: A radio sitcom. Three flatmates in London – an Italian chef, a Brazilian nurse and a French PhD student – have 14 hours to hide a cat, a broken washing machine and a boyfriend before the landlady arrives.
-voice: MARCO = it-IT-GiuseppeMultilingualNeural
-voice: BIA = pt-BR-ThalitaMultilingualNeural
-voice: CHLOE = fr-FR-VivienneMultilingualNeural
-voice: OLLIE = en-GB-ThomasNeural +6% +5Hz
-voice: PEMBERTON = en-CA-ClaraNeural -6% -4Hz
+description: A radio sitcom. Kelly from Wisconsin is cooking her first Thanksgiving dinner in London, for her British in-laws. The oven is too small, there's no canned pumpkin anywhere, her brother has brought American football, and her mother-in-law has brought a Christmas pudding.
+voice: KELLY = en-US-EmmaNeural
+voice: TOM = en-GB-ThomasNeural +4% +3Hz
+voice: PAMELA = en-GB-LibbyNeural -6% -5Hz
+voice: GEOFFREY = en-GB-RyanNeural -10% -8Hz
+voice: CHUCK = en-US-RogerNeural +4%
+voice: DORIS = en-GB-SoniaNeural -8% -6Hz
+wordsbgm: americana
 
-# Theme
-[music comedy.131 14]
+# Opening
+[music sitcom 12]
 
-# Scene 1: Thursday, 8 p.m.
-[amb sizzle 0.5]
-[bgm comedy.132 0.1]
-MARCO (happy): Okay, everybody! Dinner is served! Tonight, from my grandmother's kitchen in Naples, a very simple, very beautiful pasta. Garlic, olive oil, a little chilli. Nothing else. In Italy, we say, the fewer the [[ingredients|ingredient]], the more you can taste the love.
-CHLOE (dry): Marco, you say this every night. Last night you said it about toast.
-MARCO: The toast had love in it, Chloé. You didn't taste it because you are a cold French woman with no heart.
-CHLOE: I have a heart. I keep it in the fridge, next to my cheese, so nobody steals it.
-BIA (cheerful): Ah, it smells amazing! Marco, you're a genius. Can I have a bit extra? I didn't eat lunch. Twelve-hour shift. Three patients threw up on me.
-MARCO: Of course, Bia. For a nurse, always extra. Sit. Eat.
-CHLOE: By the way, there's a letter for all of us. It was on the mat. It looks official.
-BIA: Official? Like, government official? Is it about my visa?
-CHLOE: No. Worse. It's from Mrs Pemberton.
-[pause 0.5]
-MARCO (scared): The landlady?
-CHLOE (dry): The landlady.
-[sfx swoosh]
-CHLOE (serious): "Dear [[tenants|tenant]]. This is to inform you that I will be [[carrying out|carry out]] an inspection of the [[property]] tomorrow, Friday, at ten o'clock in the morning. I will be checking all rooms and all appliances. Kind regards, Mrs E. Pemberton."
-BIA: Tomorrow? But that's... that's fourteen hours from now!
-MARCO: She can't do that! Is that legal?
-CHLOE: She gave us notice. It's in the [[contract]]. Twenty-four hours.
-MARCO: This is not twenty-four hours! This is fourteen!
-CHLOE: She dated the letter yesterday. Somebody left it under a pizza box.
-MARCO: ...Okay. That was me. But that's not the point.
-[amb off]
-[bgm off]
-
-# Scene 2: The Confessions
-[bgm mystery.133 0.12]
-CHLOE: Okay. Everybody calm down. It's an inspection. She walks around, she looks at the walls, she checks we haven't painted anything purple, she leaves. Nobody has anything to hide. Right?
-[pause 1.0]
-CHLOE: ...Right?
-MARCO (nervous): Well...
-BIA (nervous): Um...
-CHLOE: Oh no. What did you do? Marco, you first.
-MARCO: It's nothing. It's a very small thing. A tiny thing. The washing machine is... how do you say... a little bit broken.
-CHLOE: How broken?
-MARCO: It doesn't turn on. And there's a smell. And a little bit of water on the floor. And a little bit of smoke, sometimes, when you touch it.
-CHLOE: Marco! What did you do to it?
-MARCO: I washed my chef's jackets! As normal! But I forgot that in the pocket, there was... a bag of flour.
-CHLOE: A bag of flour.
-MARCO: A large bag. Two kilos. For the pizza. And the water, and the flour, and the heat... it became bread. There is a loaf of bread inside the washing machine. A very big loaf. It has destroyed the machine from the inside.
-CHLOE (dry): You baked a loaf of bread in our washing machine.
-MARCO (proud): Honestly? It's not my worst bread.
-CHLOE: Okay. Okay. A broken washing machine. That's bad, but we can [[deal with]] it. Bia?
-BIA: Mine's not bad! Mine's actually really nice.
-CHLOE: What is it?
-BIA: Promise you won't be angry.
-CHLOE: I promise nothing. I'm French.
-BIA: Okay. So. You know how the contract says "no pets"?
-CHLOE: Bia.
-BIA: And you know that noise you've been hearing at night? That you said was the pipes?
-CHLOE: Bia, no.
-BIA (excited): Meet Paçoca!
-[pause 0.5]
-MARCO: That's a cat.
-BIA: She's a cat! She's a beautiful, beautiful cat! I found her three months ago, in the rain, behind the hospital. She was so thin, and so sad, and she followed me all the way to the bus stop, and I couldn't leave her! She's been living in my wardrobe!
-CHLOE: For three months?
-BIA: She has a little bed! And a little box! And she's very quiet! Mostly!
-MARCO: Why is she called Paçoca?
-BIA: It's a Brazilian sweet, made of peanuts. She's the same colour. Look at her! Look at her little face!
-MARCO (warm): Oh... she is very beautiful. Ciao, bella. Ciao, Paçoca.
-CHLOE: Marco, don't fall in love with the [[illegal]] cat.
-MARCO: Too late.
-CHLOE: Okay. A broken washing machine, which is full of bread. And a cat, which is not allowed. This is a disaster. But it is a disaster that we can [[sort out|sort out]]. Is that everything?
-MARCO: What about you, Chloé?
-CHLOE: What about me?
-BIA: You've gone a bit red.
-CHLOE: I have not gone red. I'm French. We don't go red. We go pale and then we leave the country.
-[sfx knock]
-OLLIE (cheerful): Chlo? Babe? Is it safe to come out? I'm starving, and I can smell garlic.
-[pause 1.0]
-MARCO: ...Who is that?
-BIA: Is there a man in your room?
-CHLOE (dry): That is Ollie.
-MARCO: Who is Ollie?
-CHLOE: Ollie is my boyfriend.
-BIA: Since when?
-CHLOE: Since June.
-MARCO: And how long has Ollie been in your room?
-CHLOE: ...Since July.
-BIA (shout): He lives here?!
-OLLIE: Hi! Hi, everyone. I'm Ollie. Lovely to finally meet you properly. I've heard you a lot. Through the wall. Marco, you sing in the shower. It's gorgeous, mate. Really.
-MARCO: You have been living in our flat for four months, and we never saw you?
-OLLIE: I'm very quiet. And I go out when you're at work. And I come in when you're asleep. It's like being a ninja, but for rent.
-CHLOE: His [[landlord]] put the rent up by four hundred pounds a month. He couldn't [[afford]] it. He had nowhere to go. What was [[I supposed|I suppose]] to do?
-MARCO: Ask us?
-CHLOE: You would have said no.
-BIA: I would have said yes! I literally have a cat in my wardrobe!
-[bgm off]
-
-# Scene 3: The Plan
-[bgm comedy.134 0.12]
-CHLOE: Okay. Let's think about this logically. We have one broken washing machine full of bread. One illegal cat. And one illegal boyfriend.
-OLLIE: I prefer "undocumented boyfriend".
-CHLOE: Quiet, Ollie. The inspection is at ten. If Mrs Pemberton finds any of this, she will throw us out. All of us. And do you know how hard it is to find a flat in London? Do you know how much the rent is?
-BIA: Last time I looked for a flat, I saw a place in Zone 4 where the shower was in the kitchen. Next to the oven. They called it "open-plan living".
-MARCO: I saw one where the bed was above the toilet. Like a bunk bed. With a toilet.
-OLLIE: I saw one that was actually a boat. Not a houseboat. Just a boat.
-CHLOE: Exactly. So we need a plan. Marco, what about the washing machine?
-MARCO: I will fix it. Tonight. I am very good with my hands.
-CHLOE: You're a chef.
-MARCO: Exactly. Very good with my hands. I will take out the bread, and I will clean everything, and in the morning, the machine will be like new.
-CHLOE: And if you can't fix it?
-MARCO: Then I will push it into my room and put a tablecloth on it, and say it's a table.
-CHLOE: Fine. Bia, the cat.
-BIA: She can stay in my wardrobe. She's very good at hiding. She hides from me all the time.
-CHLOE: What if she makes a noise?
-BIA: Then you all cough. Loudly. At the same time.
-CHLOE: That's a terrible plan.
-BIA: Do you have a better one?
-CHLOE: No. Okay. Coughing. And Ollie...
-OLLIE: I'll go to my mate Dev's for the morning. Easy. He's got a sofa. Well, he's got half a sofa. The other half is a dog.
-CHLOE: Perfect. Then everybody knows what to do. We'll be fine. It's just an inspection. What could possibly go wrong?
-[bgm off]
-[music comedy.135 8]
-
-# Scene 3 and a Half: 1 a.m.
-[amb night 0.4]
-[bgm lofi.143 0.1]
-MARCO (tired): Okay. The bread is moving. Pull, Ollie. Pull!
-OLLIE: I'm pulling! It's stuck! It's like it's grown roots!
-MARCO: It's sourdough. It's very strong.
-[sfx slam 0.5]
-OLLIE: Whoa! It's out! Marco, it's [[enormous]]! It's the size of a car tyre!
-MARCO (proud): Look at that crust. Look at the colour. If this was in a bakery in Naples, people would queue for it.
-OLLIE: It smells like fabric softener.
-MARCO: A little bit. Yes. Lavender sourdough. Very modern.
-[pause 0.8]
-OLLIE: Hey, Marco. Thanks for not being angry. About me. Living here.
-MARCO: I was angry for maybe ten minutes. Then I thought, this guy has been living in a small room for four months, coming in and out like a ghost, never using the kitchen, so we don't notice. That's not a [[criminal]]. That's a sad man.
-OLLIE: It's been a bit sad, [[to be honest]]. I've eaten a lot of cold beans.
-MARCO: Cold beans! In my flat! While I'm cooking pasta for three every night! Tomorrow, you eat with us. All of us. Properly.
-[bgm off]
-[bgm piano.144 0.1]
-BIA: Can't sleep?
-CHLOE: No. You?
-BIA: Paçoca keeps walking on my face. Chloé, can I ask you something? Why didn't you tell us about Ollie?
-CHLOE: Because I was [[embarrassed]]. In Paris, I had a nice apartment. Small, but nice. Here, I'm twenty-nine, I'm doing a PhD, and I share a flat with three people and a secret cat, and my boyfriend lives in my wardrobe.
-BIA: Technically, the cat lives in my wardrobe. Ollie lives in your room.
-CHLOE: You know what I mean. London is so [[expensive]]. Everybody I know is struggling to [[make ends meet]]. The [[cost of living]] is crazy. There's a [[housing shortage]], so landlords can ask for anything they want. Ollie's old landlord put the rent up four hundred pounds, just because he could. And there's nothing you can do.
-BIA: In São Paulo, it's the same. Everybody lives with their family until they're thirty. My cousin is thirty-four and he still sleeps in a bunk bed. Under his brother.
-CHLOE: That's horrible.
-BIA: He likes it. He says it's "[[affordable housing]]".
-CHLOE: Ha. Okay. Bia? Thank you. For not being angry.
-BIA: Chloé. I have a cat in my wardrobe. I'm not in a position to be angry with anybody.
-[amb off]
-[bgm off]
-
-# Scene 4: Friday, 9:55 a.m.
-[bgm sports.136 0.1]
-CHLOE (nervous): Okay. Five minutes. Status report. Marco?
-MARCO (tired): I was up all night. I removed the bread. It came out in one piece. It's like a big round pillow. I put it in the garden.
-CHLOE: And the machine?
-MARCO: The machine is clean. The machine is beautiful. The machine does not work.
-CHLOE: So, tablecloth?
-MARCO: Tablecloth. And I put some flowers on it. And a candle. It's a very romantic washing machine now.
-CHLOE: Bia?
-BIA: Paçoca is in the wardrobe. She's got food, she's got water, she's got her favourite toy, which is a sock. She's very calm.
-CHLOE: Good. And Ollie is at Dev's?
-OLLIE: Ollie is... about to go to Dev's.
-CHLOE (shout): Ollie! Why are you still here?!
-OLLIE: Dev just texted. His dog ate his keys. He's locked out. I've got nowhere to go!
-CHLOE: Go to a café!
-OLLIE: I've got no money! That's literally why I live in your room!
-[sfx doorbell]
-[pause 1.0]
-BIA (whisper): She's here. She's early.
-MARCO (whisper): She's not early, it's ten o'clock. She's English. She's exactly on time.
-CHLOE (whisper): Ollie, hide! Anywhere!
-OLLIE (whisper): Where?
-CHLOE (whisper): I don't know! Be a ninja!
-[bgm off]
-
-# Scene 5: The Inspection
-[bgm mystery.137 0.1]
-PEMBERTON: Good morning. Mrs Pemberton. You're expecting me, I believe.
-CHLOE (cheerful): Mrs Pemberton! What a lovely surprise! I mean, not a surprise. We're expecting you. Please, come in. Would you like a cup of tea?
-PEMBERTON: No, thank you. I won't be long. I simply want to check that my property is in good condition. Shoes off, please.
-MARCO: Of course, of course. Welcome, Mrs Pemberton. You look very elegant today. That's a beautiful coat.
-PEMBERTON: Flattery won't help you, young man. I've owned this house for forty-one years. I've seen everything. Students. Musicians. A man who kept bees in the bathroom. Let's start in the kitchen.
-[sfx steps]
-PEMBERTON: Hmm. Clean. Surprisingly clean. Somebody's been cooking garlic.
-MARCO: That's me, signora. I'm a chef. Can I offer you something? A little biscotti? I made them this morning.
-PEMBERTON: At what time?
-MARCO: At... five o'clock. I couldn't sleep.
-PEMBERTON: I see. And what is this?
-[pause 0.8]
-MARCO: That... is a table.
-PEMBERTON: It has a door.
-MARCO: It's a very modern table. Italian design. From Milan. Inside, you can keep... things.
-PEMBERTON: Young man, I bought that washing machine in two thousand and eleven. I'd know it anywhere. Why is it wearing a tablecloth?
-MARCO (nervous): Because... it was cold?
-PEMBERTON: Remove the tablecloth.
-[sfx swoosh]
-PEMBERTON (dry): And why does my washing machine smell like a bakery?
-MARCO: ...That is a very long story, signora.
-PEMBERTON: I have time. But first, the bedrooms.
-[bgm off]
-[bgm comedy.138 0.1]
-BIA (nervous): Oh, my room is very boring. Very, very boring. Nothing to see in there. Just a bed. And a wardrobe. A normal wardrobe. With clothes in it. Only clothes.
-PEMBERTON: I'll be the judge of that.
-[pause 1.0]
-PEMBERTON: Hmm. Tidy. A little too much pink, but tidy. What's that noise?
-BIA: What noise?
-[pause 0.6]
-PEMBERTON: That noise. A sort of... meow.
-BIA (loud): Cough! Cough cough!
-MARCO (loud): Cough! Cough!
-CHLOE (loud): Cough!
-PEMBERTON: Are you all unwell?
-BIA: It's... flu season. Very bad this year. I'm a nurse, I know these things. You should probably leave, actually. For your health.
-PEMBERTON: It's coming from the wardrobe.
-BIA: No, it isn't.
-PEMBERTON: Open the wardrobe, please.
-BIA (sad): ...Okay.
-[pause 1.0]
-PEMBERTON: That is a cat.
-BIA: She's a very small cat. She's mostly fur. If you took away the fur, she'd be practically nothing.
-PEMBERTON: Young lady, I believe your contract says, quite clearly, "no pets".
-BIA: I know. I'm so sorry. I found her in the rain. I couldn't leave her.
-PEMBERTON: Let me see her. Come here, puss. Come here.
-[pause 1.5]
-PEMBERTON (quiet): ...Oh. Oh, my goodness.
-[bgm off]
-
-# Scene 6: Mr Biscuit
-[bgm piano.139 0.12]
-PEMBERTON (quiet): Where did you find her?
-BIA: Behind the hospital. On Kingsley Road. Three months ago.
-PEMBERTON: Three months ago. In August. In the rain.
-BIA: Yes. How did you know?
-PEMBERTON (sad): Because she's mine.
-[pause 1.0]
-MARCO: She's... yours?
-PEMBERTON: My cat. Mr Biscuit. She disappeared on the fourteenth of August. I live on Kingsley Road, you see. Number forty-two. I put up posters on every lamppost from here to the river. I phoned every vet in south London. I thought she'd been hit by a car. I cried for a week. My late husband gave her to me, you see. The year before he died.
-BIA: She's... Mr Biscuit?
-PEMBERTON: We thought she was a boy, at first. By the time we found out, it was too late to change the name. She'd got used to it.
-BIA: Oh, Mrs Pemberton. I'm so sorry. I didn't see any posters. I was working nights. I just thought she was a stray. She was so thin.
-PEMBERTON: She's not thin now.
-MARCO: That is my fault. I give her prosciutto.
-PEMBERTON: Look at her. She's purring. She hasn't purred like that for... she remembers me. Don't you, darling? Don't you, Mr Biscuit?
-CHLOE (whisper): Is she crying?
-MARCO (whisper): I think so. I think I am crying too.
-[pause 1.0]
-PEMBERTON: Young lady. What's your name?
-BIA: Bia. Beatriz. But everybody calls me Bia.
-PEMBERTON: Bia. You found my cat in the rain, and you fed her, and you gave her a bed, and you kept her safe for three months. In a wardrobe, which is very strange. But safe.
-PEMBERTON: I don't know how to thank you.
-BIA: You don't have to...
-PEMBERTON: I do. Now. About the washing machine.
-MARCO: Ah.
-[bgm off]
-
-# Scene 7: The Bread
-[bgm comedy.140 0.1]
-PEMBERTON: Young man. Tell me the long story. Quickly.
-MARCO: There was flour in my pocket. Two kilos. The machine made bread. I took out the bread. It's in the garden. It's very big.
-PEMBERTON: Hmm. That machine was fifteen years old. It was going to break anyway. I'll buy a new one. But on one condition.
-MARCO: Anything.
-PEMBERTON: You'll cook for me. Sunday lunch. Once a month. I live alone now, and I'm terrible at cooking, and the biscotti were... acceptable.
-MARCO (happy): Signora! It would be an honour! I will make you my grandmother's lasagne. It takes eight hours. You will cry again.
-PEMBERTON: I very much doubt that. Is there anything else I should know about? Anything at all? Now is the time.
-[pause 1.5]
-CHLOE: Well...
+# Scene 1: The Turkey
+[bgm sitcom 0.08]
 [sfx slam]
-OLLIE (scared): Argh! Sorry! Sorry! The cupboard door! I was leaning on it!
-[pause 1.0]
-PEMBERTON: Who is that?
-OLLIE: Hi. Hello. I'm... the plumber.
-PEMBERTON: The plumber.
-OLLIE: Yes. I've come to fix the... the washing machine.
-PEMBERTON: In the airing cupboard. Behind the towels.
-OLLIE: I was looking for... pipes. Plumbers love pipes. That's sort of our whole thing.
-PEMBERTON: What's your name, plumber?
-OLLIE: Ollie. Ollie... Pipes.
-CHLOE (dry): Oh, my God.
-PEMBERTON: Young lady, is this your boyfriend?
-CHLOE: ...Yes.
-PEMBERTON: And does he live here?
-CHLOE: ...Since July.
-PEMBERTON: Without paying rent.
-OLLIE: My old landlord put the rent up by four hundred pounds. I [[fell behind|fall behind]]. I had nowhere to go. I'm really sorry. I'll leave today.
-[pause 1.5]
-PEMBERTON: Can you fix a washing machine, Mr Pipes?
-OLLIE: Honestly? No. I work in a phone shop.
-PEMBERTON: Can you carry heavy things?
-OLLIE: Yes. Very good at that.
-PEMBERTON: Then this is what will happen. You will carry the old washing machine out to the street, and the new one in. You will clear the garden, including the bread. You will pay one quarter of the rent, starting next month. And you will stop hiding in cupboards. It's very bad for the towels.
-OLLIE (happy): Really? You mean I can stay?
-PEMBERTON: I mean that the rent in this city is a disgrace, and I would rather have four honest tenants than three dishonest ones. Can you be honest, Mr Pipes?
-OLLIE: Starting now. My name's not Pipes. It's Oliver Watson.
-PEMBERTON: I know. I could tell.
+KELLY (excited): Tom! Tom! It's here! The turkey's here!
+TOM: Brilliant. Where shall I put it?
+KELLY: In the oven. In a minute. First I want you to look at it. Look at it, Tom. Nine kilos. Nine kilos of pure American [[tradition]].
+TOM: It's from the butcher on the [[high street]], Kel. It's a British turkey. It probably supports Crystal Palace.
+KELLY: It doesn't matter where it's from. Tonight, it's American. Tonight, your mother and father are going to have their first real Thanksgiving dinner. Turkey, stuffing, mashed potatoes, gravy, green bean casserole, cranberry sauce, sweet potatoes with marshmallows on top...
+TOM: Sorry, what was that last one?
+KELLY: Sweet potatoes with marshmallows on top.
+TOM: Marshmallows. On a vegetable.
+KELLY: It's traditional.
+TOM: Kelly, my father once sent back a soup because it had "too much going on". If you give him a potato with a sweet on it, he'll call the [[police]].
+KELLY: Your father is going to love it. Everybody loves Thanksgiving. It's the biggest [[celebration]] of the year in my family. It's the best holiday. No presents, no stress, just food and family and being [[grateful]]. Now help me put this in the oven.
 [bgm off]
+[pause 0.5]
+[sfx knock]
+TOM: Kel.
+KELLY: Push it.
+TOM: I am pushing it.
+KELLY: Push it harder.
+TOM: Kelly. The turkey is bigger than the oven.
+KELLY: That's impossible. The turkey can't be bigger than the oven. An oven is a box for putting turkeys in. That's its whole job.
+TOM: It's a British oven, love. It's a box for putting a small chicken in. Or a lasagne. One lasagne. A medium one.
+KELLY (shout): Our oven is the size of a microwave!
+TOM: We live in a two-bedroom flat in Croydon, Kelly. Everything's the size of a microwave. Including the second bedroom.
+[music sitcom 6]
 
-# Scene 8: Sunday
-[bgm acoustic.141 0.12]
-MARCO: One month later. Sunday lunch. The famous lasagne. Eight hours. Mrs Pemberton, are you ready?
-PEMBERTON: I've been ready since twelve. You said one o'clock. It's ten past.
-MARCO: In Italy, ten minutes late is early.
-PEMBERTON: In England, ten minutes late is a crime. Serve it.
+# Scene 2: The Pumpkin
+[bgm sitcom 0.08]
+KELLY: Okay. Okay. It's fine. Plan B. We'll cook the turkey at Doris's. Doris next door has a huge old oven. She told me once she cooked a whole goose in it in 1987.
+TOM: I'll go and ask. What about the pie? You said the pie was the most important part.
+KELLY: The pumpkin pie is under control. I'm making it right now. I just need the canned pumpkin.
+TOM: The what?
+KELLY: Canned pumpkin. Pumpkin purée. In a can. You open the can, you put it in the pie. Everybody has it.
+TOM: Kel, I've lived in this country for thirty-six years and I've never seen a pumpkin in a can.
+KELLY: That's because you weren't looking!
+[sfx slam]
 [pause 1.0]
-PEMBERTON: ...Hmm.
-MARCO: Hmm? What is "hmm"? Is it good "hmm" or bad "hmm"?
-PEMBERTON: It's... not bad.
-MARCO: Not bad? Not bad?! Eight hours, and it's not bad?!
-CHLOE (dry): Marco. She's English. "Not bad" is [[the highest]] score there is.
-BIA: Look, she's having a second plate.
-OLLIE: She's having a third plate.
-PEMBERTON: I am a woman of seventy-six. I'll have as many plates as I like.
+[sfx slam]
+KELLY (angry): I went to four supermarkets. Four! I asked a man at the big one, and he took me to the tinned food section and showed me baked beans, and peas, and something called "mushy peas", which I don't want to talk about, and then he said, "Pumpkin? In a tin? What for?"
+TOM: What did you say?
+KELLY: I said, "For pie!" And he looked at me like I'd said I wanted to put fish in a cake.
+TOM: To be fair, in this country, pumpkins are for one thing. Halloween. You cut a face in them, you put a candle inside, and then they sit on the doorstep and slowly go mouldy until about the tenth of November.
+KELLY: Exactly! And we've still got one! On the doorstep! From Halloween!
+TOM: Kelly, no.
+KELLY: Kelly, yes.
+TOM: It's been out there for four weeks. It's got a face. A frightened face. It's seen things.
+KELLY: Then it'll be a very brave pie.
+[music sitcom 6]
+
+# Scene 3: Doris
 [sfx doorbell]
-CHLOE: Who's that?
-PEMBERTON: Ah. That will be my taxi. With Mr Biscuit.
-BIA: You brought her?
-PEMBERTON: She missed you. She sits by the door every evening. I thought she might like to visit. Just for the afternoon. If you don't mind. It's not a pet, technically. It's a guest.
-BIA (happy): Mrs Pemberton! You're the best landlady in London!
-PEMBERTON (dry): I'm aware of that. Now, Mr Watson, the new washing machine is making a strange noise. Go and look at it.
-OLLIE: Me? I told you, I work in a phone shop!
-PEMBERTON: Then turn it off and on again.
+[bgm sitcom 0.08]
+DORIS: Hello, dear! Tom said you've got a bird problem.
+KELLY: Doris, you're an angel. Thank you so much for this.
+DORIS: Not at all. My oven's been bored since my husband died. It'll be glad of a job. Is this one of those American Thanksgiving things? With the pilgrims?
+KELLY: Yes! It's an American [[custom]]. It started with the pilgrims and the Native Americans, eating together, in 1621.
+DORIS: Lovely. And what were they giving thanks for, exactly?
+KELLY: Well... for the [[harvest]]. For surviving the first year. Half of the pilgrims died that first winter, you know. Of cold and [[disease]]. So when the harvest came in, they had a big feast to celebrate. And the Wampanoag people, who lived there, had helped them. Showed them how to grow corn, and where to fish. So about ninety Wampanoag men came to the feast, with their leader. And it went on for three days.
+DORIS: Three days! That's a proper party. And did they have turkey?
+KELLY: Um. Probably. Maybe. There's a letter that says the pilgrims went out hunting birds. It might have been turkey, or ducks, or geese. Historians aren't sure. But we know for certain the Wampanoag brought five deer. So it was mostly venison.
+DORIS: Then why on earth do you all eat turkey?
+KELLY: That's... a really good question, Doris.
+DORIS: And who were the pilgrims, anyway? Were they American?
+KELLY: Well, they were English, actually. Mostly.
+DORIS: English! So it's our holiday, really!
+KELLY: No! No. Absolutely not. Thank you for the oven, Doris.
+[music sitcom 6]
+
+# Scene 4: The Guests
+[sfx doorbell]
+[bgm sitcom 0.08]
+TOM: Mum! Dad! Come in, come in!
+PAMELA: Hello, darling. Hello, Kelly, love. Thank you for hosting us. Ooh, it's very warm in here. Is something burning?
+KELLY: No! Nothing's burning. Everything's fine. Happy Thanksgiving!
+GEOFFREY: Yes. Happy... thingummy. Where do you want the coats?
+PAMELA: Now, Kelly, I know you said not to bring anything. But I thought, well, it's a feast, isn't it? And you can't have a feast without a pudding. So I've brought one of my Christmas puddings. I make six every October. Dried fruit, brandy, the lot. It's been sitting in the cupboard for a month, getting stronger.
+KELLY: That's... so [[thoughtful]], Pamela. We've actually got a pumpkin pie.
+PAMELA: A pie? Made of pumpkin? The orange things? With the faces?
+TOM: Don't ask, Mum.
+GEOFFREY: Tom, I've just seen something very strange on your doorstep. A pumpkin with no back to it. Like someone's been at it with a spoon.
+TOM: Don't ask, Dad.
+[sfx doorbell]
+KELLY: Oh! That'll be Chuck!
+CHUCK (excited): Hey, hey, hey! Happy Thanksgiving, England! Kelly! Get over here!
+KELLY: Chuck! You made it!
+CHUCK: Nine hours on a plane, sis, for you. And I brought the game. I've got the football on my tablet. The Lions are playing at noon, Detroit time, which is, uh, I don't know, some time today, London time.
+GEOFFREY: Football? Excellent. Who's playing?
+CHUCK: The Detroit Lions! Thanksgiving tradition! They've played on Thanksgiving Day almost every year since 1934!
+GEOFFREY: I've never heard of them. Are they in the Premier League?
+CHUCK: The what? No, sir, this is football. American football.
+GEOFFREY: Ah. The one where they pick the ball up and carry it, and stop every ten seconds for a meeting.
+CHUCK: That's... actually a pretty good description.
+[music sitcom 6]
+
+# Scene 5: The Questions
+[bgm sitcom 0.08]
+PAMELA: Kelly, love, I don't want to be rude. But I've been reading about this Thanksgiving business on my phone. And it says the very first one was in 1621, but it wasn't a holiday until much later. Is that right?
+KELLY: That's right. For a long time, different states celebrated different days, or not at all. And then there was a woman called Sarah Josepha Hale. She was a magazine [[editor]]. She wrote letters to the President of the United States asking for a national day of thanksgiving. For seventeen years. To five different presidents.
+GEOFFREY: Seventeen years. Now that's a woman who doesn't take no for an answer.
+KELLY: And finally, in 1863, in the middle of the Civil War, Abraham Lincoln agreed. He made the last Thursday of November a national holiday. To bring the country together.
+PAMELA: Did she do anything else, this Sarah?
+KELLY: Oh, yes, actually. She wrote "Mary Had a Little Lamb".
+PAMELA: The nursery rhyme? No!
+KELLY: The same woman.
+PAMELA: Geoffrey, did you hear that? Thanksgiving and "Mary Had a Little Lamb". What a woman.
+CHUCK: And then President Roosevelt messed it up!
+GEOFFREY: Did he?
+CHUCK: Totally. In 1939, Thanksgiving was going to be really late, on the thirtieth of November. And the stores were worried, because back then, nobody started Christmas shopping until after Thanksgiving. So Roosevelt moved it a week earlier, to give people more shopping days. And people were furious! Half the states refused to change. They called it "Franksgiving". For two years, America had two Thanksgivings.
+GEOFFREY: Two! Typical. You can't even agree on a turkey.
+CHUCK: So in 1941, Congress made it the law. The fourth Thursday in November. Every year. End of argument.
+GEOFFREY: And it's a Thursday? You all just stop working on a Thursday?
+KELLY: And most people take Friday off too.
+GEOFFREY: On a Friday! Good grief. What for?
+CHUCK: Shopping! Black Friday! The biggest shopping day of the year! Every [[retailer]] in America has huge [[discounts|discount]]. People wait outside the stores all night for a [[bargain]]!
+GEOFFREY: So let me understand. You spend Thursday being grateful for what you have, and then you get up very early on Friday to fight strangers for a cheap television.
+CHUCK: Yeah. When you say it like that, it sounds bad.
+GEOFFREY: It's [[consumerism]] gone mad, Charles. But I'll admit the turkey smells good.
+[music sitcom 6]
+
+# Scene 5b: The Game
+[bgm sitcom 0.08]
+CHUCK: Geoffrey, come sit with me. The game's starting. I'll explain everything.
+GEOFFREY: Go on, then. Educate me.
+CHUCK: Okay. Two teams. Eleven players each. One team has the ball, and they try to carry it or throw it down the field, into the end zone. That's a touchdown. Six points.
+GEOFFREY: And why is it called football, if they carry it with their hands?
+CHUCK: That's... a really long story. Just go with it.
+GEOFFREY: And why is the ball that funny shape? Like a big brown egg?
+CHUCK: So you can throw it! It spins through the air, nice and straight. Watch this guy. The quarterback. He's the most important player. Watch him throw it. Look at that!
+GEOFFREY: They've stopped.
+CHUCK: Yeah, they stop after every play.
+GEOFFREY: How long does a game last?
+CHUCK: Sixty minutes.
+GEOFFREY: Sixty minutes! That's not bad at all.
+CHUCK: Well, sixty minutes of game time. With all the stops, it takes about three hours.
+GEOFFREY: Three hours! For sixty minutes!
+TOM: It's worse than that, Dad. Someone counted once. In a whole three-hour game, the ball is actually moving for only about eleven minutes. The rest is people standing around, adverts, and replays.
+GEOFFREY: Eleven minutes of action in three hours. Good grief. It's like cricket, but with more shouting.
+CHUCK: Hey! Cricket takes five days!
+GEOFFREY: Yes, but we have tea in the middle. Proper civilised.
+DORIS: You know, we have our own sort of thanksgiving in this country. The Harvest Festival. In the churches, every autumn. When I was a girl, we used to bring tins of food and vegetables and loaves of bread shaped like wheat, and put them all around the altar, and sing hymns about ploughing the fields. Then it all went to people in need.
+KELLY: Really? I didn't know that!
+DORIS: Oh, yes. A vicar in Cornwall started the modern church version, back in the 1840s. Different idea from yours, dear. No turkey. A lot more marrows.
+CHUCK: What's a marrow?
+DORIS: A very big, very boring courgette.
+CHUCK: What's a courgette?
+TOM: A zucchini, Chuck. She means a giant zucchini.
+CHUCK: Man. You guys have a different word for everything.
+[music sitcom 6]
+
+# Scene 6: The Turkey Returns
+[sfx doorbell]
+[bgm sitcom 0.08]
+DORIS: Turkey's done! Mind your backs, it's very hot!
+KELLY: Doris! You're a hero! Oh my gosh. Look at it. It's perfect. It's golden. Everybody, look at it!
+GEOFFREY: It's a very handsome bird, I'll give you that.
+TOM: Doris, please, stay and eat with us.
+DORIS: Oh, I couldn't. Well. Go on, then. Just a small plate. And a large glass of wine.
+CHUCK: You know, there's something I've always wondered. Why is a turkey called a turkey? Like the country?
+PAMELA: Oh, I read about this too! It's because of the English. Hundreds of years ago, the English bought a bird called the guinea fowl from traders from the Turkish lands, so they called them "turkey birds". Then, when the Europeans brought the American bird over, people thought it looked a bit similar, so they called it a turkey too. It's all a big muddle.
+DORIS: And in Turkey, they don't call it a turkey at all. My nephew lived in Istanbul. He said they call it a "hindi". Because they thought it came from India!
+TOM: And the French call it "dinde". From "d'Inde". Also meaning "from India".
+CHUCK: So the bird is from America, and it's named after Turkey in English, and India in Turkish and French.
+KELLY: And it was in Doris's oven in Croydon. It's had a very international life.
+[music sitcom 6]
+
+# Scene 7: The Table
+[bgm americana 0.10]
+KELLY: Okay. Before we eat. In my family, back in Wisconsin, we have a tradition. Everyone at the table says one thing they're thankful for. Just one thing. I'll start.
+KELLY: I'm thankful for Doris. And her oven. And her late husband, for buying such a big oven in the first place.
+DORIS: He was a big man. He liked a big dinner.
+CHUCK: I'm thankful for my sister, who left America for a guy with very bad teeth...
+TOM: Oi!
+CHUCK: ...but who seems to make her really happy. Even if he can't throw a football.
+TOM: I'm thankful that my wife didn't [[give up]], after four supermarkets, a tiny oven, and a pumpkin with a face. That's the most American thing I've ever seen. And I love it.
+PAMELA: Oh, that's lovely, Tom. My turn? I'm thankful that my son married someone who makes us do silly new things. Geoffrey and I have eaten the same Sunday lunch every week for forty-one years. This is the first new thing we've done since decimalisation.
+GEOFFREY: Hmm. My turn, is it?
+KELLY: Only if you want to, Geoffrey.
+GEOFFREY: No. No, I'll say something.
+GEOFFREY: I'm not very good at this sort of thing. We don't do this, the British. We don't say what we're thankful for. We just sort of [[assume]] everybody knows, and then we say nothing, for about forty years.
+GEOFFREY: But I've been sitting here thinking, Kelly. You came to this country as an [[immigrant]] three years ago, on your own, where nobody talks to anybody, and it rains all the time, and the ovens are too small. And you've never once complained. Well. Not to me. And you've made my son very happy. And you've brought your traditions with you, and shared them with us, instead of keeping them to yourself.
+GEOFFREY: So I'm thankful for you. That's all. Now, can somebody please pass the potato with the sweets on it, before I lose my nerve.
 [bgm off]
-[music comedy.142 14]
+[pause 0.8]
+KELLY (sad): Geoffrey. That's the nicest thing anyone's ever said to me.
+GEOFFREY: Yes, well. Don't tell anyone.
+[music sitcom 6]
+
+# Scene 8: Dessert
+[bgm sitcom 0.08]
+PAMELA: Right! Pudding time. Now, a Christmas pudding is traditionally served on fire. Geoffrey, the brandy. Tom, the lights.
+TOM: Mum, is this safe?
+PAMELA: Of course it's safe, darling. I've been setting fire to puddings since 1974.
+[sfx cork]
+CHUCK: Whoa. Whoa! It's blue! The fire is blue!
+PAMELA: That's the brandy, love. It's supposed to do that.
+DORIS: Lovely. Just like my mother used to make.
+KELLY: And here's my pumpkin pie. Made from a real pumpkin, that was on a doorstep, with a face.
+GEOFFREY: Hmm. Well. Let's see.
+[pause 1.5]
+GEOFFREY: Good grief.
+KELLY: Bad?
+GEOFFREY: No. Not bad. It's actually... quite good.
+KELLY: Quite good?
+TOM: Kel, in Dad's language, "quite good" is [[the highest]] honour in the land. He said it about my wedding.
+GEOFFREY: I'll have another slice. For research.
+PAMELA: Kelly, love. Next year, can we do this again? I'll bring two puddings.
+KELLY: Pamela, next year, I'm going to buy a bigger oven.
+TOM: Kel, it won't fit in the kitchen.
+KELLY: Then we'll buy a bigger kitchen.
+DORIS: Or you can just use mine, dear. Every year. It would be a pleasure.
+CHUCK: To Doris's oven!
+KELLY: To Doris's oven!
+GEOFFREY: To Doris's oven. Hear, hear.
+[bgm off]
+[sfx applause 0.5]
+[music sitcom 10]

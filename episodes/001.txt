@@ -1,216 +1,157 @@
-title: Duchess Is Missing (1/3)
+title: The Mapmaker's Trap (1/3)
 date: 2026-11-01
-description: A three-part mystery in the Yorkshire Dales. Part 1 – the night a champion cow vanished, told by 14-year-old Ellie.
-voice: ELLIE = en-GB-MaisieNeural
-voice: TOM = en-GB-ThomasNeural
-voice: WALTER = en-IE-ConnorNeural -12% -10Hz
-voice: VICTOR = en-GB-RyanNeural -4% -6Hz
-voice: DELANEY = en-US-SteffanNeural
-voice: PRICE = en-AU-NatashaNeural
-voice: AGNES = en-GB-LibbyNeural -6% -5Hz
-voice: JOSH = en-CA-LiamNeural +4% +6Hz
+description: A three-part mystery in a small English town. Part 1 – a 1932 map with a village that doesn't exist, a buyer from Boston, and a museum night that ends with an empty glass case. Told by 15-year-old volunteer Poppy.
+voice: POPPY = en-GB-MaisieNeural
+voice: FINCH = en-GB-RyanNeural -4% -2Hz
+voice: RUTH = en-GB-LibbyNeural -8% -6Hz
+voice: CALVIN = en-US-GuyNeural -4%
+voice: DIANE = en-GB-SoniaNeural +2%
+voice: ARTHUR = en-GB-ThomasNeural -12% -10Hz
+voice: HALE = en-GB-LibbyNeural +4% +4Hz
+wordsbgm: rain-piano
 
 # Cold open
-[amb night]
-ELLIE (quiet): The thing about cows is, they don't just disappear.
-ELLIE (quiet): They're big. They're slow. They're about as good at hiding as a sofa.
-ELLIE (quiet): So when my dad woke me up at five o'clock on Wednesday morning and said, "Ellie, Duchess is gone," I thought he was joking.
-ELLIE (serious): He wasn't.
+[amb night 0.5]
+POPPY (quiet): At nine forty-seven on a Friday night, the most valuable thing in our town disappeared.
+POPPY (quiet): It wasn't gold. It wasn't a painting. It was a piece of paper, about the size of a kitchen table, with a lot of roads drawn on it in blue ink.
+POPPY (quiet): And one of those roads [[led to|lead to]] a [[village]] that doesn't exist.
 [amb off]
-[music mystery.1 16]
+[music mapmaker 20]
 
-# Part 1: The Night Before
-[bgm acoustic.3]
-ELLIE: My name is Ellie Hartley. I'm fourteen, and I live on a dairy farm in the Yorkshire Dales, in the north of England.
-ELLIE: If you've never been to the Dales, imagine green hills, stone walls, sheep everywhere, and rain. Mostly rain.
-ELLIE: We've got eighty cows. Dad milks them twice a day, at half past five in the morning and half past four in the afternoon, every single day of the year. Christmas Day included. Cows don't care about Christmas.
-ELLIE: And of all our cows, the most famous one is Duchess.
-ELLIE (proud): Duchess is a Dairy Shorthorn. That's a [[breed]], an old English one. She's six years old, she's a lovely red and white colour that farmers call "roan", and last summer she won Supreme Champion at the Thornby Show.
-ELLIE: That's the biggest prize at our local agricultural show. It's like the Oscars, but for cows.
-ELLIE: Dad was [[over the moon]]. Before Duchess, the same farmer had won it five years in a row. Victor Crane, from the farm next to ours. Victor [[can't stand]] losing. He was not happy.
-ELLIE: This year's show was on Saturday. And everybody said Duchess would win again.
-[pause 0.6]
-ELLIE: On Tuesday evening, I was in the yard, filling the water troughs, when a shiny black car came up our lane.
-[sfx car]
-ELLIE: Nobody drives a car like that up our lane. Our lane eats cars like that for breakfast.
-ELLIE: A man got out. Grey suit, white teeth, very clean shoes. He looked at the mud like it had insulted his mother.
-DELANEY (cheerful): Good evening! You must be Ellie. I'm Grant Delaney, from Northstar Genetics. Is your father around?
-ELLIE: He's in the milking parlour.
-DELANEY: Wonderful. And is that her? Is that the famous Duchess?
-ELLIE: Duchess was standing by the gate, chewing, the way she always does. She looked at Mr Delaney. Mr Delaney looked at her. I've never seen a grown man look at a cow like that. Like she was made of gold.
-DELANEY (whisper): Beautiful. Just beautiful.
-ELLIE: Then Dad came out, wiping his hands on his overalls, and the two of them went into the house and shut the kitchen door.
-ELLIE: I'm not proud of what I did next. To be honest, I'm a bit [[embarrassed]] about it. I stood by the kitchen window and listened.
-ELLIE: I couldn't hear much. The window was only open a tiny bit. But I heard Mr Delaney say:
-DELANEY (quiet): It's a very generous offer, Mr Hartley. And after the show, if she wins, it's even better.
-ELLIE: And I heard my dad say something I didn't catch. And then:
-TOM (tired): I'll think about it. Not a word to anyone. Not yet.
-ELLIE: Then somebody coughed behind me, and I nearly jumped out of my wellies.
-ELLIE: It was Walter.
+# Wickham Green
+[bgm village-folk 0.14]
+POPPY: My name is Poppy Hart. I'm fifteen, and every Saturday, and some evenings, I volunteer at the Wickham Green [[Museum]].
+POPPY: If you've never heard of Wickham Green, don't worry. Nobody has. It's a small market town in the north of England, on the edge of the hills. We've got one [[high street]], two pubs, a bakery that sells the best sausage rolls in the county, and a museum in the old corn exchange, which is a big stone building where farmers used to come to sell grain, about two hundred years ago.
+POPPY: The museum is mostly what you'd expect. Old tools. Old photographs. A stuffed fox that frightens small children. A Roman coin that somebody found in their garden in 1974. And maps. Lots and lots of maps.
+POPPY: That's because of Mr Finch.
+FINCH: Poppy, could you not lean on the glass, please? That case is older than your grandmother.
+POPPY: Gerald Finch is the curator. That means he's in charge of the collection. He's tall and thin, he wears a cardigan in every [[season]], and he loves maps more than he loves people. He says so himself.
+FINCH: A map never interrupts you, Poppy. A map never tells you you're wrong. Well, actually, maps are wrong all the time. That's what makes them so interesting.
 [bgm off]
 
-# Walter
-[bgm acoustic.5]
-ELLIE: Walter Dent has worked on our farm for fifty years. He's [[stubborn]], he's grumpy, and I love him. He worked for my grandad before he worked for my dad. He's seventy-three, he has a bad hip, and he walks with a stick, and he still knows more about cows than anyone in Yorkshire.
-ELLIE: He came over from Ireland when he was fifteen, and he still talks like it.
-WALTER: Listening at windows, Ellie? Your grandad would've had something to say about that.
-ELLIE (nervous): I wasn't listening. I was... checking the window. For... cracks.
-WALTER: Cracks, is it.
-ELLIE: He put his hand in his coat pocket and gave me a ginger biscuit. Walter always has ginger biscuits in his pocket. I don't know where he gets them. I think his coat produces them naturally, like a tree produces apples.
-WALTER: Who's the fella in the suit?
-ELLIE: Somebody from a company called Northstar Genetics. I think he wants to buy something.
-ELLIE: Walter didn't say anything. He just looked over at Duchess for a long time.
-ELLIE: You need to know something about Walter and Duchess.
-ELLIE: Six years ago, in the worst snowstorm anyone could remember, one of our cows [[calved|calve]] in the middle of the night. The calf was tiny and weak, and she couldn't stand up. The vet said she probably wouldn't survive till morning.
-ELLIE: Walter carried her into his own cottage, put her in front of the fire, and fed her with a bottle every two hours, all night long.
-ELLIE: In the morning, she was standing up in his kitchen, eating his newspaper.
-ELLIE: That calf was Duchess.
-ELLIE: Even now, when Walter walks across the [[pasture]], she follows him like a dog. She doesn't do that for anybody else. Not even me, and I've tried. I've tried with apples.
-WALTER (quiet): She's a good girl, that one.
-ELLIE: Then he walked off down the lane to his cottage, slowly, with his stick going tap, tap, tap on the stones.
+# The Lindley Map
+[bgm detective-jazz 0.12]
+POPPY: The star of the museum is the Lindley Map. It's in a long glass case in the middle of the main hall, under its own little light.
+POPPY: It was drawn by hand in 1932 by a man called Edwin Lindley. He was born in Wickham Green, and he worked as a draughtsman for a company that made road maps for motorists. In those days, cars were new, roads were changing every year, and people needed maps to find their way. Edwin's job was to draw them.
+POPPY: The Lindley Map is the original drawing for a road map of our area. Every lane, every farm, every church, every pub, drawn by hand, in blue and black ink. It's beautiful, honestly. Even I think so, and I used to think maps were boring.
+POPPY: But that's not why it's famous. It's famous because of a mistake. Or something that looks like a mistake.
+FINCH: Look here, Poppy. Follow the river up the [[valley]]. Past the mill. Past the old bridge. And what do you see?
+POPPY: A tiny village. Five little squares for houses, a cross for a church, and a name in careful capital letters. Hollow End.
+FINCH: And where is Hollow End today?
+POPPY: Nowhere. There's no Hollow End on any other map. There's no Hollow End in any church record. If you drive up that valley today, there's nothing there except water, sheep and a lot of wind.
+FINCH: [[Precisely]]. Hollow End is a trap.
+POPPY: A trap?
+FINCH: A copyright trap. Map companies spent years and [[a great deal of]] money [[measuring|measure]] roads and drawing maps. And their rivals could simply copy them. So, to catch the copiers, mapmakers sometimes added something false. A tiny street that doesn't exist. A little bend in a road. A village with a made-up name. If that fake village later appeared on another company's map, you knew they had copied you, and you could take them to court.
+POPPY: That sounds like something a mapmaker would invent to make his job more exciting.
+FINCH: Oh, it's perfectly real. The most famous example is in America. In the 1930s, two mapmakers in New York State put a made-up town called Agloe on their map. The name was made from the letters of their own initials. Some years later, Agloe appeared on a map by another company. Our two mapmakers were [[delighted]]. They thought they'd caught a thief.
+POPPY: And had they?
+FINCH: Not exactly. Somebody had built a little shop at that spot, and called it the Agloe General Store, because that was the name on the map. So the town didn't exist, until the map made it exist. Isn't that wonderful?
+POPPY: I have to admit, it was quite wonderful.
 [bgm off]
 
-# The Collar
-[bgm mystery.2]
-ELLIE: Now, there's one more thing you need to know before I tell you about the night, and it's the collar.
-ELLIE: In the spring, I persuaded Dad to try something new. Smart collars. A company lent us twenty of them for free, to test.
-ELLIE: They're a bit like a fitness tracker, but for cows. There's a [[sensor]] in the collar that measures how much the cow moves, how long she lies down, and how much she chews.
-ELLIE: Chewing is really important. Cows bring their food back up from their stomach and chew it again. It's called chewing the cud. It sounds disgusting, but if a cow suddenly stops chewing, it's often the first sign that she's ill.
-ELLIE: And Duchess's collar was the newest kind. It had GPS. So I could see exactly where she was, on a map, on my phone.
-ELLIE: Dad thought it was a waste of time. He said, "I know where my cows are, Ellie. They're in the field. Where they've been for two hundred years."
-ELLIE: But I loved it. Every night, before I went to sleep, I checked the app. It was a bit like saying goodnight.
-ELLIE: On Tuesday night, at ten o'clock, the app said Duchess was in the big barn, lying down, chewing happily.
-ELLIE: Outside, it started to rain. [[Heavy rain]]. Then the thunder came.
-[sfx thunder]
-ELLIE: I fell asleep listening to the rain on the roof.
-ELLIE: I didn't hear anything else. And that's the strange part, because our dog, Bess, barks at everything. She barks at the postman. She barks at the wind. Once, she barked at a carrot for twenty minutes.
-ELLIE: But that night, Bess didn't bark at all.
+# The Roof
+[bgm village-folk 0.12]
+POPPY: The problem with the museum is the roof. It leaks. Every time it rains, which in the north of England is most days, Mr Finch runs round the building with buckets. Last winter, water came through the ceiling of the photography room, and we nearly lost a whole box of pictures from the 1920s.
+POPPY: A new roof would cost a hundred and twenty thousand pounds. The museum has about four thousand pounds in the bank, and a jar for [[donations|donation]] by the door, which on a good week has eleven pounds in it.
+POPPY: So the museum board, the group of local people who make decisions, came up with a plan. A plan that half the town hated.
+FINCH (sad): We are going to sell the Lindley Map.
+POPPY: He said it the way you might say, "We are going to sell the dog."
+POPPY: The buyer was a collector from Boston, in America. A man called Calvin Brooks. He collected trap maps, [[apparently]]. He had towns that didn't exist from all over the world, and he wanted Hollow End too. He had offered forty thousand pounds. With that, and a grant from the council, and a lot of cake sales, the museum could fix the roof.
+POPPY: Mr Brooks was coming to Wickham Green to see the map in person. And the board decided to make it a big evening. Late Night at the Museum. Drinks, music, a talk by Mr Finch, and a chance for the town to say goodbye to the map before it went to America.
+POPPY: I was in charge of the coats.
 [bgm off]
 
-# Wednesday Morning
-[sfx knock]
-TOM (nervous): Ellie. Ellie, wake up. Have you got your phone? Where's that cow app?
-ELLIE (tired): Dad? What time is it?
-TOM: Five o'clock. Duchess isn't in the barn.
-ELLIE: I was out of bed so fast I put my jumper on backwards.
-[bgm mystery.3]
-ELLIE: The big barn was open at one end, where the cows walk out into the yard. But the door at the back, the one that leads to the lane, was shut. And bolted. From the outside.
-ELLIE: Seventy-nine cows were standing there looking at us, waiting for breakfast. One space was empty.
-TOM (angry): I locked this [[barn]] myself last night. I checked it. I always check it.
-ELLIE: The yard was all mud after the rain. Dad walked up and down with his torch, looking at the ground.
-TOM: No tyre marks. If somebody had brought a lorry up here, you'd see it. You'd see it a mile off in this mud.
-ELLIE: So how did they take her?
-TOM: I don't know, love. I don't know.
-ELLIE: I opened the app. My hands were shaking.
-ELLIE: The map loaded. And there she was. A little blue dot.
-ELLIE (excited): Dad! She's moving! Look!
-ELLIE: The app showed her whole journey. At eight minutes to two in the morning, she'd left the barn. Then, for about half an hour, nothing. The signal just disappeared. That happens sometimes down at the bottom of the valley, where there's hardly any phone signal. Then, at twenty-five past two, the dot came back. Halfway up the fell. Moving up the hill.
-ELLIE: The fell is the open hill above our farm. It's wild up there. Rough [[terrain]]. Heather, rocks, sheep, and wind.
-ELLIE: And now the blue dot was right at the top, near the old quarry. On Victor Crane's land.
-TOM (angry): Crane.
-ELLIE: Dad said the name the way you'd say the name of a disease.
+# The Suspects
+[bgm detective-jazz 0.13]
+POPPY: I've read a lot of detective stories, so I know that this is the part where I introduce the suspects. I didn't know they were suspects at the time, of course. At the time, they were just people eating sausage rolls.
+POPPY: Suspect number one. Calvin Brooks, from Boston. He arrived in a long grey coat and a hat, and he looked like he'd walked out of an old film.
+CALVIN: Well, hello there! You must be the famous Poppy. Gerald tells me you're the only person in this town under sixty who knows what a contour line is.
+POPPY: I do now. It's a line that joins places at the same height.
+CALVIN: Outstanding. You know, back home, I've got an official road map of Michigan from 1978, with two little towns in Ohio that never existed. Beatosu and Goblu. Say them slowly. Beat O. S. U. Go Blue. Somebody at the highway department was [[a big fan of]] the University of Michigan football team. That map is one of my favorite things in the world. My wife says I love imaginary places more than real ones. She's probably right.
+POPPY: He was charming. Very charming. Which, in detective stories, is always a bit suspicious.
+POPPY: Suspect number two. Diane Shaw. She's a [[property]] developer. That means she buys land and builds houses on it. She wanted to build sixty new homes up the valley, on the edge of the water, right where Hollow End is drawn on the map. Half the town wanted the houses, because young people can't [[afford]] to live here. The other half didn't, because they like the valley the way it is.
+DIANE: I'm not here for the map, Poppy. I'm here for the wine. And to remind everybody that a town without young families is a museum. No offence.
+POPPY: None taken. Mostly.
+POPPY: Suspect number three. Mr Finch himself. He loved that map. He didn't want to sell it. He had [[argued|argue]] against the sale at every single board meeting. And he had keys to everything.
+POPPY: And suspect number four. Arthur Lindley. Edwin Lindley's son. Eighty-two years old, with a stick and a flat cap and very bright eyes. It was Arthur who gave the map to the museum, back in 1990. And he was furious about the sale.
+ARTHUR (angry): My father drew that map in this town, for this town. And they want to send it across the [[ocean]] so a rich man can hang it in his study. Over my dead body, young lady. And I'm eighty-two, so that may not take long.
+POPPY: He said that to me. In front of the cheese table. Loudly.
 [bgm off]
 
-# Up the Fell
-[bgm mystery.4]
-ELLIE: By six o'clock, four of us had [[set off]] up the hill. Me, Dad, Walter, and a police officer called PC Natalie Price.
-ELLIE: PC Price is the only police officer in Thornby. She moved here from Australia three years ago, and she says she's still not used to the cold. She was wearing two coats.
-PRICE: Right. So the cow walked out of a locked barn, in a thunderstorm, closed the door behind her, and went for a hike.
-TOM: Somebody took her.
-PRICE: I know, mate. I'm just saying it out loud so I can hear how strange it sounds. Look, [[livestock]] [[theft]] happens more than people think. Sheep, mostly. Quad bikes. But a single champion cow? That's new.
-ELLIE: Walter was slow, because of his hip. He kept stopping to rest on his stick.
-WALTER: Go on, go on. Don't wait for me. She'll not have gone far.
-ELLIE: I remember thinking that was a strange thing to say. How could he know that?
-ELLIE: The path up the fell was steep and rocky, and the wind was pushing us backwards. I kept looking at my phone. The blue dot wasn't still. It kept moving. Up the rocks. Down again. Up again. Then it moved really fast for a few seconds, then stopped.
-ELLIE (nervous): Dad, something's wrong. Cows don't move like that.
-TOM: What do you mean?
-ELLIE: Look. In ten seconds, she's gone up a slope that's nearly vertical. Duchess can't do that. Duchess can't even get up the step into the milking parlour without a rest.
-ELLIE: The data didn't look like Duchess. The steps were too quick. The movements were too small. It didn't look like any cow I'd ever seen. I couldn't [[figure out]] what was going on.
-ELLIE: We reached the edge of the old quarry just as the sun was coming up. It's a big hole in the hill where they used to cut stone, a hundred years ago. There are rocks and ledges all the way down.
-ELLIE: And standing on a rock, right in the middle, looking extremely pleased with himself, was a goat.
+# Mercator
+[bgm quiz-lounge 0.12]
+POPPY: At nine o'clock, Mr Finch gave his talk. I stood at the back by the coats and listened. I'd heard most of it before, but he's actually a good speaker when there are people in the room.
+FINCH: Every map is a lie. I'd like to begin with that. Every single map you have ever seen is a lie, and the best ones are [[honest]] about it.
+FINCH: The Earth is round. Paper is flat. You cannot turn a ball into a flat sheet without stretching or tearing something. Try it with an orange peel. You'll see.
+FINCH: In 1569, a Flemish mapmaker called Gerardus Mercator made a map of the world for sailors. It was brilliant for navigation. If you drew a straight line on Mercator's map and followed that compass direction, you would get where you were going. But to make that work, he had to stretch the world near the poles. The further north or south you go, the bigger everything looks.
+FINCH: Which is why, on many world maps, Greenland looks about the same size as Africa. In reality, Africa is about fourteen times bigger than Greenland. Fourteen times! You could fit the United States, China, India and most of Europe inside Africa, and still have room.
+POPPY: People in the [[audience]] actually gasped. I could hear Calvin Brooks laughing quietly, like he'd heard this a hundred times and still loved it.
+FINCH: And then there's America itself. The first map to use the name America was made in 1507 by a German mapmaker called Martin Waldseemüller. He named the new [[continent]] after the Italian explorer Amerigo Vespucci. Only one copy of that printed map is known to survive. In 2003, the Library of Congress in Washington bought it for ten million dollars.
+CALVIN (loud): Cheap at the price!
+FINCH: Thank you, Calvin. Ladies and gentlemen, maps are not just pictures of places. They are decisions. Someone decides what goes on, and what stays off. Someone decides what to call things. And sometimes, as with our own Hollow End, someone decides to put something on a map that isn't there at all.
+[bgm off]
+[sfx applause]
+
+# The Lights
+[bgm tension-cello 0.13]
+POPPY: After the talk, everyone went back to the wine. Mr Brooks went to look at the map one last time. I saw him standing over the case with his hands behind his back, very still, for a long time.
+POPPY: Diane Shaw was talking loudly about planning permission. Arthur Lindley was sitting on a bench near the door, refusing to eat anything.
+POPPY: At nine forty, Mr Finch asked me to fetch the box of donation envelopes from his office, upstairs. I went up. I found the box. And then the lights went out.
+[sfx static]
+POPPY (scared): Not just the lights in the office. All the lights. The whole building went black.
+POPPY: Downstairs, I could hear people laughing nervously, and someone dropping a glass, and Diane Shaw saying, "Oh, for heaven's sake." I used the torch on my phone to find the stairs. Halfway down, I heard a sound I didn't understand at the time. A small, soft click. Like a cupboard door closing.
+POPPY: The lights came back on two minutes later. It was the old fuse box in the cellar. That happens a lot in our building, so nobody was very worried.
+POPPY: Until Mr Finch walked into the main hall.
+FINCH (shout): No. No, no, no, no!
+POPPY: The long glass case was still there. The little light was still shining. The glass wasn't broken. The lock wasn't damaged.
+POPPY: But the case was empty.
+[bgm off]
+
+# Nobody Leaves
+[bgm detective-jazz 0.12]
+POPPY: The [[police]] arrived twenty minutes later. Well, one police officer. PC Hale, who I know because she gave a talk at my school about bike safety.
+HALE: Right. Nobody leaves until I've spoken to everyone. That includes you, Mr Brooks.
+CALVIN: Officer, I've waited thirty years for this map. Why on earth would I steal something I was about to buy?
+HALE: Perhaps you didn't want to pay forty thousand pounds for it, sir.
+CALVIN: Fair point. But no.
+POPPY: She checked everybody's bags. She checked under the tables. She checked the toilets and the cellar and the room with the stuffed fox. She checked the coats, which were my responsibility, so I felt personally insulted.
+POPPY: The map wasn't anywhere. A sheet of paper about the size of a kitchen table, and it had simply disappeared.
+POPPY: Here are the facts, as I wrote them down that night in my notebook.
+POPPY: One. The lights went out at nine forty-five. They came back at about nine forty-seven.
+POPPY: Two. The glass case was locked with a key. There are only two keys. Mr Finch has one, on his belt. The other is in the safe in his office. And the safe was locked.
+POPPY: Three. Nobody left the building during the blackout. The front door makes a terrible [[noise]], like a goose, and everybody would have heard it.
+POPPY: Four. When the lights came back on, Arthur Lindley was sitting on his bench by the door, exactly where he'd been before. Diane Shaw was by the wine. Mr Brooks was by the window. And Mr Finch was in the doorway of the main hall, looking at the empty case.
+POPPY: Five. I heard a soft click on the stairs.
+POPPY: That was all I had. And none of it made sense.
+[bgm off]
+
+# The Fox
+[bgm tension-cello 0.12]
+POPPY: At about eleven, PC Hale let us all go home. My dad came to pick me up. I was sitting in the car, staring out of the window at the dark museum, when I noticed something.
+POPPY: In the window of the room with the stuffed fox, there was a light. Just for a second. A thin white light, moving across the glass, and then gone.
+POPPY: There was nobody in the building. PC Hale had locked it herself.
+POPPY (whisper): Dad. Dad! There's someone in the museum.
+POPPY: By the time he looked, the window was dark again. He said it was probably a reflection from a car. He said I'd had a long night. He said I read too many detective stories.
+POPPY: He was right about the last part. But I was also right. I know what I saw.
+[bgm off]
+
+# Ruth
+[amb rain 0.6]
+[bgm rain-piano 0.12]
+POPPY: I couldn't sleep. At midnight I was sitting on my bed with my notebook, reading my five facts again and again, like they were a puzzle with a missing piece.
+POPPY: And then I thought of Mrs Kemble.
+POPPY: Ruth Kemble lives two doors down from us, in a house full of books and cats. She's seventy-four. Before she retired, she worked for forty years as a map librarian at a big university library. She knows more about old maps than anyone in England. Probably more than Mr Finch, though I'd never tell him that.
+POPPY: She's also the person in our street who always notices things. When our car was scratched last year, she knew which delivery van had done it, and what time, and she'd written down half of the number plate.
+POPPY: Her light was still on. It's always on. I don't think she sleeps much.
+POPPY: So at eight minutes past midnight, I sent her a message. It was quite long. I told her about the talk, the lights, the click on the stairs, the empty case, and the light in the fox room.
+POPPY: She replied in less than a minute.
+RUTH: Come round at eight tomorrow morning. Bring your notebook. And Poppy, one question. When Mr Brooks was standing over the case, looking at the map for a long time, which side of the room was he standing on?
+POPPY: I thought about it. I closed my eyes and pictured the hall.
+POPPY: He was standing at the top end. By the river. By Hollow End.
+POPPY: I typed that and sent it. Her answer came straight back. Just one line.
+RUTH: Then I don't think the thief wanted the map at all, dear. I think the thief wanted what was written on the back of it.
+[bgm off]
+[amb off]
 [pause 1.0]
-ELLIE: A big white goat with a long beard and yellow eyes.
-ELLIE: And around his neck, too big for him, hanging down like a necklace, was Duchess's collar.
-[bgm off]
-[pause 0.8]
-PRICE (dry): Well. That's not a cow.
-TOM: That's Napoleon.
-PRICE: Who?
-ELLIE: Everybody in Thornby knows Napoleon. He belongs to Victor Crane, and he's the worst goat in Yorkshire. He escapes about twice a week. He's eaten a vicar's hat. He once got into the village shop and ate forty packets of crisps, and the plastic.
-ELLIE: And there, on the other side of the quarry, came Victor Crane himself. Big man, red face, expensive coat, and a long wooden shepherd's crook in his hand.
-[bgm mystery.5]
-VICTOR (angry): Hartley! What is the meaning of this? What is my goat doing in your collar?
-TOM (angry): Funny. I was going to ask you the same question.
-VICTOR: Are you accusing me of something?
-TOM: My champion cow vanishes three days before the show, and her collar turns up on your goat, on your land. You tell me, Victor.
-VICTOR (shout): That is outrageous! I am a respected member of the Agricultural Society!
-PRICE: Okay, okay. Gentlemen. Nobody's accusing anybody of anything. Yet.
-ELLIE: Napoleon chose that moment to jump down from his rock, walk straight past Victor, past Dad, past PC Price, and stop in front of Walter.
-ELLIE: He pushed his nose into Walter's coat pocket.
-WALTER (quiet): Get away with you.
-ELLIE: Walter pushed him off. Napoleon looked offended and wandered away, chewing something.
-ELLIE: At the time, I didn't think anything of it.
-[bgm off]
-
-# The Clues
-[bgm mystery.6]
-ELLIE: We spent the whole morning looking for Duchess. Half the village came to help. Farmers in their tractors. Kids on bikes. Mrs Bell from the post office, who is eighty-one, walked up and down the lane shouting "Duchess!" like she was calling a cat.
-ELLIE: And Josh Crane came up with his drone.
-ELLIE: Josh is Victor's son. He's fifteen, he's in the year above me at school, and he's basically the opposite of his dad. Victor is loud. Josh hardly says anything. Victor wears tweed. Josh wears the same black hoodie every day. Victor loves prizes. Josh loves space. He's got a telescope, and he takes photos of the stars.
-ELLIE: He flew the drone over every field, every wood, and every stone wall for two miles. We found sheep, rabbits, a lost football, and a very surprised couple having a picnic. But no Duchess.
-ELLIE: When the battery ran out, he landed the drone on the wall next to me.
-JOSH (quiet): Sorry, Ellie. I really thought we'd find her.
-ELLIE: Thanks for trying. Did you... did you hear anything last night? From your house? You're closer to the fell than we are.
-ELLIE: He went a bit red.
-JOSH (nervous): Me? No. I was asleep. All night. Obviously. Why would I be awake?
-ELLIE: I didn't say you were awake.
-JOSH: No. Right. Yeah. I was asleep.
-ELLIE: Then he picked up his drone and walked off very quickly.
-ELLIE: I looked at the drone as he went. There was a little sticker on the side, with tiny writing. It said: "Night camera. Do not use in rain."
-ELLIE: I didn't know what that meant. Not then.
-ELLIE: PC Price wrote everything down in her notebook, and said she would [[look into]] it. She said she couldn't [[rule out]] anybody yet. Then she went back to the village because somebody had reported a suspicious man near the post office. It was the new vicar.
-ELLIE: At lunchtime, I sat on the wall by the barn, and I took out my own notebook. I want to be a vet when I'm older, and vets write everything down. So I wrote down everything I knew.
-ELLIE (serious): One. The barn door was bolted from the outside. So whoever took Duchess closed it behind them.
-ELLIE (serious): Two. There were no tyre marks. So she wasn't taken away in a lorry. She walked.
-ELLIE (serious): Three. Bess didn't bark. Bess barks at carrots.
-ELLIE (serious): Four. Somebody took off Duchess's collar and put it on a goat. Which is the weirdest thing anyone has ever done.
-ELLIE (serious): Five. A man in a suit wants to buy something from my dad. And Dad said, "Not a word to anyone."
-ELLIE: I looked at that last one for a long time.
-ELLIE: Then Dad came out of the house with two mugs of tea and sat next to me on the wall. He looked about a hundred years old. He looked [[exhausted]].
-TOM (tired): You alright, love?
-ELLIE: Dad, who was that man last night? Mr Delaney?
-ELLIE: He went very quiet.
-TOM: Just a businessman. Nothing for you to worry about.
-ELLIE: Was he here to buy Duchess?
-TOM (sad): Ellie... The farm's not doing well. You know that. The milk price is down, the feed's gone up, we're [[in debt]], and the bank keeps phoning. Some months I can barely [[make ends meet]]. I've got to think about all of us.
-ELLIE: So you were going to sell her.
-TOM: I didn't say that.
-ELLIE (angry): You didn't say no, either.
-ELLIE: He opened his mouth. Then he closed it again. Then he just stood up and went back to the cows.
-ELLIE: I was so [[frustrated]]. I'll be honest, I cried a bit. Then I did something useful.
-[bgm off]
-
-# Help
-[bgm acoustic.7]
-ELLIE: I took a photo of Duchess from my phone, the best one I had, from last year's show, with her red rosette. And I posted it online.
-ELLIE (serious): "Have you seen this cow? Her name is Duchess. She was taken from our farm near Thornby in the night. She is gentle and she likes apples. Please share."
-ELLIE: By the evening, it had been shared two thousand times. By the next morning, it had [[gone viral|go viral]]. Fifty thousand shares. People were sending messages from Canada, from Japan, from New Zealand. Somebody in Brazil had drawn a picture of her. A radio station in Leeds phoned Dad and asked for an interview.
-ELLIE: But nobody had actually seen her.
-ELLIE: That evening I made a decision. I was [[determined]] to find her. If the police couldn't find Duchess, I knew somebody who could.
-[sfx steps]
-ELLIE: In the middle of Thornby, next to the church, there's a little tea room called The Copper Kettle. It does the best scones in the Dales, and it's run by a woman called Agnes Pike.
-ELLIE: Agnes is sixty-seven. She keeps bees, she wears enormous glasses, and she never, ever forgets anything you tell her.
-ELLIE: And before she came to Thornby and started making scones, she was a detective. A real one. A Detective Inspector with West Yorkshire Police, for thirty years.
-ELLIE: People in the [[neighbourhood]] say she once caught a bank robber with nothing but a teapot. [[Believe it or not]], some of them say it was a very small teapot. I don't know if that's true. I've never asked. I'm a bit scared of her.
-[sfx doorbell]
-ELLIE: The tea room was closed, but the light was on. I rang the bell.
-ELLIE: The door opened. Agnes Pike looked down at me through her enormous glasses.
-ELLIE: I was going to say a lot of things. I had a whole speech ready. But all that came out was:
-ELLIE (nervous): Mrs Pike, somebody stole our cow, and they put her collar on a goat.
-[pause 1.0]
-ELLIE: She looked at me for a long moment. Then she opened the door a little wider.
-ELLIE: And she said the four words that changed everything.
-[bgm off]
-[pause 0.6]
-AGNES (dry): You'd better come in.
-[music mystery.8 14]
+POPPY: I had looked at that map almost every Saturday for two years. And I had never once seen the back of it.
+[music mapmaker 14]

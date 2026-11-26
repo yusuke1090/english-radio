@@ -1,192 +1,137 @@
-title: Pole Pole (2/3)
+title: Footprints (2/3)
 date: 2026-11-12
-description: Part 2 – Haruto tells his side. A model that was too confident, an apology to an old farmer, forty-five years of rain written in school exercise books, and a phone that buzzes at two in the morning.
-voice: HARUTO = en-HK-SamNeural
-voice: NEEMA = en-TZ-ImaniNeural
-voice: JOSEPH = en-TZ-ElimuNeural -10% -8Hz
-voice: ZAWADI = en-US-AnaNeural
-voice: GRACE = en-KE-AsiliaNeural -4Hz
-voice: LEMA = en-KE-ChilembaNeural
-voice: ISHIDA = ko-KR-HyunsuMultilingualNeural
+description: Part 2 – Grandpa Walt tells his side. The Swahili coast, the monsoon winds, an old caravan town called Bagamoyo, the story of Zanzibar from cloves to the slave market – and a phone call he has waited sixty years for.
+voice: WALT = en-US-ChristopherNeural -12% -10Hz
+voice: ZOE = en-US-AriaNeural +4% +6Hz
+voice: KAREN = en-US-JennyNeural +2%
+voice: BARAKA = en-US-EricNeural -2%
+voice: SALMA = en-GB-SoniaNeural +2%
+wordsbgm: family-guitar
 
 # Cold open
-[amb night 0.5]
-HARUTO (calm): In Japanese, we have a word. "Ganbaru."
-HARUTO (calm): It means to try your hardest. To never [[give up]]. To keep going, even when it's difficult, even when you're tired. When you're a child, your parents say "ganbatte" before a test. Your teachers say it before a race. Your boss says it every day.
-HARUTO (calm): I was very good at ganbaru. I was the best.
-HARUTO (quiet): That was my problem.
+[amb waves 0.5]
+WALT (calm): For two thousand years, the [[coast]] of East Africa has lived by the wind.
+WALT (calm): From November to March, the wind blows from the north-east, from Arabia and India, and the ships come south. From April to September, it turns round, and blows from the south-west, and the ships go home.
+WALT (calm): Twice a year, like breathing. In, and out. And everything that this coast became, its language, its cities, its food, its music, its tragedies, came in on that wind.
 [amb off]
-[music space.106 16]
+[music taarab 18]
 
-# Niigata
-[bgm piano.107 0.12]
-HARUTO: My name is Haruto Mori. I'm twenty-nine. I'm a software engineer. And before I went to Tanzania, I had never been further from Tokyo than Seoul, for a weekend, for a conference.
-HARUTO: Neema has told you about the beginning. The suitcases. The timetable. The ugali in my ear. That's all true. I'm not [[proud]] of the timetable.
-HARUTO: But she didn't know why I was there. Not really. So let me tell you.
-HARUTO: My grandfather was a rice farmer, in Niigata, on the west coast of Japan. It's snow country. In winter, the snow is taller than a man. In summer, the rice fields go on and on, green and shining, as far as you can see. Niigata rice is famous. People say it's the best in Japan. My grandfather said it's the best in the world. He was not a [[modest]] man.
-HARUTO: When I was a boy, I spent every summer holiday with him. Planting, weeding, watching the water in the paddies. He taught me to look at the sky in the morning and guess the weather. He was usually right. I thought he was a magician.
-HARUTO: But none of his children wanted to be farmers. My father went to Tokyo to work in an office. My aunt went to Osaka. That's the story of rural Japan. All the young people leave. The farmers get older and older. When my grandfather was eighty-one, he couldn't work the fields any more, and there was nobody to [[take over]]. So the fields were abandoned. Now, they're full of weeds. Wild grass, as tall as my shoulder, where the best rice in the world used to grow.
-HARUTO: When I studied engineering, I had a dream. I wanted to build technology that would help farmers. Make farming easier. So maybe young people would want to do it again. That's why I joined Amagumo. And that's why, when they asked who wanted to go to Tanzania, I put my hand up before anyone else.
-HARUTO: My mother cried. My boss said, "Ganbatte." And I went.
+# The Confession
+[bgm family-guitar 0.11]
+WALT: My name is Walter Becker. Walt. I'm eighty-two years old. For forty years I taught American history to teenagers in Chicago, which means I've spent most of my life explaining things that happened before my students were born, to people who would rather be somewhere else.
+WALT: My granddaughter Zoe told her mother about the letters at breakfast, the morning after Olduvai. She was very brave. She told her very quickly, between the toast and the eggs. And my daughter Karen put down her coffee, and looked at me for a long time, and then she said:
+KAREN: Dad. You were in the [[Peace]] Corps? In Africa? For two years? And you never told me?
+WALT: It never came up, honey.
+KAREN: It never came up! Dad, you told me about the Battle of Gettysburg every Thanksgiving for twenty years! It came up!
+WALT: She was angry for about a day. Then she was [[curious]]. And by the time we flew to Dar es Salaam, on the coast, she'd read all of Daudi's letters twice, and she was more [[determined]] than I was to find him.
 [bgm off]
 
-# The Numbers
-[bgm spooky.108 0.12]
-HARUTO: So now you know who I was, the night I sat in the guest house in Kisima, looking at the soil [[sensors|sensor]] going from green, to yellow, to orange. Twenty-five days without rain.
-HARUTO: Two thirds of the village had planted because of my app. Because of me. Because I stood under that fig tree and said, "I believe it's a good time to plant."
-HARUTO: Every morning, I walked past the fields. The young maize had stopped growing. The leaves were curled up, grey-green, like paper. Some of the plants had already died. Women were walking from the well with buckets on their heads, again and again, trying to save a few rows. Children too. Small children, carrying water for plants that I had killed.
-HARUTO: People didn't shout at me. That was the worst part. In Japan, maybe they would be polite and silent. Here, they were polite and kind. Mama Grace still brought me food. The children still followed me. But when I said hello, people looked away a little bit faster.
-HARUTO: Mr Lema, the cooperative chairman, came to see me on the twentieth day.
-LEMA (angry): Mr Mori. People are asking me questions. I told them to trust the machine. I told them it was science. My own brother planted four acres. What do I tell him?
-HARUTO: I didn't know what to tell him. I said, "I'm sorry." He said, "Sorry doesn't buy seed." And he was right.
-HARUTO: So I did what engineers do when they don't know what to say. I opened my laptop, and I looked at the data.
+# Haven of Peace
+[amb waves 0.3]
+[bgm dansi 0.11]
+WALT: Dar es Salaam is the biggest city in Tanzania now. More than five million people. Traffic, markets, music from every shop, glass towers, and the Indian [[Ocean]] shining at the end of every street.
+WALT: When I first landed there in 1964, it was a sleepy port town with wide streets and old German buildings, and I thought it was the most exciting place I had ever seen. It's even more exciting now. And much, much louder.
+BARAKA: The name comes from Arabic. "Dar es Salaam". It means "house of peace", or "haven of peace". A sultan from Zanzibar founded the town in the 1860s, as a quiet place by a safe harbour. It was the capital of Tanzania for many years. Officially, the capital is now Dodoma, in the middle of the country. But if you ask most people where things happen, they will say Dar.
+WALT: Baraka took us to the National [[Museum]], and then to the fish market by the harbour, where the fishermen bring in their catch at dawn and sell it straight from the boats. And then to the edge of the water, where the old wooden boats were pulled up on the sand.
+WALT: Dhows. Long wooden boats with tall triangular sails. They've been sailing this coast for more than a thousand years. Built by hand, with wooden planks, the same way for centuries. They used to be sewn together with rope made from coconut fibre, instead of nails.
+ZOE: Sewn? Like a shirt?
+BARAKA: Like a shirt. A very big, very wet shirt. Today they use nails. But the shape is the same.
 [bgm off]
 
-# What Went Wrong
-[bgm space.109 0.1]
-HARUTO: I worked for three nights. And slowly, I understood what had happened. I'll try to explain it simply, because it's important.
-HARUTO: A computer model learns from data. It looks at what happened in the past, finds the patterns, and uses them to [[predict]] the future. That's all machine learning is. Very fast pattern-finding.
-HARUTO: But a model is only as good as the data you give it. And my model had learned mostly from satellite data. Satellites are wonderful. They can see the whole world. But they see it from very, very far away. Each little square of satellite data covered an area much bigger than Kisima. It saw the whole region as one place.
-HARUTO: But Kisima isn't the whole region. It's a small village on the edge of a [[valley]], with a mountain on one side and a big dry plain on the other. The wind does strange things there. The rain does strange things there. Things that a satellite, a thousand kilometres up, can't see.
-HARUTO: And there was another problem. The model had seen thousands of normal [[seasons|season]]. It knew what a normal start to the rains looks like. But a false start, when the rain begins and then stops for a month, is rare. It didn't have enough examples to learn it. So when the first rain came, the model saw the pattern it knew, and it said, very confidently, "This is it. Eighty-two percent."
-HARUTO: Eighty-two percent. I'd been so proud of that number. I put it in my presentation in big red letters.
-HARUTO: But here is what I learned, too late. Eighty-two percent is not a promise. It means that in about one case out of five, you're wrong. And for a farmer who can only plant once, one in five is not a small number. It's the difference between eating and not eating.
-HARUTO: I had been [[accurate]] on [[average]]. But farmers don't live on average. They live one season at a time.
-HARUTO: My model was [[confident]]. I was confident. And confidence is not the same thing as being right.
+# The Swahili Coast
+[bgm dhow 0.11]
+WALT: I want to explain something about this coast, because when I was a young man, I didn't understand it, and it embarrasses me now.
+WALT: When I came here in 1964, I had the same picture of Africa that most Americans had in those days. [[Villages|village]]. Jungle. Animals. A place without history, until the Europeans arrived. That's what our textbooks said, more or less. I taught that to my own students in Chicago, in the early years. I'm ashamed of it.
+WALT: Because this coast had great cities when London was a muddy little town. Stone cities, with mosques and palaces, and markets full of goods from all over the world. They traded gold and ivory from the interior of Africa, for cloth from India, glass beads from Persia, and porcelain from China. Thanks to that wind, the monsoon, East Africa was connected to the whole Indian Ocean world, for more than a thousand years.
+WALT: And out of all of that trade and travel, a new [[culture]] grew. The Swahili culture. And a new language. Kiswahili. It's an African language, a Bantu language, with African grammar at its heart. But it took in many words from Arabic, and from Persian, and later from Portuguese, and Hindi, and English. The word "Swahili" itself probably comes from an Arabic word meaning "the coasts". The people of the coast.
+BARAKA: Today, Swahili is spoken by many millions of people across East and Central Africa. In Tanzania, Kenya, Uganda, the Congo, and more. It's one of the most widely spoken languages in Africa. And it was born here, on the beaches, between the traders.
 [bgm off]
 
-# Pole
-[bgm acoustic.110 0.12]
-HARUTO: I want to tell you something funny, because this part of the story needs something funny.
-HARUTO: For my first three weeks in Kisima, I thought everybody was apologising to me.
-HARUTO: I would trip over a stone, and somebody would say "Pole!" I would hit my head on a low door, "Pole!" I got sunburned, "Pole, pole!" I learned in my first lesson that "pole pole" means "slowly, slowly". So I thought "pole" meant "sorry". And I thought, wow, Tanzanian people are even more polite than Japanese people. They say sorry when it isn't their fault.
-HARUTO: Then Neema explained. "Pole" doesn't mean "I'm sorry, it was my mistake." It means "I'm sorry for what happened to you." It's sympathy. It means: I see that you're hurt, and I feel it with you.
-HARUTO: And when the rain stopped, I heard that word everywhere. Farmers whose seeds were dying in the ground walked past me and said "Pole, Haruto." To me. They were the ones losing everything. And they were saying sorry to me, because they could see I was suffering too.
-HARUTO: I've never been so ashamed, and so [[grateful]], at the same time.
+# Kilwa
+[bgm dhow 0.11]
+WALT: The greatest of the old cities on this coast was Kilwa. It's on an [[island]] in the south of Tanzania. We didn't go there on this trip. It's a long way, and my knees have opinions. But I want to tell you about it, because it's one of my favourite stories.
+WALT: In 1331, a famous traveller from Morocco, Ibn Battuta, visited Kilwa. He spent his life travelling, about thirty years, all over the Muslim world, from Spain to China. And he wrote that Kilwa was one of the most beautiful and well-built cities in the world.
+WALT: Kilwa controlled the gold trade. It made its own copper coins. And here's the extraordinary part. In 1944, an Australian serviceman on a tiny island off the north coast of Australia found some old coins in the sand. Some of them were from Kilwa. Nobody knows for sure how they got there. A ship blown off course? Traders passing them on, from hand to hand, across the ocean? It's still a mystery.
+ZOE: African coins in Australia. Hundreds of years before Captain Cook.
+WALT: That's the kind of history they didn't put in my textbooks, Zoe.
 [bgm off]
 
-# The Apology
-[amb birds 0.5]
-[bgm afro.111 0.1]
-HARUTO: On the twenty-sixth day, I put on a clean shirt, and I walked to Mzee Joseph's house.
-HARUTO: In Japan, when you make a big mistake, you apologise properly. You go to the person, you bow deeply, you say clearly what you did wrong, and you don't make excuses. It's called "owabi". It's very serious.
-HARUTO: Mzee Joseph was sitting outside, on his wooden stool, under a small tree. I stood in front of him and bowed. A real bow. Ninety [[degrees|degree]]. And Zawadi translated, although I think he understood my English better than he pretended.
-HARUTO (serious): Mzee. I was wrong. My machine was wrong, and I was wrong to trust it so much. You told us to wait, and I told people to plant. Many families have lost their seed because of me. I'm very sorry. I don't have an excuse.
+# The Portuguese and the Sultans
+[bgm taarab 0.10]
+WALT: Then, in 1498, a Portuguese ship came around the bottom of Africa. Its captain was Vasco da Gama, looking for a sea [[route]] to India. He sailed up this coast. And the Portuguese saw how rich the Swahili cities were. And they came back. With guns.
+WALT: In 1505, they attacked Kilwa and took it. For the next two hundred years, the Portuguese tried to control the coast and its trade, with forts and warships and taxes. The Swahili cities never really accepted them. There were rebellions, and wars, and sieges.
+WALT: Finally, in the late 1600s, the Swahili cities got help from the Sultan of Oman, in Arabia. And together, they pushed the Portuguese out. But then, of course, the Omanis stayed. That's the way it usually goes, in history.
+BARAKA: And in 1840, the Sultan of Oman, Seyyid Said, did something remarkable. He moved his capital. From Muscat, in Arabia, all the way to Zanzibar. An island off the coast of Tanzania. Because that's where the money was.
+WALT: And the money was cloves.
+[bgm off]
+
+# Zanzibar
+[amb waves 0.4]
+[bgm taarab 0.11]
+WALT: We took the ferry to Zanzibar. Two hours across a blue, blue sea. And the first thing you notice, when you get off the boat, is the smell. Cloves. Cinnamon. The sea. Grilled fish. Woodsmoke. It's the smell of four hundred years of trade.
+WALT: Sultan Said planted clove trees all over Zanzibar and its sister island, Pemba. Cloves are the dried flower buds of a tree. Small, brown, shaped like tiny nails, with a strong sweet smell. People used them for cooking, for medicine, for [[preserving|preserve]] food. And within a few [[decades|decade]], these two little islands were producing most of the world's cloves. Zanzibar became one of the richest places in the whole Indian Ocean.
+WALT: The old part of Zanzibar City is called Stone Town. It's a World [[Heritage Site]]. A maze of narrow streets, too narrow for cars, with tall white houses, balconies, mosques, churches, Hindu temples, and children playing football in every little square.
+WALT: And the doors. Stone Town is famous for its doors. Huge, heavy wooden doors, carved by hand with flowers and chains and patterns from the Koran. Some of them have big brass points sticking out of them. Our guide in Stone Town, a woman called Salma, told us about them.
+SALMA: The [[tradition]] of brass points comes from India. People say that in India, they were put on doors to stop elephants from pushing them open. Here in Zanzibar, we've never had any elephants in town. So they were really for decoration. To show you were rich. A door was like a business card. The bigger the door, the more important the family.
+ZOE: That's a very [[expensive]] business card.
+SALMA: The best kind. And here's a little piece of trivia for you. Do you know who was born in a house just around this corner? In 1946? A little boy called Farrokh Bulsara. His family were Parsis, originally from India. His father worked for the British [[government]] here. When he grew up and moved to England, he changed his name. To Freddie Mercury.
+ZOE: No! Freddie Mercury? From Queen? He was from Zanzibar?
+SALMA: He was. He lived here until he was about eight. Everybody who visits wants to see the house. Some people cry. Mostly the ones who are your grandfather's age.
+WALT: I did not cry. I had something in my eye. It's very dusty in Stone Town.
+[bgm off]
+[amb off]
+
+# The Market
+[bgm tension-cello 0.10]
+WALT: But Salma also took us somewhere else. And here, the music stops.
+WALT: Because Zanzibar's wealth had a terrible side. The clove plantations needed workers. And those workers were, in many cases, enslaved people. Men, women and children, captured in the interior of Africa, in what's now Tanzania, Malawi, the Congo, and marched hundreds of kilometres to the coast. Many of them died on the way. Those who survived were brought here, to Zanzibar, and sold in the market. Some stayed on the islands. Others were sent to Arabia, Persia, and further.
+WALT: Zanzibar had one of the largest slave markets in East Africa. In the middle of Stone Town.
+SALMA: In 1873, under strong pressure from Britain, the Sultan of Zanzibar closed the slave market. And on the site of the market, an Anglican church was built. Christ Church Cathedral. People say that the altar stands where the whipping post used to be.
+SALMA: Next to the church, there's a memorial. Five figures, carved in stone, standing in a pit in the ground, with real chains around their necks. Chains that were used at the time.
+WALT: We stood in front of that memorial for a long time. Nobody said anything. Then Karen took my hand. And I realised that she was crying, and so was Zoe, and so was I. And not because of dust.
+WALT: I'm a history teacher. I taught the history of slavery in America for forty years. I've stood in the old slave markets of Charleston and New Orleans. But I had never thought, really thought, about the other side of the story. The African side. The villages that lost their children. The roads to the coast. The markets here, in the east, as well as in the west.
+WALT: History is never just one story. It's always a lot of stories at the same time. And some of them are very heavy to carry.
+[bgm off]
 [pause 1.0]
-HARUTO: For a long time, he didn't say anything. He just looked at me. Then he said something to Zawadi in Swahili.
-ZAWADI: He says, um, sit down. He says your back will break if you keep bending like that.
-HARUTO: So I sat down on the ground next to him. And he said:
-JOSEPH (calm): In seventy-four years, I have met many experts. People from the [[government]]. People from the big organisations. White people, Chinese people, people from Dar es Salaam in nice shoes. They come to tell us how to farm. When things go wrong, they explain. They explain why it was the weather. Why it was the market. Why it was the farmers.
-JOSEPH (calm): You are the first one who came to say, "I was wrong."
-JOSEPH (calm): That is a good beginning. Now, come. Walk with me.
+
+# Bagamoyo
+[bgm family-guitar 0.11]
+WALT: Back on the mainland, we drove north from Dar es Salaam to a small town called Bagamoyo. Today, it's quiet. Old buildings with crumbling walls, palm trees, an art college, fishermen mending their nets on the beach.
+WALT: But in the 1800s, Bagamoyo was the end of the great caravan route. The long road from Lake Tanganyika, about twelve hundred kilometres to the west, all the way to the coast. Caravans of hundreds, sometimes thousands of people, carrying ivory, and, too often, leading enslaved people in chains.
+BARAKA: There's a popular story about the name Bagamoyo. In Swahili, "bwaga moyo" can mean "lay down your heart". Some people say it was what the captives said, or felt, when they reached the coast and knew they would never see home again. Others say it was what the porters said, at the end of a long journey, when they could finally rest. Historians [[argue]] about it. But both stories are true, in a way. It was a place where many people put their hearts down.
+WALT: And Bagamoyo is also where one of the strangest journeys in history came to an end.
 [bgm off]
 
-# The Signs
-[amb birds 0.6]
-[bgm acoustic.112 0.12]
-HARUTO: We walked very slowly. Pole pole. He stopped every few metres to show me something.
-HARUTO: First, the ants. There was a line of ants crossing the path, from a low place near the dry riverbed up to a higher place under a rock. Each ant was carrying a small white egg.
-JOSEPH: When the ants move their eggs to high ground, the big rain is coming. They don't want their children to drown. Today, they've started. Last month, when your machine said "plant", they didn't move.
-HARUTO: Then a tree. A big tree at the edge of the field, with new green leaves just beginning to open on its dry branches.
-JOSEPH: Many trees here put out their leaves before the rain, not after. They know. They've been doing this for a thousand years. Look at its leaves. Two weeks ago, nothing. Now, look.
-HARUTO: And then he stopped, and held up one finger, and said "Sikiliza." Listen.
-HARUTO: From somewhere in the trees, a bird was calling. Three notes, going down. Over and over. It sounded like it was saying something.
-JOSEPH: That is the rain bird. He comes from far away, every year, before the rains. When he starts calling, the rain is near.
-HARUTO: Later, I looked it up. It's a real bird, a kind of cuckoo, the red-chested cuckoo. It [[migrates|migrate]], and in many parts of eastern and southern Africa, people know it as the bird that calls before the rain. In South Africa, some people say its call sounds like "it will rain, it will rain".
-HARUTO: I stood there, listening, and I felt something very strange. I felt like I was back in Niigata. Ten years old. Standing next to my grandfather, at six o'clock in the morning, while he looked at the clouds over the mountains and told me if it was going to rain.
-HARUTO: I had forgotten. I had forgotten that before satellites, before computers, before me, there were people who knew the sky. Not with numbers. With a whole lifetime of watching.
-[amb off]
+# Dr Livingstone
+[bgm safari 0.10]
+WALT: You've probably heard of David Livingstone. A Scottish missionary and explorer, who spent thirty years travelling in Africa, and who became one of the most famous men in Victorian Britain. He was strongly against the slave trade, and he wrote about its horrors, and that helped to turn British [[public opinion]] against it.
+WALT: In the late 1860s, he disappeared. Nobody in Europe heard from him for years. And so an American newspaper sent a reporter to find him. A man called Henry Morton Stanley.
+WALT: Stanley left from right here, from Bagamoyo, in 1871, with a huge caravan. It took him about eight months to reach a town called Ujiji, on the shore of Lake Tanganyika, in the west of what is now Tanzania. And there, according to Stanley, he walked up to a thin, sick old white man in front of a crowd, took off his hat, and said: "Dr Livingstone, I presume?"
+ZOE: I've heard that! I didn't know it was real.
+WALT: Well. That's the interesting thing. Stanley wrote that he said it. But the pages for that day are missing from his diary. Some historians think he invented the line afterwards, because it sounded good. It's a reminder, Zoe. The most famous words in a story are not always the ones that were really said.
+WALT: Livingstone refused to go home with Stanley. He stayed in Africa. And in 1873, he died in a village in what's now Zambia. And then his two African companions, Chuma and Susi, did something astonishing. They carried his body, wrapped and dried, more than a thousand kilometres, through forests and swamps, for months, all the way back here, to Bagamoyo. So that he could be sent home to Britain. He's buried in Westminster Abbey in London.
+BARAKA: Everybody remembers Stanley and Livingstone. Very few people remember Chuma and Susi. But without them, he would have been buried in an unmarked grave, and forgotten. I always tell their names to my visitors. That's my small job.
+WALT: And I'm telling them to you now.
 [bgm off]
 
-# The Exercise Books
-[bgm piano.113 0.12]
-HARUTO: When we got back to his house, Mzee Joseph said something to Zawadi, and she went inside. She came back with a cardboard box. And inside the box were school exercise books. Old ones. Dozens of them. The covers were faded and soft, and some of them had been eaten a little by insects.
-HARUTO: He opened the first one. On the first page, in neat, careful handwriting, was a date. Nineteen seventy-nine.
-HARUTO: And underneath, a list. Every day. A date, and a number.
-JOSEPH: In nineteen seventy-nine, a teacher at the mission school gave me a rain gauge. A little plastic tube, with numbers on the side. He said, "Joseph, you're a clever man. Every morning, [[measure]] the rain, and write it down." So I did.
-HARUTO: Every morning?
-JOSEPH: Every morning. Forty-five years. When I was sick, my wife did it. When I went to my daughter's wedding in Moshi, my neighbour did it. Every morning.
-HARUTO: I turned the pages, and my hands were shaking. Because it wasn't just the rain. In the margins, in smaller writing, he had written other things. "First call of the rain bird." "Ants moving." "Wind from the east." "Mango trees flowering." "Planted maize." "[[Harvest]]: good." "Harvest: very bad. Rain stopped after first week."
-HARUTO: Forty-five years of daily [[rainfall]]. Measured in one place. In this village. Together with forty-five years of the signs, and what happened afterwards.
-HARUTO: Do you understand what this was? For an engineer, for someone who builds models from data, this was like finding gold. No, better than gold. This was the [[data set]] I had been missing. The local data that the satellite could never see. And it had been sitting in a cardboard box, under a bed, two hundred metres from my guest house, the whole time.
-HARUTO (excited): Mzee. Can I... can I [[borrow]] these? Can I put them in the computer?
-JOSEPH: They are for the village. If they help the village, take them.
-[bgm off]
-
-# Zawadi
-[amb night 0.5]
-[bgm lofi.114 0.12]
-HARUTO: For the next five nights, Zawadi and I sat at Mama Grace's kitchen table, with a solar lamp and my laptop. I photographed every page, and Zawadi read the numbers out loud, and I typed them in. Sixteen thousand days.
-ZAWADI: Okay, March fourteenth, nineteen eighty-seven. Twelve millimetres. And it says, like, "the cow called Shida had twins". Do you want the twins?
-HARUTO: Yes. I want everything.
-ZAWADI: Okay, so, March fifteenth, zero. March sixteenth, zero. Oh my gosh, Haruto, this is so boring. How do you do this job?
-HARUTO: It's not boring. Every number is a morning in your grandfather's life.
-ZAWADI: That's actually kind of beautiful. But it's still boring.
-HARUTO: Zawadi is the smartest person I met in Tanzania. Twelve years old. On the third night, she asked me what I was doing on my laptop, so I showed her the code. On the fourth night, she found a bug in it. A real bug. A mistake in my program, that I hadn't seen.
-ZAWADI: You put twenty-nineteen instead of nineteen-ninety-two. See? So it thinks it rained, like, in the future.
-HARUTO: I said, "Zawadi, when you're older, you should be an engineer." And she looked at me like I was very stupid, and said:
-ZAWADI: Uh, obviously? I've been planning that since I was, like, eight.
-HARUTO: And when the data was all in, I built a new model. It used the satellite data, like before. But now it also used Mzee Joseph's forty-five years of local rainfall. And the signs. When the rain bird called. When the ants moved. When the wind changed.
-HARUTO: And the first thing it showed me was something that Mzee Joseph already knew. In Kisima, false starts are not rare at all. They happen about one year in four. And in almost every one of those years, the old signs, the ants, the bird, the trees, were late. The first rain came, but the signs said "not yet".
-HARUTO: The signs had been right all along. My model had just never been taught to listen to them.
-[amb off]
-[bgm off]
-
-# Tokyo Calls
+# The Call
+[amb night 0.4]
+[bgm family-guitar 0.11]
+WALT: All this time, Baraka had been helping us look for Daudi.
+WALT: He'd called the school in Moshi. It's still there. Much bigger now, with nine hundred students and a computer room. But nobody in the office had heard of a Daudi Kimaro from 1965. He'd called a friend at the education office. He'd called a cousin who knew some people from the Kimaro family. The Kimaros are a big family in the Kilimanjaro region. There are a lot of them. It was like looking for a Smith in Chicago.
+WALT: And I was starting to accept it. I told myself, Walt, you're eighty-two. He'd be seventy-six. It's been sixty years. You've had a wonderful trip. You've shown your family the coast. Let it go.
+WALT: On our last night on the coast, we were sitting outside the hotel in Bagamoyo, eating grilled fish with our fingers, when Baraka's phone rang.
 [sfx ringtone]
-[bgm mystery.115 0.12]
-HARUTO: On the thirtieth day, my boss called from Tokyo. Mr Ishida.
-ISHIDA (serious): Mori-kun. I've seen the reports. The farmers have lost their crops. The development fund is asking questions. The investors are asking questions. This is very bad for the company.
-HARUTO: Ishida-san, I understand. But I've found something important. A local data set, forty-five years, and the new model is much better, and...
-ISHIDA: I'm sorry. The decision has been made. The project is finished. You're coming home. Your flight is booked for next Thursday.
-HARUTO: Next Thursday. Eight days.
-HARUTO: And then, for the first time in my whole working life, I said no to my boss.
-HARUTO (serious): No. I'm sorry, Ishida-san. I can't leave yet. People here lost their seed because of our app. I won't run away. Give me until the end of the season. If I fail, I'll pay for my own flight.
+WALT: He walked away to answer it. He talked for a long time, in Swahili, very fast. I understood perhaps one word in five. My Swahili is sixty years old, and it's very rusty. But I heard him say one name. Twice.
+WALT: Then he came back to the table. And he sat down. And he looked at me with a very strange expression.
+BARAKA: Mzee Walt. That was my cousin. He has found a Daudi Kimaro. A retired teacher. Seventy-six years old. He lives in a village above Moshi, on the slopes of Kilimanjaro.
+WALT: I couldn't speak.
+BARAKA: My cousin went to his house this afternoon. He showed him a photograph of you, from your phone. And the old man looked at it for a long time. And then he said, in English: "Mr Becker. He always lost his glasses."
+ZOE: Grandpa...
+BARAKA: And then he said one more thing. He said: "Tell him I have been keeping something for him. For fifty-five years. Tell him to come."
+[bgm off]
+[amb off]
 [pause 1.0]
-ISHIDA: ...You've changed, Mori-kun.
-HARUTO: I'm learning to walk slowly.
-ISHIDA: Two weeks. I can give you two weeks. Don't make me regret it.
-[bgm off]
-
-# Replanting
-[bgm afro.116 0.12]
-HARUTO: There was one more meeting under the fig tree. And this time, I didn't bring a presentation.
-HARUTO: I stood up in front of the whole village, and I told them everything. What went wrong with the model. Why it was too confident. What I had found in Mzee Joseph's exercise books. And what the new model said.
-HARUTO: The new model, and the old signs, said the same thing. The real rains were coming. Soon. Within two weeks.
-HARUTO: The families who had lost their seed had a problem, though. They had no seed left, and no money to buy more. So Neema made about a hundred phone calls. Her organisation, and the cooperative, and a seed company in Arusha, found a way to get new seed for every family that had lost theirs. A special kind of maize that grows faster, so it could still be harvested in time. And it can survive dry spells better.
-LEMA: My brother says thank you. And he says, this time, he will wait for Mzee Joseph to plant first.
-HARUTO: And then Mzee Joseph stood up, and said something that made everybody go quiet.
-JOSEPH (serious): The young man was wrong. And then he did a hard thing. He came and said he was wrong. In my life, I have seen many men who would rather lose their crops than say those words. This one will learn. Let him stay.
-[bgm off]
-
-# The Clouds
-[amb wind]
-[bgm spooky.117 0.12]
-HARUTO: On the fortieth day, the wind changed. It came from the east.
-HARUTO: On the forty-first day, the rain bird called all morning. The ants had finished moving their eggs.
-HARUTO: And on the forty-second day, in the late afternoon, [[enormous]] clouds began to build up over the mountain. Grey at the bottom, white at the top, taller than anything I had ever seen in Japan. The air felt heavy. The goats went quiet. Even Data, my chicken, went and sat under the bed.
-HARUTO: Mzee Joseph stood outside his house, with his stick, looking at the mountain. I went and stood next to him.
-JOSEPH (quiet): Tonight.
-HARUTO: Not "maybe". Not "eighty-two percent". Just "tonight".
-HARUTO: Now, there's one more thing you need to know. When we first installed the sensors, I put one in a strange place. Not in a field. In the dry riverbed, above the village. A water-level sensor. Sensor number seventeen. In the [[dry season]], the riverbed is just sand and stones. Children play football in it. I put the sensor there almost as an experiment, because I had one left over.
-HARUTO: I didn't think about it again. Not until that night.
-[amb off]
-[bgm off]
-[amb rain]
-[sfx thunder]
-[bgm mystery.118 0.12]
-HARUTO: The rain started at about ten o'clock. Not soft rain. Heavy, crashing rain, like someone was emptying a swimming pool over the village. The thunder was so loud that the windows shook. I lay in bed, listening, and I felt... happy. It's here. The real rain. The seeds will grow.
-HARUTO: I fell asleep.
-HARUTO: And at two in the morning, my phone woke me up.
-[sfx buzz]
-HARUTO: An alert. From the app. A red one. I'd never seen a red one before. I'd programmed it months ago and forgotten about it.
-HARUTO (quiet): "Sensor seventeen. Water level rising. Rate of rise: very high."
-HARUTO: I looked at the graph. The line was going straight up.
-HARUTO: Somewhere up on the mountain, where the storm had been worst, a huge amount of water was coming down. Down into the dry riverbed. Down towards the village. Towards the low fields, by the river, where three families had built new houses last year, because the land there was cheap.
-HARUTO: I put on my shoes. I didn't tie them. I ran out into the rain.
-HARUTO: I ran to the only person I knew who would understand.
-[sfx knock]
-HARUTO (shout): Mzee! Mzee Joseph! Wake up! The river is coming!
-[amb off]
-[bgm off]
-[music mystery.119 14]
+WALT: I reached up to touch my glasses. Out of habit.
+WALT: They were on my head. Of course they were.
+[music taarab 14]

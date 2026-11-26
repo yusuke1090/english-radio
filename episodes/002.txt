@@ -1,210 +1,175 @@
-title: Duchess Is Missing (2/3)
+title: The Mapmaker's Trap (2/3)
 date: 2026-11-02
-description: Part 2 – retired detective Agnes Pike takes the case. Boot prints, a goat who loves ginger biscuits, and a drone that saw something at two in the morning.
-voice: AGNES = en-GB-LibbyNeural -6% -5Hz
-voice: ELLIE = en-GB-MaisieNeural
-voice: TOM = en-GB-ThomasNeural
-voice: WALTER = en-IE-ConnorNeural -12% -10Hz
-voice: VICTOR = en-GB-RyanNeural -4% -6Hz
-voice: DELANEY = en-US-SteffanNeural
-voice: JOSH = en-CA-LiamNeural +4% +6Hz
-voice: OKAFOR = en-NG-EzinneNeural
+description: Part 2 – retired map librarian Ruth Kemble takes the case. Writing that shows through old paper, a stuffed fox with a secret, a newspaper from 1931, and a curator who has something to confess.
+voice: RUTH = en-GB-LibbyNeural -8% -6Hz
+voice: POPPY = en-GB-MaisieNeural
+voice: FINCH = en-GB-RyanNeural -4% -2Hz
+voice: CALVIN = en-US-GuyNeural -4%
+voice: DIANE = en-GB-SoniaNeural +2%
+voice: ARTHUR = en-GB-ThomasNeural -12% -10Hz
+voice: HALE = en-GB-LibbyNeural +4% +4Hz
+wordsbgm: words-guitar
 
 # Cold open
-[sfx tick]
-AGNES (dry): Thirty years in the police teaches you three things.
-AGNES (dry): One. Everybody lies. Not always about big things. But everybody lies.
-AGNES (dry): Two. A cup of tea solves more problems than a pair of handcuffs.
-AGNES (dry): And three. The answer is usually standing right in front of you. Quite often, it's eating a biscuit.
-[music mystery.9 16]
-
-# The Copper Kettle
-[bgm piano.2]
-AGNES: My name is Agnes Pike. For thirty years I was a detective with West Yorkshire Police. I've chased burglars across rooftops in Bradford. I've sat in cold cars all night outside houses in Leeds, eating cold chips and waiting for people who never came out.
-AGNES: Four years ago, I retired. I bought a little tea room in Thornby, I got three hives of bees, and I promised myself I would never [[investigate]] anything ever again.
-AGNES: For four years, the most serious crime in Thornby was somebody stealing the flowers from the churchyard. It [[turned out|turn out]] to be a deer.
-AGNES: I'll be honest with you. I was bored out of my mind.
-AGNES: So when Ellie Hartley rang my doorbell on Wednesday night and said, "Somebody stole our cow and they put her collar on a goat," I tried very hard to look serious. But inside, I was [[delighted]].
-AGNES: I sat her down in the kitchen, behind the tea room, and I made her a hot chocolate. Then I asked her to tell me everything. From the beginning. Slowly.
-AGNES: She took out a little notebook. That's when I started to like her.
-ELLIE: One. The barn door was bolted from the outside. Two. There were no tyre marks. Three. Bess didn't bark. Four. Somebody put Duchess's collar on a goat. Five...
-AGNES: She stopped.
-AGNES: And five?
-ELLIE (sad): Five. A man from a company called Northstar Genetics came to see my dad on Tuesday. I think Dad's going to sell her. He won't tell me.
-AGNES: She looked at her hot chocolate for a long time. I didn't say anything. Sometimes the best thing a detective can do is keep quiet.
-AGNES: Then I said, "Right. I'll help you. On two conditions. First, you do exactly what I say. Second, no more posting things on the internet."
-ELLIE: Why not?
-AGNES: Because, Ellie, whoever took that cow is reading it too.
-[bgm off]
-
-# The Barn
-[bgm mystery.10]
-[amb birds]
-AGNES: On Thursday morning I was at Hartley Farm at seven o'clock, in my wellies, with my old notebook. Tom Hartley didn't look pleased to see me. Farmers don't like people who ask questions. Neither do criminals. It's one of the things they have in common.
-TOM: With respect, Mrs Pike, the police have already been.
-AGNES: I'm sure they have. I'm only here for a look. Pretend I'm a tourist.
-AGNES: I started with the barn door. The one at the back, leading out to the lane. A heavy wooden door, with a big iron bolt on the outside.
-AGNES: Now, [[bear in mind]] what a thief is like. A thief is in a hurry. A thief is nervous. When a thief takes something, he leaves the door open behind him and runs.
-AGNES: But this thief had closed the door. And bolted it. Neatly. So that the other seventy-nine cows wouldn't wander out into the lane.
-AGNES: In my experience, thieves don't close gates. Farmers do. It's an [[instinct]]. You grow up on a farm, you close every gate behind you, even in your sleep.
-AGNES: So. Our thief knew about cows. And cared about them. I wrote that down.
-AGNES: Then I looked at the ground.
-AGNES: On Tuesday night there had been [[heavy rain]]. I'd checked the [[rainfall]] figures from the little weather station at the school. It rained hard from about ten o'clock, and stopped just after half past one.
-AGNES: Duchess left the barn at eight minutes to two. So any footprints made after that would still be there, in the soft mud, as clear as writing in a book.
-AGNES: And they were.
-AGNES: Here, Ellie. Come and look. Tell me what you see.
-ELLIE: Cow prints. Hooves. Going out of the back door.
-AGNES: Which way?
-ELLIE: Not up the lane. Down. Down the field towards the beck.
-AGNES: Exactly. The collar said she ended up on the fell. But her feet say she went down to the water first. Feet are more honest than collars. What else?
-ELLIE: Boot prints. Next to her. Somebody was walking beside her.
-AGNES: How big?
-ELLIE: Not very big. Smaller than my dad's.
-AGNES: Tom Hartley wears a size eleven boot. These were a size eight, at most. And look closer. The left boot pushes deeper into the mud than the right. Every single time.
-ELLIE: So he was heavier on one side?
-AGNES: Or limping. And here, next to the right boot. Every second step. A little round hole in the mud.
-ELLIE (excited): A stick!
-AGNES: A stick. Or a shepherd's crook. Don't jump to conclusions, Ellie. Jumping is for goats.
-AGNES: We followed the prints down the field to the beck, the little stream at the bottom of the valley. And there, at the edge of the water, they stopped.
-ELLIE: Where did they go?
-AGNES: Into the water. Whoever it was walked the cow along the stream, so there'd be no prints to follow. It's an old trick. Cattle thieves were doing it two hundred years ago.
+[amb fire 0.4]
+RUTH (calm): People think maps are about places. They're not. They're about people. Somebody walked that road. Somebody named that hill. Somebody decided where one field ended and the next one began.
+RUTH (calm): I spent forty years [[looking after|look after]] old maps, in a library with no windows and a very good heating system. And in all that time, I learned one thing above everything else.
+RUTH (calm): If you want to understand a map, turn it over.
 [amb off]
-AGNES: And then, while we were standing there, Bess came running down the field, wagging her tail. She jumped up at Ellie, and then she jumped up at me, and licked my glasses.
-AGNES: Does she do that with everyone?
-ELLIE: She's friendly when she knows you. But if it's a stranger, she barks like mad.
-AGNES: And on Tuesday night, she didn't bark at all.
-ELLIE: No.
-AGNES: I wrote that down too. Then I underlined it twice.
+[music mapmaker 16]
+
+# Eight O'Clock
+[bgm words-guitar 0.12]
+RUTH: My name is Ruth Kemble. I'm seventy-four. I live in Wickham Green with three cats, about four thousand books, and a pair of binoculars that my neighbours pretend not to know about.
+RUTH: Poppy Hart arrived at my door at seven fifty-eight, which I appreciated. She had her notebook in one hand and a bag of sausage rolls from the bakery in the other, which I appreciated even more.
+RUTH: I made tea. Proper tea, in a pot. And I asked her to tell me everything again, slowly, from the beginning.
+POPPY: You said the thief wanted what was written on the back of the map. How did you know there was anything written on the back?
+RUTH: Because I've seen it.
+POPPY: You've seen the back of the Lindley Map?
+RUTH: In 1990, when Arthur Lindley gave the map to the [[museum]], the board asked me to look at it. To check it was [[genuine]], and to write a short report. I was working at the university library then. I drove over on a Sunday, and I spent an afternoon with it on a big table in the corn exchange.
+RUTH: It was genuine, of course. Beautiful work. Edwin Lindley had a lovely, [[steady]] hand. And when I turned it over, I found writing on the back. In pencil, very faint. In the top corner, behind the place where Hollow End is drawn.
+POPPY: What did it say?
+RUTH: It was a list of names. About thirty of them. Surnames and first names, in neat columns. And above the list, one line. "For the people of Hollow End. Nineteen thirty-two."
+POPPY: But Hollow End doesn't exist. It's a trap. A copyright trap. Mr Finch says so.
+RUTH: Gerald Finch says a great many things. In 1990, I thought the same as him. I thought it was a little joke. A mapmaker inventing a [[village]] and then inventing the people who lived in it. Mapmakers have a sense of humour, you know. A strange one, but they have one.
+RUTH: I mentioned the names in my report, in one sentence near the end. Nobody read that far. Nobody ever reads that far.
 [bgm off]
 
-# High Crane
-[bgm comedy.2]
-AGNES: Now, if you're investigating something, you have to start with the obvious suspects... Actually, I'll tell you a secret. The obvious suspect is almost never the answer. But you have to talk to them anyway, or people complain.
-AGNES: The obvious suspect was Victor Crane.
-AGNES: Victor owns High Crane Farm, which is the biggest farm in the valley, and he wants everybody to know it. He has a new tractor every year. He has a gold watch. He has a portrait of himself in his own hall. It's an oil painting. He's holding a trophy in it.
-AGNES: He met me at the door, holding his long shepherd's crook. He takes it everywhere. I think he sleeps with it.
-VICTOR (angry): Agnes Pike. I suppose Hartley sent you. Well, you can tell him from me, I had nothing to do with it. Nothing!
-AGNES: Good morning, Victor. Lovely to see you too.
-VICTOR: The idea that I, Victor Crane, five times Supreme Champion, would need to steal a cow to win a prize! It's an insult! My Lady Penelope is the finest animal in the north of England!
-AGNES: I'm sure she is. Where were you on Tuesday night, Victor?
-VICTOR (proud): Where was I? I'll tell you exactly where I was. I was in my own barn, from eleven o'clock until three in the morning, with my hand inside a cow.
-AGNES: I'm sorry?
-VICTOR: Calving, woman! One of my heifers was having a difficult birth. Twins, as it turned out. Ask the vet. She was there the whole time.
-AGNES: So I did. I phoned the [[veterinary]] practice in town, and spoke to Dr Amara Okafor.
-OKAFOR (dry): Yes, I was at High Crane from eleven until just after three. Mr Crane was with me the whole time. He held the torch. Badly. And he complained. A lot. But he never left the barn, I can promise you that.
-AGNES: So that [[ruled out|rule out]] Victor. He had a [[motive]], certainly. He [[can't stand]] losing. But he couldn't have been in two places at once.
-AGNES: Before I left, I asked him about the goat.
-VICTOR (angry): Napoleon? That animal is the curse of my life. He escapes every week. He's eaten my wife's roses, my car's windscreen wipers, and half of a parish newsletter.
-AGNES: Is he friendly?
-VICTOR: Friendly? He bites everybody. He bit the postman. He bit the bishop. The only thing in this world that goat loves is ginger biscuits. Show him a ginger biscuit and he'll follow you to Scotland.
-AGNES: I wrote that down. And I thought of something Ellie had told me the night before. Something small.
+# Through the Paper
+[bgm detective-jazz 0.12]
+RUTH: Now. Mr Calvin Brooks. Standing at the top end of the case, by the river, by Hollow End. For a long time. Very still.
+POPPY: I thought he was just admiring it.
+RUTH: Perhaps he was. But I want you to remember something about that case. There's a little lamp above it, pointing down. And the map lies on a sheet of glass, with another lamp underneath, to [[show off]] the paper. Gerald was very [[proud]] of that lamp. He said it made the map glow.
+RUTH: Paper from the 1930s is often quite thin. And if you put a light behind thin paper, what happens?
+POPPY: You can see through it. Oh! You can see the writing on the back.
+RUTH: Faintly. Backwards. But yes. If you knew to look. If you stood in exactly the right place, and you were patient, and you had good eyes. Or a good magnifying glass.
+POPPY: He had one! He had a little magnifying glass on a chain. I saw it.
+RUTH: Did you, now.
+RUTH: I wasn't saying that Mr Brooks was a thief. I want to be clear about that. I was saying that Mr Brooks knew about the names. And if he knew about the names, other people might know too.
 [bgm off]
 
-# The Man in the Suit
-[bgm jazz.3 0.12]
-AGNES: The Thornby Arms is the only hotel in the village. It has nine rooms, a dog that sleeps in front of the fire, and a carpet that has been there since about nineteen seventy-two. Mr Grant Delaney of Northstar Genetics was sitting in the corner, typing on his laptop, looking like a man who has never seen a carpet that old in his life.
-DELANEY (nervous): Mrs Pike. Yes. The constable said you might come. Please, sit down. Terrible business. Terrible.
-AGNES: You came to see Tom Hartley on Tuesday evening.
-DELANEY: I did. I won't lie to you. We made an agreement. Mr Hartley signed a contract to sell Duchess to my company after the show. Forty thousand pounds. Sixty thousand if she wins.
-AGNES: That's a lot of money for a cow.
-DELANEY: She's not just a cow, Mrs Pike. She's one of the best Dairy Shorthorns in the country. Her milk, her health, her shape... Our company works with farms all over the world. We take embryos from cows like Duchess, and we sell them to farmers in other countries. Canada. Brazil. Australia. [[In the long run]], her calves could be worth far more than she is.
-AGNES: And Duchess herself? Where would she go?
-DELANEY: To our breeding centre in Cheshire. It has excellent [[facilities]]. Indoors, of course. Climate controlled.
-AGNES: Indoors. For the rest of her life.
-DELANEY: It's much more [[efficient]].
-AGNES: I didn't like Mr Delaney. But that's not [[evidence]]. I've [[arrested|arrest]] a lot of people I liked, and I've had to let a lot of people go that I didn't.
-AGNES: And [[as a matter of fact]], the night porter told me Mr Delaney was in the bar until one in the morning, drinking whisky and telling the barman about his golf. Then he went to bed. His car never left the car park. The car park has a camera.
-AGNES: Besides, he had no reason to steal Duchess. He'd already bought her. Stealing her would be like [[burglary]] in your own house.
-AGNES: But it told me something important. Somebody knew about the sale. And somebody didn't want it to happen.
+# The Case
+[bgm tension-cello 0.12]
+RUTH: At ten o'clock, we walked over to the museum. Gerald Finch let us in. He looked terrible. He hadn't shaved, his cardigan was buttoned wrong, and he kept touching the empty case as if the map might come back if he was kind to it.
+FINCH (tired): The [[police]] have been and gone. PC Hale says it's probably a [[professional]]. Someone who steals to order. She says the map is probably in a van on the motorway by now.
+RUTH: Do you think so, Gerald?
+FINCH: I don't know what I think.
+RUTH: I asked to look at the case. I've looked at a great many display cases in my life, and this one is unusual. It's not from a catalogue. It's [[handmade]], from old oak, with brass fittings. The lock is a proper old-fashioned lock, the kind with a long key.
+RUTH: There were no scratches on the lock. None at all. Whoever opened it had a key. Or knew how to open it without one.
+RUTH: I knelt down, which at my age is a decision you don't make lightly. And on the floor, just under the case, in the gap between the case and the wall, I found a pencil.
+POPPY: A pencil? That's it?
+RUTH: Not just any pencil. A short, fat, blue pencil. The kind that draughtsmen and mapmakers used to use. Blue, because in the old days, blue pencil didn't show up when drawings were photographed for printing. So you could make notes on your drawing and nobody would ever see them.
+FINCH: That's mine. I keep it in my cardigan pocket. I use it for labels. I must have dropped it.
+RUTH: When did you last use it, Gerald?
+FINCH: I... I don't remember. Yesterday, [[I suppose]]. Before the talk.
+RUTH: I put the pencil in my handbag. Gerald watched me do it. He didn't say anything.
 [bgm off]
 
-# Tom
-[bgm piano.4]
-AGNES: I went back to Hartley Farm in the afternoon. Tom was in the yard, fixing a gate that didn't need fixing. Men do that when they're upset.
-AGNES: Tom, I know about the contract.
-AGNES: He put down his hammer. He didn't look at me.
-TOM (sad): I suppose the whole village knows now.
-AGNES: Not from me. Why didn't you tell Ellie?
-TOM (sad): Because she'd look at me exactly the way she's going to look at me now. The bank wants its money, Agnes. If I don't pay by Christmas, we could lose the farm. My father's farm. His father's farm. Two hundred years. So I sold the best cow I've ever had, to a man in a suit who talks about her like she's a machine. I signed it on Tuesday night. And I haven't slept since.
-AGNES: I'll tell you what a detective thinks at moments like this. A detective thinks: did he do it himself? Did he hide his own cow, because he couldn't bear to sell her?
-AGNES: But it didn't make sense. If Duchess doesn't appear, Tom loses the sixty thousand. He loses everything. And besides, he wears a size eleven boot, and he walks like a man with two perfectly good hips.
-AGNES: Then I heard a sound behind me.
-AGNES: Ellie was standing at the corner of the barn. She'd heard all of it.
-ELLIE (angry): You signed it? You actually signed it?
-TOM: Ellie, love, listen to me...
-ELLIE (shout): She's not a machine! She's Duchess!
-[sfx slam]
-AGNES: And she ran into the house and slammed the door so hard that a slate fell off the roof.
-AGNES: Tom sat down on the edge of the water trough and put his face in his hands.
-AGNES: I'm a detective, not a counsellor. I'm not much good with [[emotional]] scenes. So I did the only thing I know how to do. I went and found the kettle.
+# Every Map Is a Lie
+[bgm quiz-lounge 0.12]
+RUTH: Poppy asked me, while we were standing there, why mapmakers would ever put something false on a map on [[purpose]]. It seemed to her like a strange thing for [[honest]] people to do.
+RUTH: I told her that mapmakers have always got things wrong, sometimes by [[accident]], and sometimes not.
+RUTH: For about a hundred years, from the early sixteen hundreds, many European maps showed California as an [[island]]. A huge island, off the west coast of America. It started with one mistake, and other mapmakers copied it, and copied the copies, until everybody believed it. It took [[decades|decade]] before the maps were finally corrected.
+POPPY: That's why you need trap villages. To catch the copiers.
+RUTH: Exactly. And then there's my favourite. Everybody thinks old maps had the words "Here be dragons" written on the empty parts of the [[ocean]]. It's in films, it's in books. But in fact, we know of almost no old maps that say it. The famous Latin phrase appears on a small copper globe made around 1510, which is now in a library in New York. "Hic sunt dracones." Here are dragons. Just there, near the coast of Asia. That's nearly the only one.
+POPPY: So the dragons are mostly a myth too.
+RUTH: The dragons are a myth about a myth. Which is my favourite kind.
+RUTH: And in this country, from 1791 onwards, we had the Ordnance Survey, which set out to [[measure]] every hill and every field. In the 1930s, they began putting small concrete pillars on top of hills all over Britain, to help with measuring. Trig pillars, people call them. More than six thousand of them. You still find them today on hilltops, like little grey lighthouses for walkers. The surveyors would stand at one, look at two others, and measure the angles. Triangle after triangle, all across the country.
+POPPY: Mr Finch would love you.
+RUTH: Mr Finch does love me, dear. He just finds me annoying.
 [bgm off]
 
-# The Boy With the Drone
-[bgm space.5]
-AGNES: That evening, Ellie phoned me. She'd stopped crying, and started thinking, which is a much better use of a teenager.
-ELLIE: Mrs Pike, I think Josh Crane knows something. He went red when I asked him about Tuesday night. And his drone has a night camera.
-AGNES: We found Josh at the bottom of his garden, in a wooden hut he'd turned into a sort of observatory. There was a telescope, a laptop, three empty cans of energy drink, and a poster of the Moon.
-AGNES: I'm going to [[point out|point out]] something about teenage boys. If you ask them a question directly, they say "nothing" and look at their shoes. So I didn't ask him anything. I just looked at his photos on the wall.
-AGNES: These are beautiful, Josh. Did you take these?
-JOSH (nervous): Yeah. That's the Andromeda galaxy. That one's Jupiter.
-AGNES: And when did you take them?
-JOSH: At night. Obviously.
-AGNES: Which night?
-AGNES: He looked at Ellie. Ellie looked at him. And then it all came out in one long breath.
-JOSH (fast): Okay. Okay. On Tuesday night, after the storm, the sky was completely clear. Like, perfectly clear. That almost never happens here. So I went out at about two o'clock with the drone, because if you fly it high enough you get above the light from the farm and you can see the Milky Way. But my dad doesn't let me go out at night, and if he finds out he'll take the drone away, and he'll take the telescope away, and he'll probably take my bedroom away. So I said I was asleep. Sorry.
-AGNES: Josh. Did the drone see anything? Not in the sky. On the ground.
-JOSH: I don't know. I only looked at the star pictures.
-AGNES: He opened his laptop. Four hundred photographs. Stars, stars, stars. And then, number two hundred and twelve. The drone had turned in the wind, and for one second, the camera was pointing down, into the valley.
-AGNES: It was a grey, grainy picture. But you could see the beck, shining in the moonlight. And in the beck, walking in the water, a large animal. A cow.
-ELLIE (whisper): Duchess.
-AGNES: Next to the cow, a person, carrying a small light. A lantern. Wearing a flat cap.
-AGNES: And behind them, following them through the water, a smaller animal. With horns.
-JOSH: Is that... Napoleon?
-AGNES: The time on the photograph was six minutes past two. They were walking downstream. Towards Low Gill.
-ELLIE: But who is it? You can't see a face.
-JOSH: It's someone in a flat cap. Half the men in Yorkshire wear a flat cap.
-AGNES: That's true. But the other half of them don't have a stick.
-AGNES: Because if you looked very, very carefully, in the person's right hand, there was a thin dark line. Going down to the water.
-[bgm off]
-
-# Walter's Cottage
-[bgm acoustic.6]
-AGNES: On Friday afternoon, the day before the show, I went for a walk down the lane. And I happened to stop at the little stone cottage at the bottom. I say "happened". I'd been planning it since breakfast.
+# The Fox
+[bgm tension-cello 0.12]
+RUTH: Then Poppy took me to the room with the stuffed fox.
+RUTH: It's a small room, next to the front door, at the bottom of the stairs. The fox stands on a large wooden box, like a little stage, painted to look like a forest floor, with moss and pine cones. The box is about one and a half metres long. And like the case in the main hall, it's made of old oak.
+POPPY: This is where I saw the light. After everyone had gone. A torch, moving across the window.
+RUTH: I looked at the fox. The fox looked at me. Neither of us said anything for a while.
+RUTH: Then I asked Gerald who had made the box.
+FINCH: Arthur did. Arthur Lindley. He was a cabinet maker for fifty years before he retired. When he gave us the map in 1990, he made the display case for it, too. And then he made this box for the fox, and the bookshelves in the office, and half the doors in this building. He wouldn't take a penny.
+RUTH: Does the box open?
+FINCH: Open? It's a box for a fox, Ruth. It doesn't need to open.
+RUTH: I knocked on the side. It sounded hollow. I ran my fingers along the bottom edge, at the back, where nobody would ever look. And there, under a small strip of wood, was a brass catch. I pressed it.
 [sfx knock]
-WALTER: Agnes Pike. Well, well. Come in, come in. You'll take a cup of tea.
-AGNES: It wasn't a question. In Yorkshire, it never is.
-AGNES: Walter's kitchen was small and warm and very tidy. There was an old fire, a kettle, a radio playing quietly, and on the wall, a photograph in a wooden frame. A tiny red and white calf, lying on a blanket in front of this same fire.
-AGNES: Is that her? Is that Duchess?
-WALTER (warm): That's her. The night she was born. Nobody thought she'd see the morning. Look at her now. Champion of the whole show.
-AGNES: You must be very worried.
-WALTER: I am. I am, of course.
-AGNES: He didn't look at me when he said it. He looked at the photograph.
-AGNES: I'm going to tell you what I noticed in that kitchen, because noticing things is the whole job. Pay attention.
-AGNES (serious): By the door, a pair of boots. Small boots. Size eight. Still wet, though it hadn't rained since Tuesday. The left heel more worn than the right.
-AGNES (serious): Next to the boots, a walking stick. The rubber at the bottom had come off, and the wood underneath was round and thin.
-AGNES (serious): On the hook, an old lantern. Not a torch. A lantern.
-AGNES (serious): On the table, a biscuit tin. Ginger biscuits. Half empty.
-AGNES (serious): And on the sleeve of Walter's jumper, a few pieces of hay. Walter hasn't fed the cows at Hartley Farm since his hip got bad last winter. Tom does it all now.
-AGNES: Walter, have you been up to Low Gill at all? The old barn, down by the beck?
-WALTER: Low Gill? No. No, nobody's been to Low Gill in twenty years. The place is [[derelict]]. The roof's falling in.
-AGNES: He said it too quickly. People who are telling the truth don't answer that fast. They have to think.
-AGNES: I finished my tea. I said thank you. I said I hoped they found her. And I walked home very slowly, because I had a lot to think about.
+RUTH: Click.
+POPPY (whisper): That's it. That's the sound. That's the click I heard on the stairs.
+RUTH: A long, thin drawer slid out from the bottom of the box. Long enough for a rolled-up map.
+RUTH: It was empty. But it had been used, and recently. Along the bottom of the drawer, in the dust, there was a clean line. The shape of something long and round that had been lying there, and had been taken away.
 [bgm off]
 
-# Friday Night
-[bgm mystery.11]
-AGNES: That night, I sat in my kitchen with the lights off and a pot of tea, and I put it all together. The way I used to, back in Leeds.
-AGNES: A thief who closes the gate behind him, because he's spent his whole life on farms.
-AGNES: A dog who doesn't bark, because she's known him since she was a puppy.
-AGNES: A size eight boot. A limp on one side. A stick, every second step.
-AGNES: A goat who bites everybody in the valley, but follows one man to the top of the fell, because that man always has ginger biscuits in his pocket.
-AGNES: A lantern in a beck, at six minutes past two in the morning, going downstream, towards an old barn that "nobody has visited in twenty years".
-AGNES: And one more thing. The thing that nobody else had thought of. Duchess is a dairy cow. A dairy cow has to be milked. Twice a day, every day. If she isn't, she's in pain. So whoever had taken her wasn't just hiding her. They were looking after her. Morning and evening. With their own two hands.
-AGNES: You don't do that for a cow you've stolen to sell. You do that for a cow you love.
-AGNES: I'm not proud of everything I did as a detective. I've put people in prison who deserved it, and some who probably deserved a second chance. I [[came to the conclusion|come to the conclusion]], a long time ago, that the law and the right thing aren't always the same.
-AGNES: I knew who had taken Duchess. I knew where she was.
-AGNES (quiet): And, heaven help me, I understood exactly why.
-AGNES: The show started at ten o'clock the next morning.
-AGNES: I set my alarm for five. I filled my flask with tea. And I put on my wellies by the door.
+# Two Stories
+[bgm detective-jazz 0.12]
+RUTH: I turned round. Gerald Finch was standing in the doorway. His face was the colour of old paper.
+RUTH: Gerald. I think you should sit down. And then I think you should tell us what happened.
+FINCH (sad): I didn't steal it. I want you to understand that. I didn't steal it. I hid it.
+RUTH: He sat on the bottom stair, with his head in his hands, and he told us.
+FINCH: I couldn't bear it. Thirty years I've looked after that map. Every morning I turn on the little lamp and say good morning to it. And the board just voted to sell it, like it was an old sofa. I begged them. I wrote letters. Nobody listened.
+FINCH: So I made a plan. A stupid plan. I went down to the cellar before my talk and loosened the main fuse, so it would go with a little push. At nine forty-five, I pushed it. In the dark, I opened the case with my own key. I know that room with my eyes closed. I rolled up the map, very carefully, and I put it in Arthur's secret drawer under the fox. Arthur showed me that drawer years ago. He said every good cabinet should have a secret.
+FINCH: I thought, if the map is stolen, the sale is off. Mr Brooks goes home. In a few weeks, I "find" the map, somewhere in the building, and everyone is so happy to have it back that nobody wants to sell it again. And we find another way to pay for the roof.
+POPPY: That's actually not a terrible plan. It's a bit terrible. But it's not completely terrible.
+RUTH: Poppy.
+POPPY: Sorry.
+FINCH: But I dropped my pencil when I was opening the case. And then the police came, and Hale searched everything, and I stood there sweating. She looked at the fox. She didn't find the drawer. I nearly fainted with relief.
+FINCH: At eleven, after everybody had gone home, I came back with a torch. To make sure the map was safe. To make sure the paper wasn't damaged.
+RUTH: And?
+FINCH (sad): And it was gone. The drawer was empty. Someone had taken it, Ruth. Someone took it from my hiding place, in the middle of a building full of people and a police officer. I've been sitting at home all night, thinking about calling Hale and telling her everything. I'm going to lose my job. I deserve to lose my job. And the map is gone.
 [bgm off]
-[music mystery.12 14]
+
+# The Newspaper
+[bgm rain-piano 0.12]
+RUTH: There's a thing I've learned about mysteries. When you have two stories that don't fit together, stop looking at the stories. Look at the map.
+RUTH: So that afternoon I did what I always do when I'm confused. I went to a library.
+RUTH: The town library has old copies of the local newspaper going back to 1880, on a machine with a little screen, which you wind with a handle. It gives you a headache in about ten minutes. Poppy wound the handle. I read.
+RUTH: I wasn't looking for Hollow End. Gerald was right that the name doesn't appear in any records. I was looking for the [[valley]]. The valley where Edwin Lindley drew his village, at the top of the river, where there's nothing today except water.
+RUTH: Because there is water there. A reservoir. A big lake made by people, behind a dam, to supply water to the cities. They built it in the 1930s.
+RUTH: In this country, in the 1930s and 40s, a number of valleys were flooded to make reservoirs. The cities were growing, and the factories needed water. And sometimes, there were villages in those valleys. In the Lake District, a village called Mardale Green disappeared under the water of Haweswater. In Derbyshire, the village of Derwent went under the Ladybower Reservoir. The families were moved out. The churches were taken down. The dead in the churchyards were dug up and buried somewhere else. And then the water came in.
+RUTH: And in very dry summers, when the water goes down, you can still see them. The old walls. The bridges. The streets that go nowhere. People walk there, among the stones, like ghosts.
+POPPY: Mrs Kemble. Look.
+RUTH: It was a newspaper from June 1931. A small story on page six. "Last service in the valley chapel." And a photograph. A tiny stone chapel, a stone bridge, and about thirty people standing in front of it in their Sunday clothes, men in caps, women in hats, children squinting at the camera.
+RUTH: Under the photograph it said: "The people of Ashdale, known to its [[residents|resident]] as Hollow End, gather for the last time before the valley is flooded."
+[bgm off]
+[pause 1.0]
+POPPY (whisper): Hollow End is real.
+RUTH: Hollow End was real. It was a tiny [[farming]] hamlet, five houses and a chapel, at the top of the valley. Its official name was Ashdale. But the people who lived there had their own name for it. And in 1932, a young draughtsman called Edwin Lindley, who was asked by his company to put a false village on his map, did something nobody noticed for ninety years.
+RUTH: He didn't invent a village. He drew a real one. One that was about to disappear forever. He put it on the map, in its real place, under its real name. The name the people used. And on the back, he wrote down who lived there.
+[bgm off]
+
+# The Names
+[bgm tension-cello 0.12]
+RUTH: The newspaper listed the families. Poppy wrote them down. Dawson. Pickering. Hirst. Lindley.
+POPPY: Lindley!
+RUTH: The Lindleys of Ashdale. Mother, father, two sons. One of the sons was called Edwin, aged twenty. A draughtsman, the newspaper said, working in Leeds.
+RUTH: And one more family. Burrows. With a daughter called Mary, aged eighteen.
+RUTH: I knew that name. Everybody in Wickham Green over seventy knows that name. Mary Lindley, born Mary Burrows. She ran the post office for thirty years. She married Edwin in 1934. She was Arthur's mother.
+[bgm off]
+
+# The Coat
+[bgm detective-jazz 0.12]
+RUTH: We walked back down the [[high street]] in the rain. Poppy was very quiet. Then she stopped outside the bakery.
+POPPY: Mrs Kemble. At the end of the night, when PC Hale let everyone go, Arthur was the last one to leave. He asked me for his coat. It's a long, heavy coat, almost down to his ankles. And my dad offered him a lift home, because it was raining. And he said no.
+RUTH: Go on.
+POPPY: He walked home in the rain. With his stick. Very, very straight. Like a soldier. I remember thinking it was strange, because normally he walks bent over. I thought he was just being proud.
+RUTH: Where was Arthur sitting, during the blackout?
+POPPY: On the bench. By the front door. Right next to the fox room.
+RUTH: Right next to the fox room. In the dark. Listening. And who would know better than anyone the sound of that particular drawer, closing?
+POPPY: The man who made it.
+RUTH: I took the blue pencil out of my handbag and looked at it again. It was old. Much older than Gerald's labels. The paint was worn away where fingers had held it for years and years. And on the side, almost rubbed away, there were two letters, cut into the wood with a knife.
+RUTH: E. L.
+POPPY: Edwin Lindley.
+RUTH: Gerald didn't drop that pencil. He dropped a pencil, perhaps. But not this one. This one belonged to a mapmaker who died in 1979. And there's only one person in the world who would carry it in his pocket.
+[bgm off]
+
+# The Door
+[amb rain 0.5]
+[bgm tension-cello 0.12]
+RUTH: Arthur Lindley lives in a small stone cottage at the very top of the town, where the road turns into a footpath and the footpath goes up into the hills, towards the reservoir.
+RUTH: We knocked at six o'clock. Nobody answered. The curtains were closed. But there was a light on in the back, and the smell of wood smoke from the chimney.
+RUTH: I knocked again. And I said, quite loudly, so he could hear through the door:
+RUTH (loud): Arthur. It's Ruth Kemble. I know about Hollow End. I know about the names. And I know about your mother.
+RUTH: There was a long silence. The rain kept falling. Poppy held my arm.
+RUTH: Then we heard the stick on the stone floor. Tap. Tap. Tap. And the sound of a key turning in an old lock.
+[sfx knock]
+ARTHUR (tired): You'd better come in, then. Both of you. And wipe your feet. I've got something on the kitchen table that doesn't like water.
+[bgm off]
+[amb off]
+[music mapmaker 14]

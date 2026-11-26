@@ -1,190 +1,205 @@
-title: The Golden Crook (Live Commentary)
+title: The Spelling Bee Final (Live Commentary)
 date: 2026-11-15
-description: Live sports commentary from a sheepdog trial final in the Lake District. An American sports commentator who has never seen one, a champion shepherd from New Zealand, and an underdog from Yorkshire.
-voice: GUY = en-US-GuyNeural
-voice: MOLLY = en-NZ-MollyNeural
-voice: ELLIE = en-GB-MaisieNeural
+description: Live sports-style commentary from a spelling bee final in Chicago. Two thirteen-year-olds, one from Ohio and one from London, battle it out letter by letter – and the commentators explain where every word comes from.
+voice: RICK = en-US-RogerNeural
+voice: LAUREN = en-US-AvaMultilingualNeural -2%
+voice: PRONOUNCER = en-US-ChristopherNeural -8% -4Hz
+voice: MAYA = en-US-AnaNeural
+voice: ISLA = en-GB-MaisieNeural +4%
+wordsbgm: words-vibes
 
-# Welcome
-[amb wind 0.5]
-[music sports.145 12]
-[bgm sports.146 0.12]
-GUY (excited): Hello, and welcome, sports fans, to live [[coverage]] of the final of the Golden Crook International Sheepdog Trial! I'm Guy Patterson, and I have been commentating on sports for twenty-two years. Football, basketball, baseball, ice hockey. I've done the Super Bowl. I've done the World Series. And I have never, ever seen a sheepdog trial in my life.
-MOLLY (dry): And I'm Molly Ferguson. I've been working sheepdogs for forty years, and I've never seen a Super Bowl. So [[I suppose]] that makes us even.
-GUY: Molly is a three-time national champion from New Zealand, and she's here to explain to me, and to you, what on earth is going on. Molly, welcome. I'm so excited. I have no idea what's happening.
-MOLLY: That's the right [[attitude]], Guy. Most of the sheep don't either.
-GUY: Let's set the scene. We are in the Lake District, in the north-west of England, and folks, it is beautiful. Green mountains, a lake like a mirror, stone walls going up the hills, sheep everywhere. It's like a postcard came to life.
-MOLLY: The Lake District is a [[national park]]. It's also a World [[Heritage Site]]. And it's been sheep country for about a thousand years. A lot of the stone walls you can see on those hills were built by shepherds, by hand. So this is a pretty special place to hold a trial.
-GUY: And there are, [[I'd say]], three thousand [[spectators|spectator]] here today, sitting on the grass, with picnics and umbrellas and flasks of tea, and they are so quiet. Molly, why is everybody so quiet? At a basketball game, people would be screaming.
-MOLLY: Because the dog has to hear the handler. If the crowd makes noise, the dog can't hear the commands. So you watch in silence. Like golf. But with more mud.
+# Opening
+[music bee-anthem 14]
+[sfx applause]
+[bgm bee-anthem 0.12]
+RICK (excited): Good evening, sports fans, and welcome to Chicago, for what might be the most exciting night of the year! I'm Rick Alvarez. For twenty-five years, I've called basketball games, baseball games, and one very long golf [[tournament]]. But nothing, nothing, has prepared me for tonight. This is the final of the Great Lakes Spelling [[Championship]]!
+RICK: And with me, as always, is the woman who knows more about words than anyone I've ever met. A former spelling champion herself, now a professor of linguistics. Lauren Pike. Lauren, how are you feeling tonight?
+LAUREN: Rick, I'm nervous, and I'm not even spelling. My hands are sweating. I won a spelling bee twenty-eight years ago, and I still dream about the word I almost got wrong.
+RICK: What was the word?
+LAUREN: "Vacuum". I wanted to put two Cs. I still get a chill.
+RICK: Folks, we've started with two hundred and twelve spellers from eight states. After three days, we are down to the final two. Let's meet them!
 [bgm off]
 
-# How It Works
-[bgm acoustic.147 0.1]
-GUY: Okay, Molly. Explain this to me like I'm five years old. What happens in a sheepdog trial?
-MOLLY: Right. You've got one handler, that's the shepherd. One dog. And five sheep. The sheep start right at the far end of the field. About four hundred metres away, up that hill. Can you see them? Those little white dots?
-GUY: I see them. They look like popcorn.
-MOLLY: They do look like popcorn. Now, the handler stands at a post down here, and sends the dog out to get the sheep. And then, using only a whistle and their voice, the handler has to guide the dog, so the dog moves the sheep around a course. Through gates. Around a post. Into a little circle. And finally into a small pen. And they've got fifteen minutes.
-GUY: And the handler can't move?
-MOLLY: Not until the end. They stand at the post the whole time. The dog does all the running. The handler does all the thinking. Well. Most of the thinking. The good dogs do quite a lot of thinking too.
-GUY: How does the dog know where to go?
-MOLLY: Whistles, mostly. Every handler has their own set. One whistle means "go left". One means "go right". One means "stop". One means "walk forward". The dog learns them like words. Some dogs know twenty different whistles.
-GUY: Twenty! I've got a dog at home who doesn't know his own name. He thinks his name is "Get Off The Couch".
-MOLLY: And the scoring is simple. Every run starts with a hundred points. And the judges take points off for every little mistake. If the sheep go off the line, if the dog is too rough, if the sheep miss a gate. [[The highest]] score wins.
-GUY: So it's like gymnastics. With sheep.
-MOLLY: It's exactly like gymnastics with sheep. And the sheep didn't sign up for it.
+# The Finalists
+[bgm bee-tension 0.10]
+RICK: On the left of the stage, wearing the bright yellow sneakers and the lucky purple hair band, from Toledo, Ohio, she's twelve years old, she plays the trumpet, and she has spelled thirty-one words in a row without a mistake. Maya Torres!
+[sfx applause 0.6]
+LAUREN: Maya is remarkable, Rick. She doesn't just [[memorise]] words. She studies where they come from. Latin, Greek, French, German. If she doesn't know a word, she asks for its [[origin]], and then she works it out, like a detective. That's the sign of a real speller.
+RICK: And on the right, a newcomer to the competition. She was born in London, England, and moved to Chicago just two years ago. She's thirteen, she loves horror movies, and she's the first British-born speller ever to reach this final. Isla Morgan!
+[sfx applause 0.6]
+LAUREN: Isla's story is fascinating, Rick. She learned British spelling at school in London. Colour with a U, centre with R-E at the end. And then she moved here, and had to learn American spelling, and keep both in her head. That's like learning to drive on the left and the right at the same time.
+RICK: Folks, it's quiet in here. You could hear a pin drop. Let's go to the first word.
 [bgm off]
 
-# The Standings
-[bgm sports.148 0.1]
-GUY: So, Molly, we're down to the final three runs of the day, and here's the leaderboard. In first place, with ninety-one points, a score that has the crowd talking, it's the Welsh veteran, Gareth Pryce, and his dog, Meg.
-MOLLY: Gareth's an absolute legend. He's sixty-eight, he's won this [[championship]] four times, and Meg is the best dog he's ever had. Ninety-one is a [[massive]] score. That's nearly perfect.
-GUY: In second place, eighty-seven points, from Norway, Ingrid Solberg and her dog, Storm. And the last run of the day, the final [[competitor]], is... wow, Molly, I've got a note here.
-MOLLY: Read it out.
-GUY: The final run is a fifteen-year-old girl from Yorkshire. Ellie Hartley. This is her first ever international trial. And her dog is... Bess. Age nine. A farm dog from a dairy farm. And the note says, quote, "Bess once barked at a carrot for twenty minutes."
-MOLLY (happy): Ha! I love it. I love this already.
-GUY: Is that bad? For a sheepdog? Barking at vegetables?
-MOLLY: Look, Guy. The big names here, Gareth, Ingrid, these are professionals. Their dogs come from champion bloodlines. They [[train]] every single day. Bess is a farm dog. She moves cows, mostly. She's a working dog, not a trial dog. Nobody expects her to win.
-GUY: So she's the underdog.
-MOLLY: She's literally the underdog, Guy. She's a dog. Under everybody.
-GUY: And I'm told Ellie learned to train Bess from an old farmhand on her family's farm, an Irishman called Walter Dent, who's sitting in the crowd today, with a flask, and, I'm told, a packet of ginger biscuits.
-MOLLY: I can see him. He's the one with the flat cap. And the goat.
-GUY: Is that a goat? At a sheepdog trial?
-MOLLY: He's on a lead. I think they're friends.
-GUY: Well, folks, stay with us, because before Ellie's run, we've got Ingrid and Storm. Let's go.
+# Round One
+[bgm bee-tension 0.10]
+PRONOUNCER (calm): Maya. Your word is "malaria".
+RICK (quiet): Here we go. Maya steps up to the microphone.
+MAYA: Could I have the language of origin, please?
+PRONOUNCER: Italian.
+MAYA: Malaria. M, A, L, A, R, I, A. Malaria.
+PRONOUNCER: That is correct.
+[sfx chime]
+RICK: And she's off! A [[confident]] start for Maya Torres!
+LAUREN: A lovely word to start with, Rick. "Malaria" comes from Italian, "mala aria". Bad air. For centuries, people believed the [[disease]] came from the bad-smelling air around swamps and marshes. They were nearly right, in a way. It does come from the swamps. But it's not the air. It's the mosquitoes that [[breed]] there. The name stayed, even after the science changed.
+PRONOUNCER: Isla. Your word is "quarantine".
+ISLA: Quarantine. Could you use it in a sentence, please?
+PRONOUNCER: The ship was kept in quarantine for forty days before the sailors could come ashore.
+ISLA: Q, U, A, R, A, N, T, I, N, E. Quarantine.
+PRONOUNCER: That is correct.
+[sfx chime]
+LAUREN: And that sentence was a little hint, Rick. "Quarantine" also comes from Italian. In the fourteenth century, during the Black Death, the city of Venice and other ports made ships wait before people could land, to make sure nobody on board was sick. And the waiting time was "quaranta giorni". Forty days. "Quaranta" means forty. So every time we say "quarantine", we're really saying "forty".
+RICK: Two words, two Italian diseases. Not a [[cheerful]] start, Lauren.
+LAUREN: Spelling bees are not cheerful, Rick. They're beautiful, but they're not cheerful.
 [bgm off]
 
-# Ingrid and Storm
-[bgm mystery.149 0.1]
-GUY (whisper): Okay, I'm whispering now, because Molly told me to. Ingrid Solberg is at the post. She's very calm. She's very tall. And she's sending Storm out.
-[sfx whistle.0]
-MOLLY (whisper): Look at that outrun. That's what we call the first part, where the dog runs out to get the sheep. You never run straight at them. You go out wide, in a big curve, like a pear shape, so you come round behind them without scaring them.
-GUY (whisper): Why can't he just run straight at them?
-MOLLY (whisper): Would you stand still if a wolf ran straight at you?
-GUY (whisper): Good point. Good point.
-MOLLY (whisper): Sheep are [[prey]] animals, Guy. Every [[instinct]] in their body says run from a [[predator]]. And a sheepdog is basically a wolf that humans [[domesticated|domesticate]] and taught to work for us. The whole skill is that the dog uses that instinct, that fear, but gently. Just enough pressure to move them. Not so much that they panic.
-GUY (whisper): And Storm is behind the sheep now, and they're... they're moving! The popcorn is moving! They're coming down the hill towards Ingrid!
-MOLLY (whisper): That's the fetch. Straight line, nice and [[steady]]. Lovely. That's lovely.
-[sfx whistle.2]
-MOLLY (whisper): And that whistle, the long one, that's "lie down". See how Storm drops instantly? Flat on the grass. That's control.
-GUY (whisper): Molly, I'm getting chills. I don't know why. It's five sheep and a dog. I'm getting chills.
-MOLLY (whisper): Now they go round the post, behind Ingrid, and away from her. That's the drive. This is the hardest part, because the dog has to push the sheep away from the handler, and dogs don't like that. Every instinct says bring them to the boss.
-GUY (whisper): And they're through the first gate... and the second... oh, no. Oh, no. One sheep is going the wrong way!
-MOLLY (whisper): She's broken off. The one with the black face. There's always one.
-GUY (whisper): Is she okay? Is the sheep okay?
-MOLLY (whisper): The sheep is fine, Guy. The sheep is having the best day of her life. Ingrid is not.
-GUY (whisper): And Storm has brought her back, but that's going to cost points.
-[pause 1.0]
-GUY: And the pen! Ingrid is holding the gate, the sheep are going in... they're in! Time! And the score for Ingrid Solberg and Storm is... eighty-four. Eighty-four points.
+# Round Two
+[bgm bee-tension 0.10]
+PRONOUNCER: Maya. Your word is "boycott".
+MAYA: Is it from a person's name?
+PRONOUNCER: Yes. It comes from the name of a person.
+MAYA: Boycott. B, O, Y, C, O, T, T. Boycott.
+PRONOUNCER: Correct.
+[sfx chime]
+RICK: Lauren, I had no idea "boycott" was somebody's name!
+LAUREN: It was, Rick! Captain Charles Boycott. In 1880, he was managing land in Ireland for a rich [[landowner]], and he was very unpopular with the farmers who rented the land. When he tried to evict families, the whole [[community]] decided to stop having anything to do with him. Nobody would work for him. The shops wouldn't serve him. The postman wouldn't deliver his letters. And it worked so well, and the story was so famous, that his name became a word. Today, if you refuse to buy something or [[deal with]] someone as a protest, you "boycott" them.
+RICK: Imagine being so unpopular that your name becomes a verb.
+LAUREN: It's not a great legacy, Rick.
+PRONOUNCER: Isla. Your word is "robot".
+ISLA: Robot? Really? That's... Okay. Could I have the language of origin?
+PRONOUNCER: Czech.
+ISLA: Czech. Okay. Robot. R, O, B, O, T. Robot.
+PRONOUNCER: Correct.
+[sfx chime]
+RICK: An easy one for Isla!
+LAUREN: Easy to spell, Rick, but a great story. The word "robot" was invented in 1920, by the Czech writer Karel Čapek, for a play about [[artificial]] workers who rebel against humans. Actually, he said it was his brother Josef who suggested the word. It comes from the Czech word "robota", which means hard, forced work. So the very first robots were imagined as workers who had no choice. And the very first robot story ended with the robots [[taking over|take over]] the world.
+RICK: And people have been worried about it ever since.
+[bgm off]
+
+# The Weird Ones
+[bgm bee-tension 0.10]
+PRONOUNCER: Maya. Your word is "nightmare".
+MAYA: Nightmare. Is the second part related to a horse?
+PRONOUNCER: No. It is not related to a horse.
+RICK: Good question, Maya. I always thought it was a horse!
+LAUREN: So does everybody, Rick.
+MAYA: Nightmare. N, I, G, H, T, M, A, R, E. Nightmare.
+PRONOUNCER: Correct.
+[sfx chime]
+LAUREN: A female horse is a mare. But that's a different word. The "mare" in "nightmare" comes from Old English. It was an evil spirit, a kind of goblin, that people believed would sit on your chest while you were sleeping and give you bad dreams. That's why you sometimes wake up from a nightmare feeling heavy, like something is pressing on you. Our ancestors had an explanation for that feeling. A little goblin.
+RICK: That's going to give me a nightmare.
+PRONOUNCER: Isla. Your word is "muscle".
+ISLA: Muscle. Like in your arm?
+PRONOUNCER: Yes. The muscles in your arm.
+ISLA: Could I have the origin?
+PRONOUNCER: Latin.
+ISLA: Muscle. M, U, S, C, L, E. Muscle.
+PRONOUNCER: Correct.
+[sfx chime]
+LAUREN: Oh, I love this one. It comes from the Latin word "musculus", which means "little mouse". The Romans thought that when you moved your muscles, [[especially]] in your arm, it looked like a little mouse running around under your skin.
+RICK (excited): Lauren, I'm flexing my arm right now. And you know what? It does look like a mouse!
+LAUREN: Please don't do that on live radio, Rick.
+[bgm off]
+
+# Why Is English So Hard?
+[bgm bee-anthem 0.10]
+RICK: We're going to take a short break while the judges check the scores. Lauren, a question from a listener. She writes: "I'm learning English as a second language. Why is English spelling so hard? Why is 'knight' spelled with a K that you don't say?"
+LAUREN: It's a great question, and the [[honest]] answer is: English spelling is a [[museum]]. Every word has history inside it. English took words from Old English, from Viking Norse, from Norman French, from Latin, from Greek, and later from almost every language on Earth. And it often kept the spelling of the original language.
+LAUREN: And then there's the K in "knight". Hundreds of years ago, people really did say it. "K-nicht", something like that. But between about 1400 and 1700, the way people pronounced English changed enormously. Especially the vowels. Linguists call it the Great Vowel Shift. And at the same time, printing arrived. William Caxton brought the printing press to England in 1476. And printers started fixing the spellings of words. So the spelling froze, while the pronunciation kept moving.
+RICK: So we spell like we're in the Middle Ages, and talk like we're in the twenty-first century.
+LAUREN: That's exactly it, Rick. That's actually a perfect summary. I'm going to steal that for my students.
+RICK: And why do we call it a "bee"? Is it because they're busy, like bees?
+LAUREN: Sort of. In old American English, a "bee" was any meeting where people came together to do a job. A quilting bee, where people made blankets together. A husking bee, for the corn. A spelling bee was just a community meeting for spelling. The first national spelling bee in America was in 1925. It was won by an eleven-year-old boy, with the word "gladiolus". That's a kind of flower.
+[bgm off]
+
+# The Pressure
+[bgm bee-tension 0.10]
+RICK: We're back, and we're into round six. Both spellers have been perfect so far. Twelve words each. The tension in this room is incredible.
+PRONOUNCER: Maya. Your word is "silhouette".
+RICK (quiet): Oh, that's a tough one. That's a French word.
+MAYA: Silhouette. Is it from a person's name?
+PRONOUNCER: Yes. It comes from the name of a French [[government]] official.
+MAYA: Silhouette. S, I, L, H, O, U, E, T, T, E. Silhouette.
+PRONOUNCER: Correct.
+[sfx chime]
+LAUREN: Brilliant. The silent H in the middle catches everybody. Étienne de Silhouette was the French finance [[minister]] in 1759. He was famous for trying to make everyone spend less money. People found him very mean. And around that time, cheap little portraits, cut out of black paper, became fashionable. Just the shape of a person's head, in black. And people started calling them "silhouettes". Possibly as a joke about this man, who wanted everything to be cheap.
+PRONOUNCER: Isla. Your word is "chauffeur".
+ISLA: Chauffeur. Like a driver?
+PRONOUNCER: Yes. A person employed to drive a car.
+ISLA: Okay. Okay. Chauffeur. C, H, A, U, F, F, E, U, R. Chauffeur.
+PRONOUNCER: Correct.
+[sfx chime]
+LAUREN: Also French. And the original meaning is funny. A "chauffeur" in French was a "heater", a person who kept a fire hot. Because the very first cars ran on steam, and someone had to keep the engine burning, like on a steam train. So the first chauffeurs were heaters.
+RICK: Now that's a job title that needs updating.
+PRONOUNCER: Maya. Your word is "safari".
+MAYA: Safari. S, A, F, A, R, I. Safari.
+PRONOUNCER: Correct.
+[sfx chime]
+LAUREN: That's a Swahili word, Rick. From East Africa. In Swahili, "safari" just means a journey. Any journey. If you're going to visit your grandmother, that's a safari. The word came into Swahili from Arabic, and into English in the late 1800s. Today, if you're in Tanzania, and you say "Safari njema", you're saying "Have a good journey".
+[bgm off]
+
+# The Mistake
+[bgm bee-tension 0.11]
+RICK: We're into round nine. It's now been almost two hours. Both girls look [[exhausted]]. Maya has taken off her hair band and put it back on about six times.
+PRONOUNCER: Isla. Your word is "chrysanthemum".
+RICK (quiet): Oh. Oh, that's a monster.
+ISLA: Chrysanthemum. Could I have the definition?
+PRONOUNCER: A large, colourful flower with many petals, often grown in gardens in the autumn.
+ISLA: And the origin?
+PRONOUNCER: Greek. From "chrysos", meaning gold, and "anthemon", meaning flower.
+ISLA: Gold flower. Okay. Chrysanthemum. C, H, R, I, S...
+[sfx buzz]
+PRONOUNCER (calm): I'm sorry. That is incorrect. The correct spelling is C, H, R, Y, S, A, N, T, H, E, M, U, M.
 [sfx applause 0.5]
-MOLLY: That black-faced sheep cost her. Still a lovely run. But Gareth and Meg are still in first place, with ninety-one.
-GUY: Which means, folks, that it all comes down to the last run of the day. Ellie Hartley, and Bess. To win, she needs ninety-two points. Molly, is that possible?
-MOLLY: For a farm dog in her first international trial? With a fifteen-year-old handler? Honestly? I'd say it's a long shot.
-GUY: I love a long shot.
+RICK (sad): Oh, no. Oh, that's heartbreaking. An I instead of a Y. And Isla Morgan's amazing run may be over.
+LAUREN: Remember, Rick, in the final, if one speller misses, the other speller has to spell her word correctly, and then one more word, to win. So Isla is still in this. If Maya makes a mistake, they both carry on.
+RICK: And look at this, folks. Maya is walking over to Isla. She's giving her a hug. She's whispering something.
+LAUREN: That's what this competition is really about. Those two girls have been sitting next to each other for three days. They've become friends.
 [bgm off]
 
-# Ellie and Bess
-[amb wind 0.4]
-[bgm mystery.150 0.1]
-GUY (whisper): Okay. Ellie Hartley is walking to the post. Molly, she looks so young. She's got a little notebook in her pocket. And Bess is walking next to her. Bess is... a bit grey around the nose.
-MOLLY (whisper): Nine is old for a trial dog. But old dogs are wise. They don't panic. They've seen everything.
-GUY (whisper): Ellie's taking a deep breath. She's looking up the hill. And there it is...
-[sfx whistle.1]
-GUY (whisper): Bess is off! And she's... oh, wow, she's fast. For an old dog, she's fast! She's got [[stamina]]!
-MOLLY (whisper): Look at that outrun. Wide, wide, wider... That's a beautiful shape. Whoever taught that dog knew what they were doing.
-GUY (whisper): I'm looking at the crowd, and Walter, the old Irishman, has stood up. He's holding his flat cap in both hands. And the goat is... eating a programme.
-MOLLY (whisper): Okay, she's behind them. Now the lift. That's the moment the dog first moves the sheep. If the lift goes wrong, the sheep scatter, and the whole run's ruined. Gently, Bess. Gently.
-[pause 1.5]
-MOLLY (whisper): Oh, that's lovely. That's so soft. The sheep barely noticed. They just turned round and started walking, like it was their own idea.
-GUY (whisper): Is that good?
-MOLLY (whisper): Guy, that's the best lift I've seen all day.
-[bgm off]
-[bgm mystery.151 0.1]
-GUY (whisper): And the sheep are coming down the hill. The fetch. Straight towards Ellie. Straight line. Very straight.
-MOLLY (whisper): She's not using many whistles. Have you noticed? Most handlers are whistling every few seconds. Ellie's just letting Bess work. That's trust. That's a dog and a handler who know each other very well.
-ELLIE (calm): Steady, Bess. Steady.
-GUY (whisper): Around the post... and now the drive. The hard bit. Away from the handler.
-MOLLY (whisper): This is where farm dogs usually struggle. On the farm, they always bring the animals to you. Pushing them away doesn't feel natural.
-GUY (whisper): And through the first gate! Clean!
-[sfx whistle.3]
-GUY (whisper): Across the field... and through the second gate! Clean! Molly, she hasn't made a mistake!
-MOLLY (whisper): Shh, shh. Don't jinx it.
-GUY (whisper): Sorry. Sorry. I'm an American. We jinx everything.
+# The Championship Word
+[bgm bee-tension 0.11]
+PRONOUNCER: Maya. Your word is "onomatopoeia".
+RICK (whisper): Of course it is. Of course it's onomatopoeia.
+MAYA: Could I have the origin?
+PRONOUNCER: Greek. From "onoma", meaning name, and "poiein", meaning to make.
+MAYA: Name making. Okay. Onomatopoeia. O, N, O, M, A, T, O, P, O, E, I, A. Onomatopoeia.
 [pause 1.0]
-GUY (whisper): Oh, no. Oh, no, no, no. Molly, what's happening?
-MOLLY (whisper): It's the black-faced one again. She's seen something. A dog in the crowd, maybe. She's turning. She's going to break. She's...
-GUY (fast): She's gone! The black-faced sheep has broken away! She's running up the hill! And the other four are following her! This is a disaster! The popcorn is escaping!
-ELLIE (shout): Bess! Away! Away to me!
-[sfx whistle.0]
-MOLLY (excited): But look at Bess! Look at her go! She didn't wait for the whistle. She saw it happen, and she was already moving!
-GUY (excited): She's flying up the hill! She's got around them! She's in front of them! The sheep have stopped! The sheep have stopped!
-MOLLY: That's not training, Guy. That's nine years of moving cows on a Yorkshire hill in the rain. You can't teach that. That's experience.
-GUY: But that's going to cost points, right?
-MOLLY: It'll cost her a few. The question is how many. The judges will decide whether the dog caused it, or whether the sheep just made a bad decision. And honestly? That sheep has been making bad decisions all day.
-[bgm off]
-
-# The Shed and the Pen
-[bgm spooky.152 0.1]
-GUY (whisper): Okay, the sheep are back on line. Bess has brought them into the circle in the middle of the field. And now, Molly, what's this part?
-MOLLY (whisper): This is the shed. Now, Ellie has to separate the sheep. Split the group, so that two go one way and three go the other. She'll walk into the gap, call Bess through, and Bess has to come in between them, and hold them apart.
-GUY (whisper): That sounds impossible.
-MOLLY (whisper): It's very hard. Sheep want to stay together. It's their whole [[strategy]] for survival. Safety in numbers.
-GUY (whisper): Ellie's walking in. Very slowly. Bess is lying flat, watching. The sheep are moving... there's a gap... a tiny gap...
-ELLIE (calm): Here, Bess. Here, here, here.
-GUY (excited): And Bess is through! She's through the gap! Two sheep on one side, three on the other! She's holding them!
-MOLLY (excited): That's a beautiful shed! Look at that! Clean as a whistle!
-GUY: And now the final part, the pen. Molly, talk me through it.
-MOLLY: The pen's a tiny little square, made of fences, with a gate. Ellie has to hold the gate open with a rope, and she can't let go of the rope, and Bess has to put all five sheep inside. And that black-faced sheep is going to do everything she can to avoid going in.
-GUY (whisper): And there's how much time left?
-MOLLY (whisper): About ninety seconds.
-[sfx tick]
-GUY (whisper): The sheep are at the mouth of the pen. Four are going in. Four are in! And the black-faced one is... standing outside. Looking at Bess. Looking at Ellie. Looking at... me? I swear she's looking at me.
-MOLLY (whisper): She's thinking about it. She's a thinker, that one.
-GUY (whisper): Sixty seconds. Bess is creeping forward. Very slowly. On her belly. Like a cat.
-MOLLY (whisper): Don't rush, Bess. Don't rush. If you rush, she'll run.
-GUY (whisper): Forty seconds.
+PRONOUNCER: That is correct.
+[sfx chime]
+[sfx applause 0.6]
+LAUREN: Onomatopoeia, Rick, means words that sound like the thing they [[describe]]. Buzz. Splash. Bang. Hiccup. And the funny thing is, the word for "words that sound like things" sounds absolutely nothing like anything. It's the least onomatopoeic word in the language.
+RICK: Folks, here we go. If Maya spells this next word correctly, she is the champion. If she misses, we go on. This is the championship word.
+PRONOUNCER: Maya. Your word, for the championship, is "mnemonic".
 [pause 1.5]
-GUY (whisper): Thirty seconds. The sheep takes a step towards the pen. Then a step back. Molly, I can't breathe.
-MOLLY (whisper): Neither can I.
-GUY (whisper): Twenty seconds. Bess moves one more inch...
-[pause 1.5]
-GUY (excited): She's in! She's in! The black-faced sheep is in the pen! Ellie shuts the gate! Time! Time!
-[sfx applause]
-GUY (excited): And the crowd... the crowd is on its feet! Three thousand quiet British people, and they're cheering! They're actually cheering! Molly, a man next to me is hugging a stranger!
-MOLLY (happy): That's the best pen I've seen in years. Look at old Walter! He's thrown his cap in the air! And the goat's eaten it!
-[bgm off]
-
-# The Score
-[bgm sports.153 0.1]
-GUY: Okay, folks, we're waiting for the judges. Ellie needs ninety-two points to win. Molly, what do you think?
-MOLLY: Honestly? I don't know. The outrun was perfect. The lift was the best of the day. The fetch, the drive, the shed, the pen, all beautiful. But that break on the hill... if the judges blame Bess, it's over. If they blame the sheep, it's close.
-GUY: The judges are handing the card to the announcer... The score for Ellie Hartley and Bess is...
+MAYA: Mnemonic. Could you say it again, please?
+PRONOUNCER: Mnemonic. A pattern of letters or words that helps you remember something.
+MAYA: Could I have the origin?
+PRONOUNCER: Greek. Related to "mneme", meaning memory. And to Mnemosyne, the Greek goddess of memory.
+MAYA: Is there a silent letter at the beginning?
+PRONOUNCER: I can't answer that.
+RICK (whisper): She's thinking. She's thinking. She's moving her finger on her hand, writing it.
+LAUREN (whisper): Come on, Maya. Remember Mnemosyne.
+MAYA: Mnemonic. M, N, E, M, O, N, I, C. Mnemonic.
 [pause 2.0]
-GUY (excited): Ninety-three! Ninety-three points! She's won! She's won it! A fifteen-year-old girl and a nine-year-old farm dog have won the Golden Crook!
+PRONOUNCER: That is correct. Congratulations.
 [sfx applause]
-MOLLY (happy): Oh, that's wonderful. That's absolutely wonderful. The judges must have decided the dog saved that situation. And she did.
-GUY: And look, folks. Gareth Pryce, the four-time champion, who just lost his title by two points, is walking over to Ellie. And he's... he's shaking her hand. And he's taking off his own hat. And he's bowing. He's bowing to a fifteen-year-old girl.
-MOLLY: That's the thing about this sport, Guy. The competition's fierce, but the respect is real. [[Fair play]] matters here. A lot of these people have known each other for fifty years. When somebody has a great run, everybody's happy for them. Even the people they beat.
-GUY: You know what, Molly? I've been to the Super Bowl. I've been to the World Series. And I've never seen [[sportsmanship]] like that.
+[music fanfare 10]
+RICK (excited): She's done it! She's done it! Maya Torres from Toledo, Ohio, is the Great Lakes Spelling Champion! The confetti's coming down! Her mom is running onto the stage! And Isla Morgan, the girl from London, is the first person to hug her!
 [bgm off]
 
-# After
-[bgm acoustic.154 0.12]
-GUY: We managed to grab a quick word with the winner. Ellie, congratulations! How do you feel?
-ELLIE (excited): I don't know! I can't feel my legs! I think I'm going to be sick! In a good way!
-GUY: When the sheep broke away, what were you thinking?
-ELLIE: Honestly? I was thinking, "Oh no, not you again." That black-faced sheep reminded me of a goat I know. But Bess knew what to do. She always knows. I just shouted, and she was already gone.
-GUY: And what are you going to do with the prize money?
-ELLIE: Half for my dad's farm. And half for my university fund. I'm going to be a vet.
-GUY: And Bess? What does Bess get?
-ELLIE: A sausage. A really big sausage. And she can bark at as many carrots as she likes.
+# After the Final
+[bgm bee-anthem 0.11]
+RICK: Lauren, we've got Maya here, holding the trophy. Maya, congratulations! How do you feel?
+MAYA: I can't feel my legs. I think I'm going to cry. I'm already crying.
+RICK: How did you know "mnemonic" had a silent M at the beginning?
+MAYA: Because of the goddess. Mnemosyne. She starts with M-N. And Isla told me, when she hugged me. She whispered, "Remember, every word has a family." So I thought about the family.
+RICK: Isla, you're the runner-up. And you're the first British-born speller ever in this final. What do you want to say?
+ISLA: I'm a bit sad. Obviously. Chrysanthemum. I'm going to see that word in my nightmares. With a little goblin sitting on my chest. But I'm really happy for Maya. She's amazing. And next year, I'm coming back.
+RICK: And if you get the word "colour"?
+ISLA: Then I'll ask the judges, "Which country?"
+[sfx applause 0.5]
+LAUREN: Rick, you know what I love most about tonight? Every single word these girls spelled was a little time machine. Italian ships waiting for forty days. A hated landowner in Ireland. A mouse under your skin. A goblin on your chest. A Swahili journey. A Greek goddess of memory. When you learn to spell a word, you're not just learning letters. You're learning a story.
+RICK: Lauren, that's beautiful. I'm Rick Alvarez, and this has been the Great Lakes Spelling Championship. Good night, everybody. And remember: it's I before E, except... after... you know what, I'm not going to finish that sentence. It doesn't work most of the time anyway.
 [bgm off]
-[bgm sports.155 0.1]
-GUY: Molly, final thoughts. What have we learned today?
-MOLLY: I think we learned that you can have all the [[professional]] training in the world, the best bloodlines, the best equipment, and sometimes, an old farm dog who knows her job, and a kid who trusts her, will beat all of it.
-GUY: And I learned that sheepdog trials are the most exciting sport on Earth. I'm serious. I came here thinking this would be boring. I have never been so stressed in my entire life. My heart is still going. I'm going to go home and try to teach my dog to herd my children.
-MOLLY: Start with the outrun, Guy. Go wide.
-GUY: Go wide. I'll remember that. That's all from the Lake District, folks. For Molly Ferguson, I'm Guy Patterson. Goodnight!
-[amb off]
-[bgm off]
-[music sports.156 14]
+[music bee-anthem 10]

@@ -5,8 +5,8 @@
 <link>https://yusuke1090.github.io/english-radio/</link>
 <atom:link href="https://yusuke1090.github.io/english-radio/feed.xml" rel="self" type="application/rss+xml"/>
 <language>en</language>
-<description>English for the commute: stories in three parts, talks, vlogs, comedy, radio drama and music shows, with a different voice every time.</description>
-<lastBuildDate>Sat, 21 Nov 2026 02:37:52 +0900</lastBuildDate>
+<description>English for the commute: mysteries, history and trivia, talks, vlogs, comedy, radio drama and music shows, in American and British English.</description>
+<lastBuildDate>Thu, 26 Nov 2026 23:53:18 +0900</lastBuildDate>
 <itunes:author>English Radio</itunes:author>
 <itunes:image href="https://yusuke1090.github.io/english-radio/cover.jpg"/>
 <itunes:category text="Education"><itunes:category text="Language Learning"/></itunes:category>
@@ -14,202 +14,202 @@
 <itunes:type>serial</itunes:type>
 <itunes:block>Yes</itunes:block>
 <item>
-<title>1. Duchess Is Missing (1/3)</title>
-<description>A three-part mystery in the Yorkshire Dales. Part 1 – the night a champion cow vanished, told by 14-year-old Ellie.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep001.mp3?v=b23fd1a200" length="11763506" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-001</guid>
+<title>1. The Mapmaker's Trap (1/3)</title>
+<description>A three-part mystery in a small English town. Part 1 – a 1932 map with a village that doesn't exist, a buyer from Boston, and a museum night that ends with an empty glass case. Told by 15-year-old volunteer Poppy.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep001.mp3?v=544c6036dc" length="10810515" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-001</guid>
 <pubDate>Sun, 01 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1470</itunes:duration>
+<itunes:duration>1351</itunes:duration>
 <itunes:episode>1</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>2. Duchess Is Missing (2/3)</title>
-<description>Part 2 – retired detective Agnes Pike takes the case. Boot prints, a goat who loves ginger biscuits, and a drone that saw something at two in the morning.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep002.mp3?v=23d17e21b5" length="12783602" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-002</guid>
+<title>2. The Mapmaker's Trap (2/3)</title>
+<description>Part 2 – retired map librarian Ruth Kemble takes the case. Writing that shows through old paper, a stuffed fox with a secret, a newspaper from 1931, and a curator who has something to confess.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep002.mp3?v=256018b819" length="12547443" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-002</guid>
 <pubDate>Mon, 02 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1598</itunes:duration>
+<itunes:duration>1568</itunes:duration>
 <itunes:episode>2</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>3. Duchess Is Missing (3/3)</title>
-<description>Part 3 – the thief tells his side of the story. An old farmhand, a goat, a long night by the beck, and the morning of the Thornby Show.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep003.mp3?v=c3c5245c74" length="12728594" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-003</guid>
+<title>3. The Mapmaker's Trap (3/3)</title>
+<description>Part 3 – 82-year-old Arthur Lindley tells his side. A valley under the water, a young mapmaker in 1932, thirty-one names, and a dry September morning when an old stone bridge comes back into the light.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep003.mp3?v=28924a5c07" length="10929747" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-003</guid>
 <pubDate>Tue, 03 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1591</itunes:duration>
+<itunes:duration>1366</itunes:duration>
 <itunes:episode>3</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>4. Drive Time with Maya</title>
-<description>A music show for the drive home. Maya plays six tracks made for this show – city pop, bossa nova, highlife, synthwave, swing and lo-fi – and tells the stories behind each sound.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep004.mp3?v=95393e9477" length="14466094" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-004</guid>
+<title>4. Drive Time with Danny</title>
+<description>A music show for the drive home. Danny plays six songs made for this show – classic rock, a piano ballad, funk, Delta blues, bluegrass and swing – and tells the stories of the instruments behind them.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep004.mp3?v=3eddeb5ffb" length="14788367" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-004</guid>
 <pubDate>Wed, 04 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1808</itunes:duration>
+<itunes:duration>1848</itunes:duration>
 <itunes:episode>4</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>5. A Day on a Kiwi Dairy Farm (Vlog)</title>
-<description>Sam runs a dairy farm in the Waikato, New Zealand. Come along from the 4 a.m. alarm to the last cow of the day – calves, a rotary shed, a cow in trouble, and a lot of mud.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep005.mp3?v=7a7c61c713" length="12109691" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-005</guid>
+<title>5. The Endless Plains (Nature Documentary)</title>
+<description>A nature documentary from Tanzania. One year of the great migration in the Serengeti – a million and a half wildebeest, a baby born on the run, a river full of crocodiles, and the small animals nobody films.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep005.mp3?v=4b860c1be8" length="10480481" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-005</guid>
 <pubDate>Thu, 05 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1514</itunes:duration>
+<itunes:duration>1310</itunes:duration>
 <itunes:episode>5</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>6. Planet Office</title>
-<description>A nature documentary about the strangest habitat on Earth – the open-plan office. Watch the morning migration, the battle for the window desk, and the mystery of the missing yoghurt.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep006.mp3?v=b4331fdcb3" length="12487527" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-006</guid>
+<title>6. The Big Quiz Night (Quiz Show)</title>
+<description>A radio quiz show. A retired teacher from Bristol, a student from Texas and a London taxi driver answer questions about bananas, Cleopatra, sharks, unicorns and the shortest war in history – and the host explains every answer.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep006.mp3?v=c8c3d121b5" length="10984760" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-006</guid>
 <pubDate>Fri, 06 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1561</itunes:duration>
+<itunes:duration>1373</itunes:duration>
 <itunes:episode>6</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>7. Your Accent Is Not a Mistake (Talk)</title>
-<description>A talk in the style of TED. Linguist Priya Raman explains why being understood matters more than sounding "native" – and why every accent tells a story.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep007.mp3?v=a80a53e09f" length="12442045" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-007</guid>
+<title>7. The Why Line (Phone-in)</title>
+<description>A radio phone-in. Listeners call with everyday "why" questions – why seven days in a week, why sixty minutes in an hour, why a marathon is 26.2 miles, why Americans say "soccer", where "OK" comes from – and a historian answers.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep007.mp3?v=06384ad9d7" length="10058545" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-007</guid>
 <pubDate>Sat, 07 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1555</itunes:duration>
+<itunes:duration>1257</itunes:duration>
 <itunes:episode>7</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>8. An Aussie in London (Stand-up)</title>
-<description>Stand-up comedy. Australian comedian Nick Walsh explains what the British really mean when they say "not bad" – plus queues, tea, the weather, and a bowing contest in Tokyo.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep008.mp3?v=e28131071a" length="10459160" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-008</guid>
+<title>8. A Brit in America (Stand-up)</title>
+<description>Stand-up comedy. Oliver Grant from Manchester moved to New York three years ago. Pants, biscuits, tipping, "How are you?", Fahrenheit, a country the size of a continent – and why "quite good" is an insult.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep008.mp3?v=e21b7f362b" length="9475062" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-008</guid>
 <pubDate>Sun, 08 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1307</itunes:duration>
+<itunes:duration>1184</itunes:duration>
 <itunes:episode>8</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>9. Voice Notes to Gran</title>
-<description>Luke from Cape Town spends a year teaching English in a small mountain town in Japan. He sends voice messages to his grandmother. She sends them back. A year of rice fields, karaoke, snow – and family.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep009.mp3?v=74358187fc" length="11734701" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-009</guid>
+<title>9. Voice Notes from Kilimanjaro</title>
+<description>Jake, 26, is climbing Mount Kilimanjaro in Tanzania. Every evening he sends a voice message to his grandmother in Ohio, and she sends one back. Rainforest, giant plants, a wall of rock, a night climb to the roof of Africa – and the grandfather who always wanted to go.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep009.mp3?v=4dc2824401" length="9928950" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-009</guid>
 <pubDate>Mon, 09 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1467</itunes:duration>
+<itunes:duration>1241</itunes:duration>
 <itunes:episode>9</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>10. Stories by the Fire</title>
-<description>Uncle Femi tells three old West African folktales around the fire – how Anansi the spider bought all the world's stories, why the Sun and the Moon live in the sky, and the pot that held all the wisdom.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep010.mp3?v=5a906cd8e6" length="11713391" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-010</guid>
+<title>10. Stories Under the Stars</title>
+<description>A November night at a campground in Utah, one of the darkest places in America. Ranger Dale tells old stories about the stars – a bear in the sky, a hunter and a scorpion, seven sisters – and what the stars really are.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep010.mp3?v=3a3d3d2ab7" length="9237747" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-010</guid>
 <pubDate>Tue, 10 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1464</itunes:duration>
+<itunes:duration>1155</itunes:duration>
 <itunes:episode>10</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>11. Pole Pole (1/3)</title>
-<description>A three-part story from northern Tanzania. Part 1 – agronomist Neema meets Haruto, a young engineer from Tokyo with three suitcases of sensors and an app that says it can predict the rain.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep011.mp3?v=1f76747e61" length="12929323" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-011</guid>
+<title>11. Footprints (1/3)</title>
+<description>A three-part journey through the history of Tanzania. Part 1 – Zoe, 16, from Chicago, goes on a trip with her mom and her 82-year-old grandpa. Olduvai Gorge, footprints 3.6 million years old, and a secret from 1964 in Grandpa's bag.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep011.mp3?v=b81a577117" length="10085036" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-011</guid>
 <pubDate>Wed, 11 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1616</itunes:duration>
+<itunes:duration>1261</itunes:duration>
 <itunes:episode>11</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>12. Pole Pole (2/3)</title>
-<description>Part 2 – Haruto tells his side. A model that was too confident, an apology to an old farmer, forty-five years of rain written in school exercise books, and a phone that buzzes at two in the morning.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep012.mp3?v=ab3ea14098" length="13609579" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-012</guid>
+<title>12. Footprints (2/3)</title>
+<description>Part 2 – Grandpa Walt tells his side. The Swahili coast, the monsoon winds, an old caravan town called Bagamoyo, the story of Zanzibar from cloves to the slave market – and a phone call he has waited sixty years for.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep012.mp3?v=4ac0bc1c8d" length="11586380" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-012</guid>
 <pubDate>Thu, 12 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1701</itunes:duration>
+<itunes:duration>1448</itunes:duration>
 <itunes:episode>12</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>13. Pole Pole (3/3)</title>
-<description>Part 3 – Mzee Joseph, the oldest farmer in Kisima, tells the end of the story. The night the river came, the real rains, and the young man the village named "child of the rain".</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep013.mp3?v=c8dd661b2e" length="12387595" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-013</guid>
+<title>13. Footprints (3/3)</title>
+<description>Part 3 – guide Baraka tells the end of the story. On the road to Kilimanjaro, the history of how Tanzania became a country – the Maji Maji war, a chief's skull, a teacher called Mwalimu, a candle on a mountain – and an old man waiting under a mango tree.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep013.mp3?v=eef62aaa9a" length="11540012" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-013</guid>
 <pubDate>Fri, 13 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1548</itunes:duration>
+<itunes:duration>1442</itunes:duration>
 <itunes:episode>13</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>14. Flatmates: The Inspection (Sitcom)</title>
-<description>A radio sitcom. Three flatmates in London – an Italian chef, a Brazilian nurse and a French PhD student – have 14 hours to hide a cat, a broken washing machine and a boyfriend before the landlady arrives.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep014.mp3?v=361a64be3a" length="11780798" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-014</guid>
+<title>14. Thanksgiving in Croydon (Sitcom)</title>
+<description>A radio sitcom. Kelly from Wisconsin is cooking her first Thanksgiving dinner in London, for her British in-laws. The oven is too small, there's no canned pumpkin anywhere, her brother has brought American football, and her mother-in-law has brought a Christmas pudding.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep014.mp3?v=1cbaba11d9" length="10548732" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-014</guid>
 <pubDate>Sat, 14 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1473</itunes:duration>
+<itunes:duration>1319</itunes:duration>
 <itunes:episode>14</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>15. The Golden Crook (Live Commentary)</title>
-<description>Live sports commentary from a sheepdog trial final in the Lake District. An American sports commentator who has never seen one, a champion shepherd from New Zealand, and an underdog from Yorkshire.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep015.mp3?v=5dc94c249f" length="12346142" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-015</guid>
+<title>15. The Spelling Bee Final (Live Commentary)</title>
+<description>Live sports-style commentary from a spelling bee final in Chicago. Two thirteen-year-olds, one from Ohio and one from London, battle it out letter by letter – and the commentators explain where every word comes from.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep015.mp3?v=1f251f714a" length="11025668" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-015</guid>
 <pubDate>Sun, 15 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1543</itunes:duration>
+<itunes:duration>1378</itunes:duration>
 <itunes:episode>15</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>16. Cooking with Tita Rosa</title>
-<description>A cooking show from a kitchen in Manila. Tita Rosa and her son Paolo make her grandmother's chicken adobo – vinegar, garlic, soy sauce, a lot of opinions, and a phone call from New Zealand.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep016.mp3?v=ac4fb7b8ee" length="11864018" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-016</guid>
+<title>16. Scones and the Story of Tea (Cooking Show)</title>
+<description>A cooking show from a kitchen in Devon. Baker Bea teaches her American friend Jess to make proper scones, and tells the story of tea – a Chinese emperor, a Portuguese princess, a hungry duchess, a tea party in Boston, and the great jam-or-cream war.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep016.mp3?v=daadb0da7b" length="10511014" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-016</guid>
 <pubDate>Mon, 16 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1483</itunes:duration>
+<itunes:duration>1314</itunes:duration>
 <itunes:episode>16</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>17. The Bell on Gannet Rock (Ghost Story)</title>
-<description>A ghost story from the coast of Newfoundland. A young lighthouse keeper, a storm in November 1968, three rules he must never break – and a bell that shouldn't exist.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep017.mp3?v=d04e6f8749" length="11260097" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-017</guid>
+<title>17. The Thirteenth Guest (Ghost Story)</title>
+<description>A ghost story from Edinburgh. Owen, a student who doesn't believe in ghosts, takes a night job as a guide on a ghost tour of the old town. Body snatchers, a respectable burglar, the dark vaults under South Bridge – and one night, one person too many in his group.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep017.mp3?v=22a6287c99" length="11120990" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-017</guid>
 <pubDate>Tue, 17 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1407</itunes:duration>
+<itunes:duration>1390</itunes:duration>
 <itunes:episode>17</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>18. A Saturday in Lagos (Vlog)</title>
-<description>Ada, a food vlogger, takes you through a Saturday in Lagos, Nigeria – a yellow minibus, a bridge across the lagoon, the biggest market you've ever seen, the great jollof argument, and Afrobeats until late.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep018.mp3?v=c029111357" length="12393654" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-018</guid>
+<title>18. One Day in London (Vlog)</title>
+<description>Kayla, a travel vlogger from Denver, has one day in London. The oldest underground railway in the world, a bell with pennies on its clock, ravens with a job, a stone that unlocked a lost language, a cab driver with a giant memory – and a bridge that moved to Arizona.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep018.mp3?v=b30feabd87" length="9958324" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-018</guid>
 <pubDate>Wed, 18 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1549</itunes:duration>
+<itunes:duration>1245</itunes:duration>
 <itunes:episode>18</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
 <title>19. Midnight FM</title>
-<description>A late-night music show for night drivers, night workers and anyone who can't sleep. Leo plays six new tracks, takes calls from a nurse and a truck driver, and talks about the Moon, the stars, and 3 a.m. thoughts.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep019.mp3?v=7385790d87" length="14532903" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-019</guid>
+<description>A late-night music show for night drivers, night workers and anyone who can't sleep. Nina plays six songs made for this show, takes calls from a baker, a truck driver and a new mom, and talks about sleep, dreams and the strange hours after midnight.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep019.mp3?v=c640a8058a" length="14891463" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-019</guid>
 <pubDate>Thu, 19 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1817</itunes:duration>
+<itunes:duration>1861</itunes:duration>
 <itunes:episode>19</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>
 <item>
-<title>20. The Joy of Being Bad at Things (Talk)</title>
-<description>A talk in the style of TED. Hannah Brooks took up the cello at 47, surfing at 49 and Korean at 50 – and was terrible at all of them. Why being a beginner again might be the best thing an adult can do.</description>
-<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep020.mp3?v=ea5d568b1f" length="10974689" type="audio/mpeg"/>
-<guid isPermaLink="false">english-radio-v2-020</guid>
+<title>20. The Most Boring Box in the World (Talk)</title>
+<description>A talk in the style of TED. Economic historian Daniel Ruiz explains how a plain steel box, invented by a truck driver in the 1950s, changed what we eat, what we wear, where we live – and why your sneakers cost so little.</description>
+<enclosure url="https://yusuke1090.github.io/english-radio/audio/ep020.mp3?v=e94683dc2b" length="10026019" type="audio/mpeg"/>
+<guid isPermaLink="false">english-radio-v3-020</guid>
 <pubDate>Fri, 20 Nov 2026 06:00:00 +0900</pubDate>
-<itunes:duration>1372</itunes:duration>
+<itunes:duration>1253</itunes:duration>
 <itunes:episode>20</itunes:episode>
 <itunes:episodeType>full</itunes:episodeType>
 </item>

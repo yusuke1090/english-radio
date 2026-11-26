@@ -1,153 +1,139 @@
-title: Voice Notes to Gran
+title: Voice Notes from Kilimanjaro
 date: 2026-11-09
-description: Luke from Cape Town spends a year teaching English in a small mountain town in Japan. He sends voice messages to his grandmother. She sends them back. A year of rice fields, karaoke, snow – and family.
-voice: LUKE = en-ZA-LukeNeural
-voice: GRAN = en-ZA-LeahNeural -10% -6Hz
+description: Jake, 26, is climbing Mount Kilimanjaro in Tanzania. Every evening he sends a voice message to his grandmother in Ohio, and she sends one back. Rainforest, giant plants, a wall of rock, a night climb to the roof of Africa – and the grandfather who always wanted to go.
+voice: JAKE = en-US-BrianNeural
+voice: BETTY = en-US-AriaNeural -12% -10Hz
+voice: EMMANUEL = en-US-ChristopherNeural +2%
+wordsbgm: porch-piano
+outro: higher
 
-# April
-[music acoustic.65 12]
+# Moshi
+[music benga 14]
 [sfx beep]
-[bgm acoustic.66 0.12]
-LUKE (excited): Hi Gran! It's me. It's Luke. I made it! I'm here! I'm in Japan!
-LUKE: Sorry it's taken a few days to send this. It's been mad. The flight from Cape Town was, like, twenty-six hours, with a change in Dubai, and then a [[train]] from the airport, and then another train, and then a smaller train, and then a bus. And then a man from the town office picked me up in this tiny little truck. Japan has these tiny trucks, Gran. They're like toy trucks. Farmers use them for everything.
-LUKE: So the town is called... well, I'll send you the name, you'll never remember it. It's in the mountains, in a part of Japan called Gifu. It's really [[rural]]. There are about eight thousand people, mostly old farmers, a river, a lot of rice fields, and one convenience store, which is open twenty-four hours, and which I have already visited eleven times.
-LUKE: And Gran, the cherry blossoms. You won't believe it. All along the river, there are these trees, and they're completely covered in pink flowers. And when the wind blows, the petals come down like snow. Everyone goes out and sits under the trees and has picnics. They call it "hanami". It means "flower watching". A whole country, stopping to look at flowers. I love it already.
-LUKE: Okay, I start at the schools on Monday. I'm a bit nervous. Send me a voice note when you can. Love you. Bye.
+[amb birds 0.4]
+[bgm benga 0.12]
+JAKE: Hi, Grandma! It's me. It's Jake. I made it! I'm in Tanzania! I'm in a town called Moshi, at the bottom of the mountain. It's eight in the evening here, so it's, um, noon for you. I hope you're having lunch and not sitting by the phone waiting for this. Actually, I know you're sitting by the phone waiting for this.
+JAKE: The flight was long. Like, twenty-two hours long, with two changes. But it's so beautiful here. Everything's green. There are banana trees everywhere, and coffee bushes, and the people at the hotel have been so kind. And Grandma, this afternoon, for about ten minutes, the clouds opened, and I saw it.
+JAKE: Kilimanjaro. It's [[enormous]]. It doesn't look like a mountain. It looks like part of the sky. A huge dark shape, with a white top, just floating there above the clouds. And then the clouds closed again, and it was gone, like it had never been there.
+JAKE: I've got Grandpa's compass in my pocket. I'll keep it there the whole way. I promise. Okay. I love you. Get some sleep tonight. Bye!
 [bgm off]
-[sfx beep]
-[bgm piano.67 0.12]
-GRAN: Hello? Hello, Luke? Is this thing working? Your cousin Thandi showed me how to do this, but she talks so fast. Am I pressing the right button? The little microphone? Oh, I think it's going. Okay.
-GRAN (warm): Hello, my boy. I'm so happy you're safe. I listened to your message four times. I don't understand why it takes four trains to get anywhere in Japan, but I'm glad you got there.
-GRAN: Everything is fine here. Cape Town is beautiful, as always. The wind has been blowing like mad, of course. I've been in the garden. The roses are finished, but the lemons are lovely this year. I gave a big bag of them to Mrs Daniels next door, and she gave me a cake, so I think I won that one.
-GRAN: We had load-shedding again last night. Three hours with no electricity. So I sat in the dark with a candle and Biscuit on my lap, and I thought about you, on the other side of the world, sitting under a pink tree.
-GRAN: Don't worry about the schools. You'll be wonderful. Just be kind, and be yourself, and learn their names. People always remember the teachers who learned their names.
-GRAN: Okay. How do I stop this? Is it the red button? Oh... Biscuit, get down.
-[bgm off]
-
-# May
-[sfx beep]
-[bgm kitchen.68 0.12]
-LUKE: Hi Gran! Okay, I've been teaching for a month, and I have so much to tell you.
-LUKE: So, first of all, Japanese schools are so different from ours. When you walk in, you take off your outdoor shoes and put on indoor shoes. Everyone does it. The students, the teachers, the head teacher. There's a whole wall of little lockers just for shoes. On my first day, I forgot, and I walked into the staff room in my trainers, and the whole room went silent. Like I'd walked in with a horse.
-LUKE: And the students clean the school themselves. Every day, after lunch, there's a cleaning time. There are no cleaners. The kids sweep the floors, wash the windows, clean the toilets. Even the little ones. And they actually do it properly! I've been trying to get my brother to clean his room for fifteen years.
-LUKE: And lunch! Lunch is amazing. Everybody eats the same lunch, in the classroom, together. The students serve it themselves, wearing little white hats and masks, like tiny chefs. Rice, soup, fish, vegetables, a carton of milk. And before anyone eats, everybody says "itadakimasu" together. It's a way of saying thank you for the food. I really like that. It's a nice [[custom]].
-LUKE: Oh, and this week was rice planting! The whole town goes out to the fields. They flood the fields with water from the river, it's this clever old [[irrigation]] system, and then the rice goes in, in long, perfect lines. Most farmers use little machines now, but my school did it the [[traditional]] way, by hand, with the kids. So I spent a whole morning standing in mud up to my knees, planting rice, with forty ten-year-olds laughing at me.
-LUKE: I fell over. Twice. One girl told me, in very careful English, "Mr Luke, you are very bad farmer." Which was fair.
-[bgm off]
-[sfx beep]
-[bgm piano.69 0.12]
-GRAN (warm): Oh, Luke, I laughed so much at you falling in the rice. Your grandfather would have loved that. He always said you had two left feet.
-GRAN: You know, your great-grandmother grew up on a farm in the Eastern Cape. Maize, not rice. But it's the same, isn't it? The whole family out in the fields, everyone helping. That's how it was. People don't do that so much any more. It's a pity.
-GRAN: I like the idea of the children cleaning the school. I think we should do that here. I think we should do that in [[Parliament]].
-GRAN: My bridge club says hello. I told them all about you. Mrs Pillay asked if you've met any nice Japanese girls. I told her to mind her own business. But... have you?
-[bgm off]
-
-# June
-[sfx beep]
-[amb rain 0.6]
-[bgm lofi.70 0.12]
-LUKE (tired): Hi Gran. No, I haven't met any nice Japanese girls. Please tell Mrs Pillay to stop.
-LUKE: It's raining. It's been raining for two weeks. This is the [[rainy season]]. They call it "tsuyu". Basically from the middle of June to the middle of July, it just rains. All day. Every day. Not big storms, like at home. Just endless, soft, warm rain.
-LUKE: And it's so [[humid]], Gran. You know Durban in February? It's like that, but everywhere, all the time. My clothes don't dry. My towels don't dry. My shoes have started growing something green. I'm a bit worried about my shoes.
-LUKE: I'll be honest, this month has been a bit hard. The excitement of the first weeks has worn off, and now it's just... normal life, but in a language I don't understand. I can't read most of the signs. I can't read my post. Last week I put the rubbish out on the wrong day, and an old lady from next door brought it back to my door, very politely, with a little chart showing which rubbish goes out on which day. There are about six kinds. I think I'm in trouble with the whole street.
-LUKE: Some evenings I sit in my apartment and it's very quiet, and I miss home. I miss the noise. I miss braais on Sunday. I miss you, Gran.
-LUKE: Sorry. That's a bit of a sad message. I'm okay. Really. It's just the rain.
 [amb off]
-[bgm off]
 [sfx beep]
-[bgm piano.71 0.13]
-GRAN (warm): My boy. Listen to me.
-GRAN: What you're feeling is completely normal. Everybody who goes far away from home has a month like this. The first month is a holiday. The second month is real life. It's supposed to be hard. It means you're really living there now, not just visiting.
-GRAN: When I was young, I went to Johannesburg to train as a nurse. I was nineteen. I'd never been away from home. And for the first few months, I cried in the bathroom every night, so the other girls wouldn't hear me. And then one day, I stopped. I don't even remember when. It just got better. It will get better for you too.
-GRAN: And here's my advice. Go and say thank you to that old lady next door. Take her something. A little cake. In my experience, old ladies who complain about your rubbish are just old ladies who are fighting [[loneliness]] and want someone to talk to.
-GRAN: Trust me. I know. I am one.
+[bgm porch-piano 0.12]
+BETTY: Jake, honey, it's Grandma. Of course I was sitting by the phone. What else would I be doing? Mrs Kowalski came over for coffee and I made her sit by the phone too.
+BETTY: I'm so happy you're safe. Now, I've been to the library. Don't laugh. I took out three books about Kilimanjaro, and I've been reading all week, so I'm going to be your expert from now on. Here's your first fact.
+BETTY: Kilimanjaro is [[the highest]] mountain in Africa. Five thousand eight hundred and ninety-five metres. That's over nineteen thousand feet. And it's the tallest free-standing mountain in the world. That means it isn't part of a range of mountains, like the Rockies or the Himalayas. It just stands up all by itself, out of the flat land. That's why it looks like part of the sky.
+BETTY: Your grandpa would have loved to hear you say that. He had a picture of that mountain on the wall of his workshop for forty years. He always said, one day, Betty. One day. Well. Now one day is your day. Go slowly. I love you.
 [bgm off]
 
-# August
+# Day One: The Forest
 [sfx beep]
-[amb night 0.5]
-[bgm citypop.72 0.12]
-LUKE (excited): Gran! Gran, you were right! You were so right!
-LUKE: So I took a cake to the old lady next door. Her name is Mrs Kato. She's eighty-four. And she invited me in for tea, and we had a whole conversation, using my terrible Japanese, her four words of English, and a lot of pointing. And now she's basically adopted me. She brings me vegetables from her garden every week. Cucumbers, aubergines, tomatoes. So many cucumbers, Gran. I've eaten more cucumbers this month than in my whole life.
-LUKE: And she told me something really sad, actually. Most of the young people in the town have moved away to the cities. Tokyo, Osaka, Nagoya. Her own children live in Tokyo, and they only visit once a year. Lots of the houses on our street are empty now. The town has an [[ageing population]]. The school I teach at had three hundred students when Mrs Kato's kids were there. Now it has sixty. It's happening all over rural Japan. The [[countryside]] is slowly emptying.
-LUKE: But anyway! The reason I'm sending this. Last night was the summer [[festival]]. Oh, Gran, I wish you'd seen it. The whole town came out. Everybody was wearing yukata, which are these light cotton summer kimonos. Mrs Kato lent me one that belonged to her husband. It was too short. I looked like a giant in a dressing gown.
-LUKE: There were food stalls everywhere. Grilled squid on sticks, little octopus balls, shaved ice with strawberry syrup. There were drums. Huge drums, played by these old men with towels on their heads, and the sound went right through your chest. And then everybody danced in a big circle. A slow, simple dance, the same steps again and again, round and round, young people and old people together, for hours.
-LUKE: And at the end, fireworks over the river. Just... [[enormous]]. Gold and red and green, reflected in the water. And Mrs Kato held my arm and said, in English, very slowly, "Luke-san. You are... our town... boy." I nearly cried.
+[amb rain 0.4]
+[bgm mountain 0.11]
+JAKE (tired): Hi, Grandma. Day one. I'm in my tent. It's raining. Everything I own is wet. But I'm so happy.
+JAKE: We started this morning at the Machame Gate. There are eleven people in our team for just me and two other climbers. Two guides, a cook, and porters, who carry the tents and the food and the water. The porters are unbelievable, Grandma. They carry up to twenty kilos each, some of it on their heads, and they walk past us like we're standing still. They're wearing old sneakers. I'm wearing three-hundred-dollar boots. And they're laughing and singing, and I'm breathing like an old vacuum cleaner.
+JAKE: Our head guide is called Emmanuel. He's climbed Kilimanjaro more than three hundred times. Three hundred! I asked him what the most important thing is. Here, I recorded him.
+EMMANUEL: The most important thing? Two words. Pole pole. It means "slowly, slowly" in Swahili. Everybody wants to go fast on the first day. The people who go fast on the first day are the people who go home on the fourth day. The mountain is not a race. It is a test of [[endurance]], not speed. The mountain is a conversation. You listen to your body, and you walk slowly, slowly.
+JAKE: So that's what we did. We walked pole pole through the [[rainforest]] for six hours. It's like a jungle. Huge trees, covered in moss and long grey beards of lichen hanging down. And we saw monkeys! Black and white ones, with long white tails, sitting up in the trees, looking down at us like we were the strangest animals they'd ever seen. Emmanuel says they're called colobus monkeys.
+JAKE: Okay. I'm going to try to dry my socks over a candle. Wish me luck. Love you.
+[bgm off]
 [amb off]
-[bgm off]
 [sfx beep]
-[bgm piano.73 0.13]
-GRAN: Oh, Luke. "Our town boy." Do you know how proud I am of you?
-GRAN: I played your message to Biscuit. She wagged her tail, so I think she's proud too.
-GRAN: I've been thinking about what you said, about the young people leaving. It's the same here, you know. All the young people from the small towns go to Joburg or Cape Town for work, and the old people stay behind. Everywhere in the world it's the same story now. The cities get bigger and the villages get quieter.
-GRAN: So be good to Mrs Kato. Eat all her cucumbers. Even if you're sick of them.
-GRAN: I've been a bit [[under the weather]] this week. Just a cough. Nothing to worry about. The doctor gave me some medicine. I'm fine. Thandi's coming on Sunday to help me in the garden.
+[bgm porch-piano 0.12]
+BETTY: Don't dry your socks over a candle, Jake! You'll set your tent on fire!
+BETTY: Okay. I've calmed down. Here's tonight's fact. On Kilimanjaro, you walk through five different [[climate]] zones in about a week. At the bottom, there are farms and [[villages|village]]. Then the rainforest, where you are now. Then a zone of heather and moorland. Then an alpine [[desert]], with almost no plants at all. And at the very top, ice and snow, like the Arctic. My book says it's like walking from the [[equator]] to the North Pole in five days. And you're doing it on foot. With wet socks.
+BETTY: Your grandpa never liked [[hiking]]. Did you know that? He'd say, "Betty, why would I walk up a hill when there's a perfectly good car?" But that mountain. He loved that mountain. I think he loved the idea of it. Goodnight, sweetheart.
 [bgm off]
 
-# November
+# Day Two: The Giants
 [sfx beep]
-[bgm acoustic.74 0.12]
-LUKE: Hi Gran. How's your cough? Are you taking the medicine? Thandi said you went back to the doctor. Please tell me if anything's wrong, okay? Promise?
-LUKE: Okay. News from here. [[Time flies]], Gran. I've been here seven months already. It's autumn, and the mountains have gone completely red and orange and yellow. The Japanese love the autumn leaves almost as much as the cherry blossoms. People drive for hours just to look at a particular [[valley]].
-LUKE: And this area is famous for persimmons. You know, those orange fruits, a bit like tomatoes, but sweet? Every house has a persimmon tree, and right now, everyone is peeling them, tying them on strings, and hanging them outside to dry in the sun. So the whole town is decorated with these long curtains of orange fruit hanging from the roofs. It looks like Christmas, but made of fruit.
-LUKE: Oh, and I had my first "enkai". That's a work party. All the teachers from my school went to a restaurant, and we had this huge dinner, and drank a lot of beer, and then we went to karaoke. Gran, Japanese karaoke is serious. It's a private room, with a big screen and a menu, and everyone takes turns.
-LUKE: And the head teacher, who is this very strict, very serious man, who has said maybe ten words to me since April, took the microphone and sang this incredibly sad, old Japanese love song. With his eyes closed. Beautifully. Everyone went quiet. It was like watching a completely different person.
-LUKE: Then they made me sing. I chose "Bohemian Rhapsody". That was a mistake. It's six minutes long. Halfway through, the head teacher was asleep.
-LUKE: But on Monday morning, he stopped me in the corridor, and said, in English, "Luke-sensei. Good singing. Very long." And he smiled. Which I think means we're friends now.
+[amb wind 0.4]
+[bgm mountain 0.11]
+JAKE: Grandma! Day two! We're out of the forest, and the sun came out, and everything dried, and it's amazing!
+JAKE: We're at a place called Shira Camp, at about three thousand eight hundred metres. That's already higher than Mount Fuji, Grandma! And I've still got two thousand metres to go.
+JAKE: And the plants up here! There are plants Emmanuel calls giant groundsels. They look like something from a different planet. A thick trunk, like a palm tree, and on top, huge cabbages made of leaves. Some of them are taller than me. And they only grow on a few mountains in East Africa. Nowhere else on Earth.
+JAKE: Tonight the sky is completely clear. No clouds. No city lights. And I've never seen so many stars. Ever. It doesn't look like a sky. It looks like someone spilled sugar on a black tablecloth.
+JAKE: But I've got a bit of a headache. Emmanuel says that's normal. It's the [[altitude]]. There's less oxygen up here. He says drink lots of water, eat even if I'm not hungry, and go pole pole. I'm going pole pole, Grandma. I'm going so pole pole that an old man passed me today. He was seventy-one. From Germany. He waved.
 [bgm off]
-[sfx beep]
-[bgm piano.75 0.14]
-GRAN (tired): Hello, my boy. I'm sorry I took so long to answer. I'll be honest with you, because you asked me to. I was in hospital for a few days. It was pneumonia. My chest. But I'm home now, and I'm much better, and Thandi is staying with me, so please don't panic.
-GRAN (tired): I didn't tell you before, because I didn't want you to get on a plane. You have your work there, and your students, and your Mrs Kato. I'm an old woman with a cough. That's all.
-GRAN: But I'll tell you something. When I was lying in that hospital bed, the nurses let me listen to your messages on my phone. The cherry blossoms. The rice. The festival. The head teacher singing. I listened to them over and over, and it was like I was there with you. One of the nurses started listening too. She wants to know if you've met a nice Japanese girl yet.
-GRAN: Now go and eat a persimmon for me.
-[bgm off]
-
-# January
-[amb wind 0.5]
-[sfx beep]
-[bgm spooky.76 0.1]
-LUKE (quiet): Hi Gran. Happy New Year.
-LUKE: I'm sorry I didn't come home for Christmas. I really wanted to. But the flights were so [[expensive]], and you told me not to, and Thandi said you were doing well. Are you still doing well? Tell me the truth.
-LUKE: It's snowing here. Properly snowing. There's about a metre of snow outside my door. I had to dig my way out this morning with a shovel. The whole town is white and silent, and the river is half frozen. I've never seen anything like it. In Cape Town I'd only ever seen snow on Table Mountain, from far away, once.
-LUKE: The Japanese have this thing called a "kotatsu". It's a low table with a heater underneath it and a thick blanket over the top. You sit on the floor, you put your legs under the blanket, and you never, ever want to move again. I've been living under my kotatsu for a week. I eat under it. I mark homework under it. I think I might die under it, happy.
-LUKE: On New Year's Day, Mrs Kato took me to the shrine at the top of the hill. It's a New Year [[tradition]]. Everybody goes, on the first days of the year, to pray for good luck. We stood in a long queue in the snow, and then you throw a coin, and clap your hands twice, and make a wish.
-[bgm off]
-[bgm piano.77 0.14]
-LUKE (quiet): I wished for you, Gran. I wished for you to get better. I wished really hard.
-LUKE: And then Mrs Kato bought me a little paper fortune, and it said "great luck". She said that's the best one. So I think it's going to work.
 [amb off]
-[bgm off]
 [sfx beep]
-[bgm acoustic.78 0.13]
-GRAN (cheerful): Happy New Year, my darling boy!
-GRAN (cheerful): Well, your wish worked. I went to the doctor on Friday, and he says my chest is completely clear. Completely! He said I'm doing better than he is. Ha!
-GRAN: And because I'm feeling so well, and because your grandfather always said I was a [[stubborn]] old woman who never listens to doctors, I've made a decision.
-GRAN: Thandi has been helping me on the computer. And we've booked something.
-GRAN (excited): Luke, I'm coming to Japan. In April. For the cherry blossoms. Thandi's coming with me, to carry the bags.
-GRAN: Don't [[argue]] with me. I'm eighty-one years old. I've never been further than London, and that was in nineteen seventy-eight, and it rained the whole time. I want to see the pink trees. I want to meet Mrs Kato. I want to hear the head teacher sing. And I want to see my grandson, the famous rice farmer.
-GRAN: Now, you'll have to explain the trains to me. All four of them.
+[bgm porch-piano 0.12]
+BETTY: Jake, please be careful with that headache. If it gets worse, you tell Emmanuel, and you come down. Promise me. No mountain is worth your health. Your grandpa would say the same thing.
+BETTY: Now, a fact about the first people to climb it. Well, the first we know about. The people who live on the slopes, the Chagga people, had lived there for hundreds of years, but they had no reason to go to the very top. It was cold, and there was nothing to eat up there.
+BETTY: The first recorded climb to the summit was in October 1889. A German geographer called Hans Meyer, and an Austrian mountain climber called Ludwig Purtscheller. But they had help. A young local guide called Yohani Lauwo, who knew the mountain. He became a mountain guide for the rest of his long life. My book says he lived for more than a hundred years. And people still remember his name today.
+BETTY: So when you get to the top, Jake, remember that you're not the first. Someone always went before you, and showed the way. That's how it always is. Goodnight.
 [bgm off]
 
-# April Again
-[amb birds 0.7]
+# Day Three: Climb High, Sleep Low
 [sfx beep]
-[bgm citypop.79 0.12]
-LUKE (excited): Gran! Gran, where are you? I'm at the airport! I'm in arrivals! I'm standing by the... there's a big sign with a cartoon dog on it. Are you through passport control yet? Did Thandi find the bags?
-LUKE (excited): Oh wait. Wait, I can see you. I can see you! You're wearing the yellow hat! Okay, I'm coming! I'm stopping this message, I'm coming!
-[amb off]
+[bgm mountain 0.11]
+JAKE (tired): Hi. Day three. This was a hard day.
+JAKE: Today we climbed up to a place called Lava Tower. It's a huge black rock, at about four thousand six hundred metres. That's higher than any mountain in the whole of the lower forty-eight states. Higher than anything in the Rockies. And then we went down again, to sleep at a camp called Barranco, at about three thousand nine hundred metres. So we went up about eight hundred metres and then came back down nearly seven hundred. I complained about that. A lot.
+EMMANUEL: Climb high, sleep low. This is the secret. Your body learns about the thin air when you go high. Then you come down to sleep, where there is more oxygen, and your body can rest and get stronger. Tomorrow, you will thank me.
+JAKE: I didn't thank him. I had the worst headache of my life at Lava Tower. I felt sick. I sat on a rock and I couldn't speak. And Emmanuel sat next to me, and gave me tea from a flask, and didn't say anything for ten minutes. Then he said, "Okay. Now we go down." And as we went down, the headache got better, and better, and now I feel almost normal.
+JAKE: And Grandma, tonight, from the camp, you can see the top. Right there. The summit. With the glaciers on it, shining in the moonlight, like a giant ice cream. It looks so close. Emmanuel says it's two more days and one very long night. I'm scared. But I'm good. Love you.
 [bgm off]
+[sfx beep]
+[bgm porch-piano 0.12]
+BETTY: Your Emmanuel sounds like a very wise man. Listen to him.
+BETTY: Here's a fact for tonight, and it's a sad one. Those glaciers on the top, the ones that look like ice cream. They're disappearing. Since about 1912, when people first [[measured|measure]] them carefully, more than eighty percent of the ice on Kilimanjaro has gone. Some scientists [[estimate]] it could all be gone in a few [[decades|decade]]. So look at it, Jake. Really look at it. You might be one of the last people to see it like that.
+BETTY: Also, there's a famous story by Ernest Hemingway called "The Snows of Kilimanjaro". He wrote it in 1936, after a trip to East Africa. Your grandpa and I saw the movie at the drive-in on our third date. Gregory Peck was in it. I didn't watch much of the movie, [[to be honest]]. Your grandpa had very nice eyes. Goodnight, honey.
+[bgm off]
+
+# Day Four: The Wall
+[sfx beep]
+[amb wind 0.4]
+[bgm mountain 0.11]
+JAKE (excited): Grandma! I climbed a wall!
+JAKE: This morning, right after breakfast, we climbed the Barranco Wall. It's a cliff, about two hundred and fifty metres high. It looks impossible from the bottom. Like a castle wall. But there's a path that goes up it, zigzagging back and forth, and you use your hands and your feet, and in some places you hug the rock, and you shuffle sideways, and you don't look down.
+JAKE: At one point, there's a gap they call the Kissing Rock. You have to press your whole body against the rock to get past, so your face is almost touching it. I kissed it. Emmanuel told me to. He said it's good luck.
+JAKE: And the porters climbed the whole wall with their loads on their heads. One of them, Daudi, is nineteen, and he was carrying a big bag of potatoes on his head, up a cliff, while talking on his phone. On his phone, Grandma.
+JAKE: Now we're at Barafu Camp. It's at four thousand six hundred and seventy metres. Barafu means "ice" in Swahili. There's nothing here. No plants. Just rocks and grey dust and wind. It's like the surface of the Moon. We're going to sleep for a few hours, and then at midnight, we start walking to the top. In the dark. Seven hours up. Then down again.
+JAKE (quiet): I'm scared, Grandma. I'm really tired. And it's so cold. But I've got Grandpa's compass in my pocket. I'll talk to you from the top. Or I'll talk to you from wherever I get to. Love you.
+[bgm off]
+[amb off]
+[sfx beep]
+[bgm porch-piano 0.12]
+BETTY (quiet): Jake. Sweetheart. Listen to me.
+BETTY: You don't have to get to the top. You hear me? Nobody here will think less of you. If your body says stop, you stop. That's not failing. That's being smart. Your grandpa didn't marry me because I was the fastest girl in Ohio. He married me because I knew when to sit down.
+BETTY: But if you do get to the top, and I think you will, I want you to do something for me. I want you to take out that compass, and hold it up, and tell your grandpa where you are. He'll hear you. I know he will.
+BETTY: I'm going to stay up tonight. With the lamp on. Pole pole, honey. I love you.
+[bgm off]
+
+# The Summit
+[amb wind 0.6]
 [pause 1.0]
 [sfx beep]
-[amb birds 0.6]
-[bgm acoustic.80 0.12]
-GRAN (warm): Hello, Luke. I'm recording this one for you to keep. For later.
-GRAN (warm): I'm sitting on a blanket, under a cherry tree, next to a river, in a little town in the mountains of Japan. Mrs Kato is sitting next to me. She doesn't speak English and I don't speak Japanese, but she's been holding my hand for twenty minutes, so I think we understand each other perfectly. I've never known such [[hospitality]].
-GRAN: The petals are coming down like snow. Just like you said. There's one in my tea.
-GRAN: You're over there with your students. They made a banner that says "Welcome Luke Grandmother". Somebody told me the head teacher has been practising a song.
-GRAN: I just wanted to say... thank you for all the messages. All year. You didn't know it, but you carried me through a very hard winter. Every time I was scared, I listened to your voice, and I was in Japan with you.
-GRAN: And now I really am.
-GRAN: Okay. How do I stop this? Is it the red button? Mrs Kato, is it the red one?
-[amb off]
+[bgm mountain 0.10]
+JAKE (whisper): Grandma. It's about five in the morning. I'm at a place called Stella Point. On the edge of the crater. I can't really talk. It's so cold. My water bottle froze. My fingers don't work. We've been walking since midnight. Just walking, in the dark, with head torches. You see the little lights of the other climbers going up the mountain above you, in a long zigzag line, like a necklace of stars.
+JAKE (whisper): It was the hardest thing I've ever done. Every step, you breathe four times. Emmanuel walked right in front of me the whole way. He kept singing. Very quietly. In Swahili. I don't know what the song was. But I kept following his voice.
+JAKE (whisper): One more hour. Then the top. I'll call you from the top.
 [bgm off]
-[music acoustic.81 14]
+[pause 1.5]
+[sfx beep]
+[bgm higher 0.10]
+JAKE (excited): Grandma! Grandma! I'm here! I'm on top of Africa!
+JAKE: I'm standing at Uhuru Peak. Five thousand eight hundred and ninety-five metres. There's a big wooden sign, and everyone's crying and hugging, and the sun is coming up right now. It's coming up over the clouds. The clouds are below us, Grandma. Below us. Vast and white, like an [[ocean]]. And the light is orange and pink, and it's shining on the glaciers. They're right there, these huge walls of blue and white ice, glowing. Emmanuel was right. I'm thanking him. I've thanked him about fifty times.
+EMMANUEL: Hello, Grandmother Betty! Your grandson is very strong. Pole pole, but very strong. Congratulations!
+JAKE: Emmanuel told me something up here. This peak is called Uhuru, which means "freedom" in Swahili. When Tanzania became [[independent]] in 1961, they named it Uhuru Peak. Before that, under German rule, it was named after the German emperor. Now it's named after freedom.
+JAKE (quiet): And Grandma. I did it. I took out the compass. And I held it up. And I told Grandpa where I was. I told him he was right about the mountain. That it was worth it. And... I don't know. The wind stopped for a second. Just for one second. It was so quiet.
+JAKE: Okay. We can only stay twenty minutes, because of the altitude. We have to go down now. I love you. I love you so much. Bye.
+[bgm off]
+[amb off]
+
+# Home
+[sfx beep]
+[bgm porch-piano 0.12]
+BETTY: Jake. I've listened to that message eleven times. Mrs Kowalski has listened to it four times. I played it for the man at the library. He cried. I cried. We both cried in the library, and then we were told to be quiet.
+BETTY: Here's my last fact, honey. My book says that at the top of Kilimanjaro, there's only about half as much oxygen in the air as there is at [[sea level]]. Half. So up there, every breath you took was half a breath. And you still took enough of them to get to the top. That's what I call [[resilience]].
+BETTY: Your grandpa had a picture of that mountain for forty years. And now I've got a better one. You sent me the photo. You, at the sign, with your hand up, holding his compass, and the sun coming up behind you. It's on the fridge. It's going on the wall of his workshop tomorrow. Right where the old one was.
+BETTY: Come home safe. Go slowly. Pole pole. And bring me some of that coffee from the mountain. I've heard it's very good.
+[bgm off]
+[sfx beep]
+[bgm benga 0.12]
+JAKE: Hi, Grandma. Last one. I'm back in Moshi. I've had a hot shower, for the first time in a week. It was the best shower in human history.
+JAKE: Tonight, the team sang for us. A song they sing for every climber who reaches the top. "Jambo, jambo bwana." Hello, hello, sir. Everybody dances. Even me. You know how I dance. It was bad. But they didn't care.
+JAKE: I've bought you two kilos of coffee. Kilimanjaro coffee, grown by the Chagga farmers on the slopes, under banana trees. And I've bought Mrs Kowalski a little wooden giraffe.
+JAKE: And Grandma, I've decided something. Next year, I want to come back. With you. Not to the top. Just to Moshi. Just to see the mountain from the bottom, and drink the coffee, and meet Emmanuel. Pole pole. What do you say?
+JAKE: Don't answer straight away. Bear it in mind. Love you. See you on Sunday.
+[bgm off]

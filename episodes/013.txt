@@ -1,154 +1,136 @@
-title: Pole Pole (3/3)
+title: Footprints (3/3)
 date: 2026-11-13
-description: Part 3 – Mzee Joseph, the oldest farmer in Kisima, tells the end of the story. The night the river came, the real rains, and the young man the village named "child of the rain".
-voice: JOSEPH = en-TZ-ElimuNeural -10% -8Hz
-voice: HARUTO = en-HK-SamNeural
-voice: NEEMA = en-TZ-ImaniNeural
-voice: ZAWADI = en-US-AnaNeural
-voice: GRACE = en-KE-AsiliaNeural -4Hz
-voice: LEMA = en-KE-ChilembaNeural
-voice: ISHIDA = ko-KR-HyunsuMultilingualNeural
+description: Part 3 – guide Baraka tells the end of the story. On the road to Kilimanjaro, the history of how Tanzania became a country – the Maji Maji war, a chief's skull, a teacher called Mwalimu, a candle on a mountain – and an old man waiting under a mango tree.
+voice: BARAKA = en-US-EricNeural -2%
+voice: WALT = en-US-ChristopherNeural -12% -10Hz
+voice: ZOE = en-US-AriaNeural +4% +6Hz
+voice: KAREN = en-US-JennyNeural +2%
+voice: DAUDI = en-GB-RyanNeural -14% -12Hz
+wordsbgm: family-guitar
+outro: uhuru
 
 # Cold open
-[amb night 0.5]
-JOSEPH (calm): I am seventy-four years old. I have seen sixty [[rainy seasons|rainy season]] with my own eyes, and I remember most of them.
-JOSEPH (calm): And in all those years, I have learned one thing for certain.
-JOSEPH (calm): The rain has never once read a newspaper. It has never listened to a [[politician]]. And it has never, ever looked at an app.
+[amb wind 0.4]
+BARAKA (calm): In 1959, two years before my country was free, a teacher stood up in front of the colonial [[parliament]] in Dar es Salaam, and said something that every child in Tanzania still learns at school.
+BARAKA (calm): He said: "We would like to light a candle and put it on top of Mount Kilimanjaro, which would shine beyond our borders, giving hope where there was despair, love where there was hate, and dignity where before there was only humiliation."
+BARAKA (calm): Two years later, they did exactly that.
 [amb off]
-[music afro.120 16]
+[music uhuru 18]
 
-# The Rain Gauge
-[bgm acoustic.121 0.12]
-JOSEPH: My name is Joseph Laizer. In Kisima, they call me Mzee Joseph. Mzee means "old man", but in a polite way. The young people say it with respect, because they [[look up to]] the old. My wife says it without.
-JOSEPH: I was born in nineteen fifty-two, in a house made of mud and sticks, not far from where I live now. My father was a farmer, and he kept [[cattle]], and before him, his father kept cattle too. When I was a boy, my job was to take the goats out in the morning, and bring them back before dark, and not lose any. I lost one, once. My father did not speak to me for two days. The goat came back by itself. It had found a better place to eat.
-JOSEPH: My father could not read. But he could read the sky. He taught me the signs. The ants. The wind. The trees. The rain bird. "Joseph," he said, "the land talks all the time. Most people are too busy to listen."
-JOSEPH: In nineteen seventy-nine, when I was twenty-seven, a teacher at the mission school, a kind man called Mr Swai, gave me a gift. A plastic rain gauge. A tube with numbers on the side. He said, "You watch the sky better than anyone in this village. Now, write it down."
-JOSEPH: So I did. Every morning, before my tea, I looked at the gauge, and I wrote the number in a school exercise book. And next to it, I wrote what I saw. When the rain bird came. When the ants moved. When we planted. How the [[harvest]] was. Forty-five years.
-JOSEPH: People thought I was a little bit mad. "Joseph, why do you write numbers about water?" I didn't know why. I only knew that if you [[observe]] something carefully, and you write it down, one day it will be useful. I didn't know it would be useful to a young man from Japan with ugali in his ear.
+# The Road North
+[bgm safari 0.11]
+BARAKA: My name is Baraka Mushi. I'm thirty-four. I'm a guide, and a historian, and I am very bad at driving slowly. Mzee Walt will tell you that. He told me that about forty times on the road from Dar es Salaam to Moshi.
+BARAKA: It's a long drive. About eight hours. Past sisal plantations, and maize fields, and small towns with markets on both sides of the road, and the Usambara Mountains, green and blue on the right. And after the phone call in Bagamoyo, nobody in the car wanted to sleep. Walt held the old photograph of his class on his knee the whole way.
+BARAKA: So I did what I always do when people are nervous. I told them history. And because we were driving towards Mzee Daudi, a man who was born under one flag and grew up under another, I told them how my country was born.
 [bgm off]
 
-# The Young Man Who Walked Too Fast
-[bgm afro.122 0.12]
-JOSEPH: Neema has told you how he arrived. And he has told you about his mistake. Now I will tell you how he looked to an old man.
-JOSEPH: The first thing I noticed about Haruto was that he walked too fast. Everywhere. From the car to the tree. From one field to another. Like a man who has lost something and thinks he will find it if he hurries. In my experience, a man who walks that fast is usually running away from something, or towards something, and he doesn't know which.
-JOSEPH: The second thing I noticed was that he listened. Not to everybody. Not at first. But when I asked him, "Can your machine smell the rain?", he did not laugh. He did not explain. He thought about it, and he said, "Not long, Mzee." That was an honest answer. I have heard many experts in my life. Honest answers are rare.
-JOSEPH: When his machine told the village to plant, I said wait. Not because I am against machines. I have a mobile phone. Zawadi put games on it. I am very good at the one with the birds. But because the land had not spoken yet. The ants had not moved. The rain bird was silent.
-JOSEPH: And when the first rain came, and then stopped, and the young maize began to die, I did not feel happy that I was right. I felt sick. Those were my neighbours' fields. My nephew's field. Children I had known since they were born would be hungry because of it. Being right is a very small thing, next to that.
-JOSEPH: And then the young man came to my house, in a clean shirt, and bent his body in half, and said, "Mzee, I was wrong."
-JOSEPH: I'll tell you a secret. When he said that, I knew he would stay. A man who can say "I was wrong" is a man who can learn. And a man who can learn can become wise, even if he is young, and even if he cannot eat ugali.
+# German East Africa
+[bgm tension-cello 0.10]
+BARAKA: In the 1880s, the European countries sat around a table in Berlin and drew lines on a map of Africa. Most of them had never been here. They drew lines through kingdoms, through families, through rivers and lakes. And the land that is now mainland Tanzania, together with what is now Rwanda and Burundi, became German East Africa.
+BARAKA: The Germans wanted [[cash crops|cash crop]]. Cotton, sisal, coffee, rubber. And they forced people to grow them. People had to work on German plantations, or grow cotton on their own land for very low prices, instead of food for their families. There were heavy taxes. There was the whip.
+BARAKA: People resisted, of course. One of the greatest was Chief Mkwawa of the Hehe people, in the southern highlands. In 1891, his warriors defeated a German army column. And for seven years he fought them, from the hills. In 1898, when the Germans finally surrounded him, he shot himself rather than be captured.
+BARAKA: And then the Germans cut off his head, and sent his skull to Germany.
+ZOE: That's horrible.
+BARAKA: It is. And the story has a strange ending. After the First World War, when Germany lost, the peace treaty of 1919, the Treaty of Versailles, included an article that said Germany must return the skull of Sultan Mkwawa to the British, who now ruled the territory. It's written there, in that famous treaty, between the articles about borders and money. But Germany said they couldn't find it. It wasn't until 1954 that the British governor found a skull in a museum in Bremen, and brought it home. It's in a small museum in his [[village]] today. I've seen it. It's very quiet in that room.
 [bgm off]
 
-# The Night the River Came
-[amb rain]
-[bgm spooky.123 0.12]
-JOSEPH: Now I will tell you about the night of the flood. Because Haruto has told you how it began. A knock at my door, at two o'clock in the morning, in the middle of the biggest storm I had seen in ten years.
-[sfx knock]
-HARUTO (shout): Mzee! Mzee Joseph! Wake up! The river is coming!
-JOSEPH: I opened the door. He was standing there in the rain, soaking wet, with his phone in his hand, and his shoes untied. He showed me the screen. A line going up, up, up. I didn't understand the numbers. But I understood his face.
-HARUTO (fast): The sensor in the dry riverbed. The water is rising very fast. Something big is coming down from the mountain. I don't know how big. I don't know where it will go.
-JOSEPH: And that was the moment, the exact moment, when I understood what the old knowledge and the new knowledge could do together.
-JOSEPH: Because his machine could hear the water coming. But it did not know where the water would go.
-JOSEPH: And I did.
-JOSEPH: You see, when I was a young man, in nineteen sixty-eight, there was a great flood. The river came down from the mountain in the night, and it did not follow the riverbed. It jumped out, at the big bend, below the old baobab tree, and it ran straight across the low fields, towards the place where the land is flattest. Two houses were washed away. A family lost all their cattle.
-JOSEPH: Rivers remember. Every big [[flood]] goes back to an old path. They always go back to their old paths. And last year, three young families had built new houses down there, in those low fields, because the land was cheap and flat. Nobody had told them about nineteen sixty-eight. Nobody had asked the old people.
-JOSEPH (serious): "The low fields," I said. "The new houses. The Mollel family, the Kimaro family, and the young teacher. Go! Now!"
+# Maji Maji
+[bgm tension-cello 0.10]
+BARAKA: And then, in 1905, came Maji Maji.
+BARAKA: In the south, in the area where the Germans were forcing people to grow cotton, a spiritual leader called Kinjikitile Ngwale began giving people a special medicine. Water, mixed with seeds. "Maji" means water in Swahili. He said that if you drank the water, or had it sprinkled on you, the German bullets would turn into water when they hit you.
+BARAKA: And so, in July 1905, people rose up. Not just one group. Many different peoples, across the whole south of the country, who spoke different languages and had sometimes been enemies, fought together, against the same oppressor. That had never happened before.
+KAREN: And the water? Did it...
+BARAKA: No. The water did not stop the bullets. The Germans had machine guns. And when they couldn't defeat the fighters quickly, they did something worse. They burned the villages, and the fields, and the food stores. On [[purpose]]. They created a famine.
+BARAKA: Nobody knows exactly how many people died in the Maji Maji war and the hunger that followed. Historians [[estimate]] between seventy-five thousand and three hundred thousand. Some areas of the south took [[generations|generation]] to recover.
+WALT (quiet): I've read about the Maji Maji war. But I'd never heard it told by someone from here.
+BARAKA: Many Tanzanians, including Mwalimu Nyerere, our first president, came to see Maji Maji as a failure, but also as a beginning. Because it was the first time that the different peoples of this land had fought together, as one. Fifty years later, when the struggle for independence came, people remembered that.
 [bgm off]
-[bgm mystery.124 0.13]
-JOSEPH: I am seventy-four. I cannot run. So I did what an old man can do. I gave orders.
-JOSEPH: I sent Haruto to the low fields, with my grandson's torch, to wake the three families. I sent Zawadi, who had woken up and was standing in the doorway in her pyjamas, to run to the church and tell the caretaker to ring the bell. In Kisima, when the church bell rings in the night, everybody knows something is wrong.
-[sfx churchbell]
-JOSEPH: And I went, as fast as my legs could carry me, to the houses near the edge, banging on doors with my stick. "Get up! Take the children! Take the animals! Go to the school, on the hill!"
-JOSEPH: Within twenty minutes, the whole [[community]] was awake. People carrying children on their backs, in the rain. Men pulling goats. Women with babies wrapped in blankets. Mr Lema, the cooperative chairman, wearing his sunglasses, at three o'clock in the morning, carrying an old woman on his back. I will never laugh at his sunglasses again. Well. Not often.
-JOSEPH: Haruto came back up the hill with the three families. The young teacher was carrying a box of schoolbooks. Mama Mollel had a baby in her arms and two chickens under her coat. Haruto was carrying their grandmother's sewing machine. He was covered in mud from his hair to his feet.
-JOSEPH: And forty minutes after he knocked on my door, we heard it.
+
+# Tanganyika
+[bgm dansi 0.10]
+BARAKA: After the First World War, Germany lost its colonies. And this territory was given to Britain, to govern under the League of Nations. The British called it Tanganyika, after the great lake in the west. The British way of ruling was different from the German way. Less brutal, mostly. But still, the important decisions were made by people from far away, and Africans had very little say in their own country.
+BARAKA: There were very few schools for Africans. When independence came, in the whole country, with about ten million people, there were only around a hundred and twenty Africans with university [[degrees|degree]]. That's why your grandfather was needed so badly, Zoe. That's why they asked for teachers.
+BARAKA: And one of those very few graduates was a young teacher called Julius Nyerere.
+[bgm off]
+
+# Mwalimu
+[bgm family-guitar 0.11]
+BARAKA: Julius Kambarage Nyerere was born in 1922, in a small village called Butiama, near Lake Victoria. He was the son of a chief of the Zanaki people, a small ethnic group. As a boy, he [[looked after|look after]] goats. He didn't go to school until he was about twelve. But he was very, very clever.
+BARAKA: He studied at Makerere College in Uganda, and became a teacher. And then he went to the University of Edinburgh, in Scotland. He was one of the first people from Tanganyika ever to study at a British university. He came home in 1952, and he went back to teaching. And for the rest of his life, people called him "Mwalimu". It means "teacher" in Swahili.
+WALT: Even when he was president?
+BARAKA: [[Especially]] when he was president. It was a title of respect. Presidents come and go. A teacher is for life.
+BARAKA: In 1954, on the seventh of July, Nyerere and his friends started a political party called TANU. The Tanganyika African National Union. Its goal was independence. And it was different from many independence movements, because Nyerere insisted that it must be peaceful. No violence. Just organising, and talking, and speeches, and meetings, in every village, in Swahili, so that everybody could understand.
+BARAKA: And it worked. Within a few years, TANU had members in almost every corner of the country. The British realised that they couldn't stop it. And on the ninth of December 1961, Tanganyika became [[independent]]. Without a war.
+[bgm off]
+
+# The Candle
+[amb night 0.4]
+[bgm uhuru 0.09]
+BARAKA: At midnight, in the national stadium in Dar es Salaam, in front of a huge crowd, the British flag came down, and the new flag of Tanganyika went up. Green, for the land. Black, for the people. And gold, for the riches of the land.
+BARAKA: And at that same moment, on the top of Mount Kilimanjaro, a young army officer and his team planted the new flag and lit a torch. The Uhuru Torch. Uhuru means freedom. The candle on the mountain, just like Nyerere had promised two years before.
+BARAKA: And that's why [[the highest]] point of Kilimanjaro is called Uhuru Peak. Freedom Peak.
+WALT (quiet): I remember the night I arrived in Moshi, in 1964. The headmaster took me outside after dinner and pointed up at the mountain, in the dark. And he said, "Mr Becker, three years ago, we put a light up there. Now you are part of it." I didn't really understand what he meant. I think I'm beginning to.
+[bgm off]
 [amb off]
-[sfx thunder]
-JOSEPH (quiet): It's a sound I had not heard for fifty-eight years. A deep, low roar, like a lorry that never stops. The sound of a river that has woken up.
-JOSEPH: From the school on the hill, in the light of the lightning, we watched it come. A wall of brown water, full of mud and branches and stones. It came down the riverbed, and at the big bend, below the old baobab tree, exactly where it went in nineteen sixty-eight, it jumped out. And it ran across the low fields. Right through the place where the three new houses stood.
-JOSEPH: Nobody spoke. Mama Mollel was holding her baby very tight. Haruto was standing next to me. I could feel him shaking. Maybe from the cold.
+
+# Tanzania
+[bgm taarab 0.10]
+BARAKA: The story wasn't finished, of course. Zanzibar became independent at the end of 1963. A month later, in January 1964, there was a revolution on the island, and the Sultan was overthrown. And in April 1964, Tanganyika and Zanzibar joined together, into one country.
+ZOE: So where does the name Tanzania come from?
+BARAKA: From a competition! The [[government]] asked people to suggest a name for the new country. The winning idea took "Tan" from Tanganyika, "Zan" from Zanzibar, and then "ia" at the end. Some people say the "ia" was also a nod to Azania, an old name for this coast. Tan, Zan, ia. Tanzania.
+ZOE: That's so [[practical]]. I love it.
+BARAKA: And then Nyerere did something that I think was the most important thing he ever did. Tanzania has more than a hundred and twenty ethnic groups, with more than a hundred languages. In many new African countries, those differences [[led to|lead to]] terrible conflicts. Nyerere decided that the whole country would share one language. Not English. Not the language of any one big ethnic group. Swahili. The language of the coast, of the traders, that belonged to everyone and no one.
+BARAKA: Swahili became the language of schools, of government, of newspapers, of the radio. Nyerere himself translated Shakespeare into Swahili. Julius Caesar, and The Merchant of Venice. To show that Swahili could do anything English could do.
+BARAKA: And today, if you meet two Tanzanians from opposite ends of the country, from different peoples, with different [[mother tongues|mother tongue]], they speak Swahili to each other. They see themselves as Tanzanians first. That's not true everywhere in the world. It's something we're very proud of.
 [bgm off]
 
-# Morning
-[amb birds 0.6]
-[bgm piano.125 0.12]
-JOSEPH: In the morning, the sun came out, as if nothing had happened. That is what the sun does. He has no shame.
-JOSEPH: Two of the new houses had [[severe]] damage. The third was gone. Just gone. A few walls of mud, and a cooking pot in a tree. Some fields were covered in sand and stones. A few chickens were lost. One goat climbed onto the roof of the church and would not come down for two days.
-JOSEPH: It was a real [[natural disaster]]. But nobody was hurt. Not one person. Not one child. All the cattle were safe.
-JOSEPH: People came to my house that morning to thank me. And I told them what I am telling you. "Don't thank me. Thank him." And they went to thank Haruto. And he said, "Don't thank me. Thank Mzee Joseph." And they went back and forth like that all morning, until Mama Grace told everybody to sit down and eat.
-GRACE (warm): Enough thanking! Eat! Both of you are too thin and too proud.
-JOSEPH: Later, when everyone had gone, Haruto sat with me outside the house. He was very quiet.
-HARUTO (quiet): Mzee. If I hadn't put that sensor in the river, we wouldn't have known. But if you hadn't known where the water would go, we wouldn't have known where to run.
-JOSEPH: Yes. The machine heard the water. The old man knew the way it would go. Neither of us alone would have been enough.
-HARUTO: My grandfather would have known too. In Niigata. He always knew.
-JOSEPH: Then your grandfather was a good farmer. And he would be proud of you today.
-JOSEPH: He didn't say anything. He just looked at the mountain for a long time. I think he was crying a little bit. I pretended not to see. That is what men do here. We are not so different from Japan, maybe.
+# The Hard Parts
+[bgm family-guitar 0.10]
+KAREN: Baraka, was he a good president? Honestly?
+BARAKA: Honestly? It's [[complicated]]. He was a good man. He was honest. He didn't steal money, and he lived simply, and he cared about ordinary people. He built schools and clinics everywhere, and he wanted every Tanzanian to be able to read.
+BARAKA: But his economic ideas did not work so well. In 1967, he announced a kind of African socialism, called Ujamaa. It means "familyhood". The idea was that people would live and farm together in villages, and share the work and the harvest. In the 1970s, millions of people were moved into new villages. Some went happily. Many were forced. And the economy became very poor. There were [[shortages|shortage]] of everything. Sugar, soap, cooking oil.
+BARAKA: But then he did something very rare. In 1985, he [[stepped down|step down]]. He gave up power, voluntarily, and let someone else become president. In those years, in Africa and in many places, leaders didn't do that. They stayed until they died, or until someone pushed them out. Mwalimu walked away. And he said, publicly, that some of his ideas had been mistakes.
+WALT: A [[politician]] who admits he was wrong. I taught American history for forty years, Baraka. I can't think of many.
+BARAKA: He died in 1999. When I was seven. I remember my grandmother crying in the kitchen. I didn't understand why. Now I do.
+[bgm off]
+
+# The Mango Tree
+[amb birds 0.5]
+[bgm family-guitar 0.11]
+BARAKA: We reached the village above Moshi in the late afternoon. The road goes up through banana trees and coffee bushes, past little houses with red earth yards, and the air gets cooler, and the mountain is right there, huge, above everything.
+BARAKA: Mzee Daudi Kimaro lives in a small brick house with a blue door. In the yard, there's a mango tree. And under the mango tree, there was an old man in a white shirt and a grey jacket, sitting very straight on a wooden chair, with a book on his knee.
+BARAKA: Walt got out of the car very slowly. His hands were shaking. Zoe held one arm, and Karen held the other.
+BARAKA: The old man stood up. He looked at Walt for a long, long time. Then he said, in English, in a slow, careful voice, the voice of a man who spent his whole life in front of a blackboard:
+DAUDI: Good afternoon, Mr Becker. You are late. Fifty-five years late. Please sit down. Your homework is overdue.
+WALT (sad): Daudi.
+BARAKA: And then the two old men held each other, in the yard, under the mango tree, for a very long time. Nobody said anything. Zoe was crying. Karen was crying. I'm a [[professional]] guide, so I was not crying. I was looking at the mountain. For a long time. Very carefully.
+[bgm off]
+
+# The Letters
+[bgm porch-piano 0.10]
+BARAKA: Mzee Daudi told us his story over tea and roasted bananas.
+DAUDI: After Mr Becker went home, I finished school. I was first in the whole region in the national exam. Because of him. And because of the mango tree. Then I went to the university in Dar es Salaam, and I became a teacher. English and history. Like him. For forty-one years. I was a headmaster for the last fifteen.
+DAUDI: In 1971, I was sent to teach in a very small school, very far away, in the south. I wrote to Mr Becker many times. But my letters came back. "Address unknown." Three of them. I thought, perhaps he has forgotten me. Perhaps America has swallowed him.
+WALT: I'd moved. In 1971. I got married, and we moved to a different apartment. I wrote to the old school, but nobody answered. Daudi, I thought you'd forgotten me.
+DAUDI: Two foolish teachers, each thinking the other one had forgotten. This is why we need better post offices.
+BARAKA: Then Daudi went into the house. And he came out with a small parcel, wrapped in an old cloth. He gave it to Walt.
+BARAKA: Inside, there were three old blue airmail letters, still sealed, with "Return to sender" stamped on them in red. And a book. An old, worn copy of a novel, with a cracked cover. "To Kill a Mockingbird".
+WALT: That's my book. I gave him my copy. In 1966. On my last day.
+DAUDI: You wrote on the first page. Do you remember?
+BARAKA: Walt opened it. And he read it out loud, in a very shaky voice.
+WALT: "For Daudi. The best student I will ever have. Promise me you'll be a teacher. W. B."
+DAUDI: I kept my promise, Mr Becker. Forty-one years. I have taught perhaps six thousand children. And every year, I read this book with my oldest class. And every year, I told them about the young American teacher who taught me under a mango tree, and always lost his glasses.
+DAUDI: So you see, you have been teaching in Tanzania for sixty years. You just didn't know it.
+[bgm off]
 [amb off]
-[bgm off]
 
-# The Real Rains
-[amb rain 0.6]
-[bgm afro.126 0.12]
-JOSEPH: After the storm, the real rains came. Not all at once. Not a flood. Soft, [[steady]] rain, every two or three days, for weeks. The good kind. The kind that soaks into the ground instead of running away.
-JOSEPH: The rain bird called every morning. The ants were busy. The trees were green. And Haruto's new machine, the one with my forty-five years inside it, said the same thing. Plant now.
-JOSEPH: This time, everybody planted. The ones who had waited with me. And the ones who had lost their seed the first time, with the new seed that Neema found for them. A special maize that grows quickly, and doesn't die so easily when the rain stops for a few days.
-JOSEPH: I planted on the same day as Mr Lema's brother. He came to my field first, and watched me put my first seed in the ground. Then he went to his own field and did the same. He said, "This year, Mzee, I'm copying you." I said, "Good. Copying is how all of us learned."
-JOSEPH: And the maize grew. Oh, it grew. By January it was taller than Zawadi. By February it was taller than Haruto, which is not difficult. The cobs were fat and heavy.
-JOSEPH: It wasn't the best harvest I've ever seen. The families who planted twice had a smaller [[crop yield]]. The flood had taken some fields. But it was a good harvest. A fair harvest. Nobody in Kisima went hungry that year. And in a village like ours, that is a very great thing. Neema calls it [[food security]]. I call it children with full stomachs.
-[amb off]
+# Footprints
+[bgm uhuru 0.09]
+BARAKA: We stayed until it was dark. Walt read the three letters, one by one, slowly, with Daudi sitting next to him, explaining things. Karen took photographs. Zoe asked Daudi about a hundred questions about what Grandpa was like at twenty-two. The answer, mostly, was "very thin, and very bad at Swahili".
+BARAKA: As we were leaving, Mzee Daudi said something to Zoe that I want to finish with. He held her hand, and he pointed up at the mountain, which was just a dark shape against the stars.
+DAUDI: Young lady. Your grandfather walked into my life for two years. Then he left. But he left [[footprints|footprint]]. That is what a teacher does. Like those old people at Laetoli, walking across the ash. They didn't know anyone would ever see their footprints. But here we are, three million years later, still looking. You never know who will follow your footprints. So walk carefully. And walk with kindness.
+BARAKA: Walt and Daudi talk on the phone every Sunday now. Video calls. Daudi's granddaughter set it up. They mostly [[argue]] about books. Last month, Walt sent Daudi a new pair of reading glasses, with a little chain, so he'll never lose them.
+BARAKA: Daudi sent back a photograph of himself wearing them. Under the mango tree. With the mountain behind. And on the back, in careful handwriting:
+DAUDI: "Your homework is now complete. Grade: A. Uhuru na umoja. Freedom and unity. Your student, always. D. K."
 [bgm off]
-
-# Tokyo
-[bgm citypop.127 0.12]
-JOSEPH: In February, Haruto said to me, "Mzee, I need your help. I have to talk to my company. Will you come?"
-JOSEPH: I said, "To Japan? I'm seventy-four. I've never been further than Moshi."
-JOSEPH: He laughed. "No, Mzee. On the computer."
-JOSEPH: So one evening, we sat under the big fig tree. Me, Haruto, Neema, Zawadi, Mr Lema, and about fifty other farmers, who had come to watch, because nothing this interesting had happened in Kisima for years. Haruto put his laptop on a plastic chair, and there, on the screen, in a white room on the other side of the world, were six men and two women in dark suits. And his boss, Mr Ishida.
-ISHIDA (serious): Mori-kun. You have twenty minutes.
-JOSEPH: Haruto told them everything. Honestly. The mistake. The false start. The exercise books. The flood. The harvest. He showed them the new model. And then he said something that I did not expect.
-HARUTO (serious): The old model was built in Tokyo, and sent to Kisima. It failed. The new model was built here, with the people of Kisima, using their data and their knowledge. It works much better. So I [[propose]] that the data belongs to the village. To the farmers' cooperative. Not to us. If we use it, we pay them. And the farmers can report the signs they see, the birds, the ants, the trees, by text message, from any phone. Every farmer becomes a sensor. And every season, the model gets smarter.
-JOSEPH: The people in suits were quiet for a long time. Then one of them, an older woman, asked a question in Japanese, and Haruto translated.
-HARUTO: She asks, "Mr Laizer, do you trust this app now?"
-JOSEPH: I thought about it. Fifty farmers were watching me.
-JOSEPH (calm): Tell her this. I trust it the way I trust a young man who has been to my house many times, and made mistakes, and said sorry, and learned. I trust it a little more every season. That is the only way to trust anything.
-JOSEPH: Haruto translated. The woman smiled. Mr Ishida looked at the others, and nodded very [[slightly]].
-ISHIDA: Mori-kun. The project continues. Ms Lyimo will lead the work in Tanzania. And you... well done.
-JOSEPH: Zawadi told me afterwards that, in Japan, a boss saying "well done" is like another man throwing a party. Haruto had to go and sit behind the church for ten minutes.
-[bgm off]
-
-# The Name
-[amb fire 0.6]
-[bgm acoustic.128 0.12]
-JOSEPH: Haruto left Kisima in March, just before the long rains. Six months after he arrived.
-JOSEPH: On his last night, the whole village had a party. There was goat, and rice, and ugali, of course. He ate it with his hand now, perfectly. Roll, press, dip. Zawadi said he was "almost not embarrassing any more", which from Zawadi is a very great compliment.
-JOSEPH: And then he stood up and made a speech. In Swahili.
-HARUTO (nervous): Habari zenu. Asanteni sana. Nimejifunza... mengi. Hapa Kisima. Pole pole... ndio mwendo.
-JOSEPH: "Good evening, everyone. Thank you very much. I have learned... a lot. Here in Kisima. Slowly, slowly... is the way."
-JOSEPH: His grammar was terrible. His accent was worse. Everybody cheered as if he had won a football match.
-JOSEPH: Then it was my turn. I stood up, with my stick, and everybody went quiet, the way they always do.
-JOSEPH (warm): In our [[tradition]], sometimes a person who has done something important for the village is given a new name. Tonight, I want to give this young man a name.
-JOSEPH (warm): He came here to [[predict]] the rain. He got it wrong. Then he listened, and he got it right. And when the river came in the night, he ran into the storm to wake our children.
-JOSEPH (warm): So from tonight, in Kisima, his name is "Mwana wa Mvua". Child of the Rain.
-[sfx applause 0.6]
-JOSEPH: He bowed. Very low. Japanese style. Ninety degrees. And then, because he's a quick learner, he stood up and shook my hand with both hands, Tanzanian style. And then he hugged me, which is nobody's style, and which I allowed, because he was leaving.
-JOSEPH: He gave Data the chicken to Zawadi. She has taught it to come when she calls. She says it's the smartest chicken in Tanzania. I don't argue.
-[amb off]
-[bgm off]
-
-# Pole Pole
-[amb birds 0.6]
-[bgm piano.129 0.12]
-JOSEPH: It's the long rains again now, as I tell you this. Masika. The rain bird has been calling since last week.
-JOSEPH: Every morning, I still look at my rain gauge, and I still write the number in an exercise book. But now, every evening, Zawadi takes the book and types the numbers into a computer that Haruto's company sent to the school. And then she sends them across the world to a young man in Tokyo, who sends back a message. Usually the message says, "Asante, Mzee. How are the ants?"
-JOSEPH: Zawadi says she will be an engineer. She says she will go to university in Dar es Salaam, and then maybe to Japan, and then she will come back and build a better app than Haruto's. She says this to Haruto on the video calls. He laughs. He believes her. So do I.
-JOSEPH: Neema runs the project now. Farmers from other villages come to see it. The [[local]] radio station did a programme about it. Last month, a woman came all the way from Kenya. She asked to see my exercise books. She held them like they were made of gold.
-JOSEPH: I am an old man, and I don't understand everything about this new world. But I'll tell you what I think, sitting here, at the end of my story.
-JOSEPH (calm): The old people know things. The young people know things. The machines know things. The ants know things. Nobody knows everything. The trouble always starts when one of them thinks they do.
-JOSEPH: Neema says the word for what Kisima learned that year is [[resilience]]. I just call it common sense.
-JOSEPH (calm): We say "pole pole ndio mwendo". Slowly, slowly is the way. And I still believe it. Most of the time, in farming, in life, slowly is the right way. You watch, you wait, you listen.
-JOSEPH (calm): But that young man taught me something too. On that night, when the river was coming, slowly was not the way. That night, we had to run.
-JOSEPH (warm): So maybe wisdom is this. To know which night is which.
-JOSEPH: The rain is starting now. Can you hear it? I must go and check my gauge.
-JOSEPH (warm): Kwa heri. Goodbye. And if you ever come to Kisima... look at the sky first. Then look at your phone.
-[amb off]
-[bgm off]
-[music afro.130 16]
+[music uhuru 60]

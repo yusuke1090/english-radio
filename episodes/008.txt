@@ -1,146 +1,120 @@
-title: An Aussie in London (Stand-up)
+title: A Brit in America (Stand-up)
 date: 2026-11-08
-description: Stand-up comedy. Australian comedian Nick Walsh explains what the British really mean when they say "not bad" – plus queues, tea, the weather, and a bowing contest in Tokyo.
-voice: NICK = en-AU-WilliamMultilingualNeural
+description: Stand-up comedy. Oliver Grant from Manchester moved to New York three years ago. Pants, biscuits, tipping, "How are you?", Fahrenheit, a country the size of a continent – and why "quite good" is an insult.
+voice: OLIVER = en-GB-RyanNeural +5% +3Hz
 voice: MC = en-US-MichelleNeural +6%
-outro: jazz.60
+wordsbgm: walk-on
 
-# Live at the Basement Club
-[music jazz.61 10]
-MC (excited): Ladies and gentlemen, he's come all the way from Sydney, and he's still not used to the weather. Please give a big Basement Club welcome to... Nick Walsh!
+# Opening
+[music walk-on 12]
+[bgm walk-on 0.14]
+MC (excited): Good evening, everybody, and welcome to the Basement Comedy Club here in Brooklyn! How are we doing tonight?
+[sfx applause 0.6]
+MC: Our next comedian moved here from England three years ago. He says he's still not used to the size of our coffee, or the size of our country, or the size of our feelings. Please give a big Brooklyn welcome to Oliver Grant!
+[bgm off]
 [sfx applause]
-NICK (excited): Thank you! Thank you! Sit down, sit down, you're too kind. Well, you're British, so you're exactly the right amount of kind, and then you'll apologise for it.
-NICK: Hello, London! How are we all doing?
-NICK (dry): That was a very British cheer, by the way. It was [[enthusiastic]], but not too enthusiastic. Like you were worried the neighbours might hear.
-NICK: So, as you can probably tell from the accent, I'm not from round here. I'm from Australia.
-NICK: Yes. Australia. The country where everything is trying to kill you. The spiders, the snakes, the sharks, the jellyfish, the sun. Even the plants. We've got a tree in Queensland that stings you so badly that people have [[described|describe]] it as the worst pain of their lives. A tree! You're walking through the forest, minding your own business, you touch a leaf, and the leaf says, "No."
-NICK: So I moved to London. For the safety. And the weather.
-NICK (dry): That's a joke. Nobody has ever moved to London for the weather.
+
+# How Are You
+[bgm comedy-club 0.08]
+OLIVER: Thank you! Thank you very much. That's lovely. Sit down, sit down. You're very kind. Too kind. Americans are always too kind. It's one of the things I've had to get used to.
+OLIVER: I'm from Manchester, in the north of England. And in Manchester, we're not unkind, but we're careful with our kindness. We don't waste it. If a Mancunian tells you your haircut looks nice, it's because he's seen your haircut every day for six years and he's finally ready to say something.
+OLIVER: I arrived in New York three years ago. I'm officially an [[immigrant]] now. I've got the paperwork to prove it. First morning, I walk into a coffee shop. And the young man behind the counter looks at me with [[enormous]], shining eyes, and he says, "Hi! How are you today?"
+OLIVER: And I thought, oh no. He wants to know. So I told him.
+OLIVER: I said, "Well, honestly, not great. I've got jet lag, I didn't sleep, my flat has a strange smell, and I'm worried I've made a terrible mistake with my life."
+OLIVER: And he just kept smiling. He said, "Awesome! What can I get you?"
+[sfx applause 0.3]
+OLIVER: It took me a month to understand. In America, "How are you?" is not a question. It's a greeting. It's another way of saying "hello". You're not supposed to answer it. You're supposed to say "Good, how are you?", and then neither of you answers that either, and you both move on with your lives.
+OLIVER: In Britain, we have the same thing, but with different words. In Britain, when someone asks how you are, the correct answer is "Not bad". Not good. Never good. Saying "good" is [[showing off|show off]]. "Not bad" means "good". "Not too bad" means "fairly good". "Could be worse" means "I'm in hospital".
+[bgm off]
+
+# Two Languages
+[bgm comedy-club 0.08]
+OLIVER: People told me before I moved, "Oh, it'll be easy, you speak the same language." That's a lie. We don't speak the same language. We speak two languages that look the same. Which is much, much worse. Because you don't know when you're making a mistake.
+OLIVER: My first week at my new job, it was raining, and I walked into the office, and I said to my new boss, "Sorry I'm late, my pants are absolutely soaked."
+OLIVER: Now. In Britain, "pants" means underwear. In America, "pants" means trousers. So in Britain, what I said was a very worrying thing to tell your boss. In America, it was completely normal. But I didn't know that yet. So I said it, and then I heard myself say it, and I went bright red, and she looked at my face and thought I was ill.
+OLIVER: Then there's food. In Britain, chips are the long, hot, fried potatoes. The ones you have with fish. In America, those are "fries". And what we call "crisps", the thin ones in a bag, you call "chips". So when I ordered "fish and chips" in a diner in New Jersey, I got a piece of fish and a bag of crisps. And the man was so [[proud]] of it.
+[sfx applause 0.3]
+OLIVER: And biscuits! Don't get me started on biscuits. In Britain, a biscuit is a small, sweet, hard thing you dip in your tea. In America, you call that a cookie. And a "biscuit", in America, is a sort of soft, warm bread roll. And in the South, they cover it in a thick white sauce made with sausage. Biscuits and gravy. The first time I saw it, I thought the chef had made a mistake. Gravy! On a biscuit! In Britain, that's not breakfast. That's a [[crime]].
+OLIVER: Then I tried it. And honestly? Life-changing. Please don't tell my mum.
+[bgm off]
+
+# Quite Good
+[bgm comedy-club 0.08]
+OLIVER: But the most dangerous word, the word that's going to get somebody killed one day, is "quite".
+OLIVER: In America, "quite" means "very". If an American says your presentation was "quite good", it was very good. Great news. Go home and celebrate.
+OLIVER: In Britain, "quite good" means "not very good". It means "I'm [[disappointed]], but I'm too polite to say so". If a British boss says your work is "quite good", you should start looking for a new job.
+OLIVER: So I had a meeting with my American team. And they'd worked really, really hard on a project. And at the end, wanting to be nice, I said, "Well, I think that's quite good."
+OLIVER: And they were [[thrilled]]. They were high-fiving each other. And I was sitting there thinking, why are they so happy? I've just insulted them.
+OLIVER: It's the same with "interesting". When a British person says "That's an interesting idea", what they mean is "That is a terrible idea, and I'll never speak of it again". And Americans hear "interesting" and think we're interested! They come back next week with more of it!
+OLIVER: And "I'll bear it in mind." In America, that means "I'll think about it." In Britain, it means "I have already forgotten it."
+[bgm off]
+
+# Spelling
+[bgm comedy-club 0.08]
+OLIVER: And then there's spelling. Colour. In Britain, it's C-O-L-O-U-R. In America, it's C-O-L-O-R. You've lost the U. Where did the U go?
+OLIVER: Well, I looked it up, because I'm a nerd. And it was one man. Noah Webster. In 1828, he published a big American dictionary. And he wanted American English to be different from British English, because America was a new, [[independent]] country, and he thought it should have its own language. So he simplified the spelling. He took the U out of colour, and honour, and humour. He turned "centre" into "center", and "[[theatre]]" into "theater".
+OLIVER: Which means, every time a British person writes "colour", and the computer puts a red line under it, that's Noah Webster, two hundred years later, still trying to win the War of Independence.
+[sfx applause 0.4]
+OLIVER: And the alphabet. You say "zee". We say "zed". I said "zed" to a child here once, and she looked at me like I'd just told her that Santa Claus wasn't real.
+[bgm off]
+
+# The Size of Everything
+[bgm comedy-club 0.08]
+OLIVER: The thing nobody prepares you for in America is the size. The size of everything.
+OLIVER: In Britain, if you order a large coffee, you get a coffee. A bit bigger than a normal one. In America, a large coffee comes in something the size of a flower pot. I carried one around for an hour, and I'm fairly sure I got stronger.
+OLIVER: And there's ice in everything. I ordered a glass of water in a restaurant, and it came with so much ice there was barely room for the water. It was like ordering a drink and receiving a glacier. And when you finish, they just bring you another one! Free! In Britain, if you asked for a free refill, the waiter would look at you like you'd asked to [[borrow]] his car.
+OLIVER: And the country is so big. You don't understand. You're used to it. Texas, just one state, is bigger than the whole of France. You could fit the United Kingdom into the United States around forty times.
+OLIVER: There's a saying I love. The difference between the British and the Americans is that the British think a hundred miles is a long way, and Americans think a hundred years is a long time.
+OLIVER: And it's true! In England, if you drive a hundred miles, it's an adventure. You pack sandwiches. You tell your family you love them. In America, people drive a hundred miles to buy a sofa.
+OLIVER: [[Meanwhile]], in my [[village]] in England, the pub is older than the United States. The pub! Where I had my first drink! It was built in the 1600s. And here in Brooklyn, people get excited if a building is from 1950. They put a little sign on it. "[[Historic]]."
+[bgm off]
+
+# Tipping
+[bgm comedy-club 0.08]
+OLIVER: Now, tipping. In Britain, if you go to a restaurant, you might leave ten percent. Maybe. If the waiter was very nice and didn't spill anything on you.
+OLIVER: In America, you tip twenty percent. For everything. Restaurants. Taxis. Hairdressers. Hotel staff. I got a coffee from a machine last week, and the screen asked me if I wanted to leave a tip. For a machine! What did the machine do? It didn't even say "How are you?"
+OLIVER: And the prices are never the real prices. In Britain, if a sandwich says five pounds, you pay five pounds. In America, the sandwich says five dollars, and then they add tax at the till, and then they ask for a tip, and suddenly your five-dollar sandwich costs seven dollars and eighty-three cents, and you need a calculator and a [[lawyer]].
+[sfx applause 0.4]
+[bgm off]
+
+# Cups and Feet
+[bgm comedy-club 0.08]
+OLIVER: And then there's measuring. Nothing in America is measured in normal units. In Britain, we use kilometres and kilos. Well, mostly. We still use miles on the roads, and pints in the pub, and people still tell you their weight in stone. So we're confused too. But at least we're confused in a traditional way.
+OLIVER: Here, everything is in feet and inches and pounds and ounces. And cups! Recipes are in cups! I tried to bake a cake for my girlfriend's birthday, and the recipe said "one cup of butter". One cup of butter! How do you put butter in a cup? Do you melt it first? Do you squash it in with a spoon? I spent twenty minutes pushing butter into a mug, and the cake came out like a brick. A sweet brick. She was very kind about it. She's American.
+OLIVER: Someone told me that the United States is one of only three countries in the world that hasn't fully switched to the metric system. Along with Liberia and Myanmar. So I said to my friend, "That's a strange club to be in." And he said, "Yeah, but it's our club."
+OLIVER: And the paper is a different size! The paper! In Britain, and nearly everywhere else in the world, a normal sheet is A4. In America, it's called "letter", and it's a bit wider and a bit shorter. My first week at work, I printed my whole presentation on the wrong paper, and the last line of every page just disappeared. My big finish. Gone. Off the edge of the page. Like a ship going over the edge of the world.
+OLIVER: And sports. Americans have a competition called the World Series. For baseball. The World Series. And who plays in it? American teams. And one team from Canada. That's the world, apparently. Two countries. I said this to an American friend and he said, "Well, who else is any good at baseball?" And I said, "Japan!" And there was a very long silence.
+[bgm off]
 
 # The Weather
-[sfx applause 0.4]
-NICK: I've lived here for three years now. And the first thing I noticed about British people is that you love talking about the weather. You can't stop. It's like a [[disease]].
-NICK: In Australia, we don't talk about the weather, because it's always the same. It's hot. It's sunny. "Lovely day." "Yep." That's it. That's the whole conversation. Then we go to the beach.
-NICK: But here! Here, the weather is a soap opera. Every day there's a new episode. Every day there's a plot twist.
-NICK (fast): You wake up, it's sunny. You go outside, it's raining. You go back in for an umbrella, it's sunny again. You leave the umbrella, it hails. Hail! In June! Little balls of ice falling out of the sky, in June, and everyone just carries on walking, like, "Oh, that's a bit much."
-NICK: I asked a man at a bus stop once, "What's the [[forecast]] for tomorrow?" And he looked at me, very seriously, like a doctor about to give me bad news, and said, "Well. It could go either way."
-NICK: Either way! What does that mean? There are only two ways? Wet and not wet?
-NICK: And you've got so many words for it. In Australia, weather is either "hot" or "really hot". You lot have got... "drizzle", "showers", "spitting", "bucketing it down", "a bit grey", "close", "muggy", "fresh", "nippy", "brisk". My neighbour said to me the other day, "Bit fresh today, isn't it?" It was minus two. The car was frozen. A pigeon was stuck to a bench. "Bit fresh."
-NICK: That's the thing about the British. You never exaggerate. You under-exaggerate. You take something [[enormous]] and make it small. A [[severe]] storm destroys half of Cornwall, and on the news there's a man standing in a flooded kitchen, water up to his knees, his sofa floating past, and he says, "Yeah, it's been a bit of a nuisance."
-[sfx applause 0.4]
-
-# The Secret Code
-NICK: And that, ladies and gentlemen, brings me to the biggest problem I had when I moved here. Understanding you.
-NICK: I had real [[culture shock]]. Because I thought you spoke English. And you do. Technically. The words are English. But the meanings? The meanings are in a secret code. And nobody gives you the code book when you arrive at Heathrow.
-NICK: So I've made one. For all the other foreigners here tonight. I can see a few of you. Hello. Welcome. I'm sorry. Here's the code.
-NICK (serious): Number one. "Not bad."
-NICK: In Australia, "not bad" means "not bad". It's okay. It's fine. Seven out of ten.
-NICK: In Britain, "not bad" means "this is the best thing that has ever happened to me". Your friend gets married to the love of her life, in a castle, with fireworks, and her dad says, "Well. That was not bad."
-NICK (serious): Number two. "Quite good."
-NICK: You'd think "quite good" is better than "not bad", right? Wrong! "Quite good" is a disaster! If a British person says your cooking is "quite good", throw it away. Throw the whole kitchen away. Leave the country.
-NICK (serious): Number three. "I'll bear it in mind."
-NICK: This means: "I have already forgotten what you said."
-NICK (serious): Number four. "With the greatest respect..."
-NICK: This means: "You are an idiot, and I'm about to explain why, slowly."
-NICK (serious): Number five. "That's interesting."
-NICK: This means: "That's wrong." Or: "That's terrible." Or sometimes: "I wasn't listening, but I can tell from your face that you've finished talking."
-NICK (serious): And number six. The most dangerous one of all. "We should get a coffee sometime."
-NICK: Oh, mate. Oh, I fell for this one so many times. When I first arrived, people would say, "Oh, Nick, we should get a coffee sometime!" And I'd get my phone out and say, "Great! When? Tuesday? I'm free on Tuesday!"
-NICK: And they'd look at me with real fear in their eyes. Like I'd suggested we go swimming in the Thames.
-NICK: Because, as I now know, "we should get a coffee sometime" means "I will never see you again, and if I see you in the street I'm going to hide behind a bin."
-NICK: [[In other words]], the British are the only people in the world who can be extremely friendly and say absolutely nothing at the same time. It's a skill. I respect it. I can't do it. I'm Australian. If I don't like you, I just tell you. And then we go to the pub.
-[sfx applause 0.5]
-
-# Sorry
-NICK: And then there's "sorry".
-NICK: The British say "sorry" more than any other people on Earth. And I don't think you even notice.
-NICK: You say "sorry" when it's your fault. Fine. Normal. You say "sorry" when it's not your fault. Okay. You say "sorry" when someone else bumps into you. Why? He bumped into you! He should be sorry! But no. You both say "sorry", at the same time, and then you both walk off feeling guilty for the rest of the day.
-NICK: You say "sorry" instead of "excuse me". You say "sorry" instead of "pardon". You say "sorry" when you want to complain! "Sorry, but I think there's a fly in my soup." Why are you apologising? The fly should apologise!
-NICK: But here's the scary part. It's [[contagious]]. After three years, I've caught it.
-NICK: Last week, I was walking down Oxford Street, looking at my phone, and I walked straight into a lamppost. Bang. Right in the face. And do you know what I said? To the lamppost?
-NICK (whisper): "Oh, sorry."
-NICK: To a lamppost! I apologised to a piece of metal! My mother would be so ashamed.
-[sfx applause 0.5]
-
-# The Queue
-NICK: Let's talk about queues.
-NICK: Now, I know it's a [[stereotype]]. I'd heard about the British queue before I came. Everybody has. It's famous. But nothing prepares you for seeing it in real life.
-NICK: In Australia, we have a sort of queue. It's more of a... suggestion. A loose crowd, all [[roughly]] facing the same direction. If someone pushes in, we say, "Oi! Back of the line, mate!" And they say, "Fair enough." And everyone's happy.
-NICK: Here, a queue is a [[religion]]. Queue [[etiquette]] is more important than the law. It's perfect. It's silent. It's straight. You could use a British bus queue to check if a wall is level.
-NICK: And you queue for things that don't need a queue. I once saw a queue at a bus stop where there was only one person. He was standing in a very neat line. By himself. He was queuing behind... nobody. Just in case someone came and tried to stand in front of him.
-NICK: And if anybody pushes in, here's what happens. Nothing. Absolutely nothing. Nobody says anything. But you can feel it. The whole queue goes cold. Everybody stares at the back of that person's head with pure hate. Twenty people, silently, all thinking the same sentence: "Unbelievable."
-NICK: Then they go home and they tell their families about it. For years. "Did I ever tell you about the man who pushed in at the post office in two thousand and nine?" "Yes, Grandad. Every Christmas."
-NICK: That's British revenge. You don't fight. You don't shout. You just remember. Forever.
-[sfx applause 0.5]
-
-# Slang
-NICK: And then, once you've learned the code, you have to learn the slang. And British slang is a whole other language.
-NICK: In my first week at work, a guy came into the office on a Monday morning and said, "I'm absolutely knackered." And I didn't know what that meant, so I just said, "Oh, congratulations!"
-NICK: He was tired. "Knackered" means tired. Very tired. I congratulated a man for being [[exhausted]]. He looked at me like I was a lunatic, which, to be fair, I was.
-NICK: Then the next day, the same guy says, "I'm gutted." And I thought, gutted? That's what you do to a fish! Are you okay? Do you need a doctor? No. "Gutted" means very [[disappointed]]. His football team had lost.
-NICK: The day after that, his team won, and he said, "I'm chuffed." Chuffed means happy. So in one week, this man went from knackered, to gutted, to chuffed. And I learned more English from him than from my entire time at school.
-NICK: But the best one, the one that confused me the most, was when I went to buy some lunch, and the woman in the sandwich shop said, "There you go, love. Cheers, ta, ta-ra."
-NICK: Cheers, ta, ta-ra! That's three words! And none of them are real! "Cheers" means thank you. "Ta" means thank you. And "ta-ra" means goodbye. So she said "Thank you, thank you, goodbye", using three words that I had never heard in my life, in one second, while handing me a sandwich.
-NICK: And you know what I said back? I'd been here a week. I was trying so hard. I panicked. And I said:
-NICK (nervous): "Ta... cheers... to you... also."
-NICK: She just nodded, very kindly, the way you'd nod at a dog that's trying to tell you something.
-NICK: Now I can do it. Three years later. Watch. "Cheers, ta, ta-ra." Nailed it. Took me three years. That's one word a year. At this rate, I'll be [[fluent]] in British English when I'm about ninety.
-[sfx applause 0.5]
-
-# Tea
-NICK: Of course, I can't do a show in London without talking about tea.
-NICK: Now, I like tea. Australians drink tea. But we drink it like normal people. When we're thirsty.
-NICK: The British don't drink tea because they're thirsty. You drink tea for every single human emotion. Happy? Cup of tea. Sad? Cup of tea. Someone died? Cup of tea. Someone was born? Cup of tea. The house is on fire? "Let's just have a cup of tea and think about this calmly."
-NICK: In my first month here, I made tea for my new colleagues at work. To be friendly. To fit in. And I did something terrible. I didn't know. Nobody told me. I put the milk in first.
-[pause 0.8]
-NICK: You see? Some of you just gasped. There's a woman in the front row who's gone pale. Are you alright, madam? Do you need a cup of tea?
-NICK: The office went completely silent. Like I'd insulted the King. One man, Graham, from accounts, took the cup, looked into it for a very long time, and then said, very quietly...
-NICK (dry): "That's an interesting way to make it."
-NICK: And now you all know the code! "Interesting" means "terrible"! Graham hated me! Graham hated me for two years, and he never said a word!
-NICK: We're friends now. He came to my birthday. He brought his own tea bags.
-[sfx applause 0.5]
-
-# Mum Comes to Visit
-[bgm jazz.62 0.08]
-NICK: Last summer, my mum came to visit me from Sydney. Now, my mum is very Australian. She's sixty-five, she's very [[outgoing]], and she has never, ever had a thought that she didn't say out loud.
-NICK: So, picture this. My mum, in London, in a room full of very polite British people. It was like watching a kangaroo walk into a library.
-NICK: The first night, I took her to a dinner party at my friend's flat in Clapham. Lovely people. Very posh. Candles everywhere. And my friend's wife had cooked this very fancy dish, some kind of fish with foam on it. And she said, "Oh, it's nothing special, really. I just threw it together." Which, as you all know, in the code, means "I've been cooking for nine hours and I'm going to cry if you don't like it."
-NICK: And my mum, who does not know the code, tasted it, put her fork down, and said...
-NICK (loud): "Ooh, that's a bit salty, isn't it, love?"
-NICK: Silence. Absolute silence. Someone dropped a spoon. I think a candle went out by itself.
-NICK: And my friend's wife smiled. The big British smile. The dangerous one. And she said, "Oh, do you think so? How interesting."
-NICK: And I'm sitting there, sweating, because I know the code now. I know exactly what "interesting" means. I know we're never going to be invited back. Ever.
-NICK: And my mum, totally happy, says, "No worries! I'll have some more anyway!" And she did. Three plates. And told everyone the story of my birth, in detail, with hand movements.
-NICK: Mum, if you're listening, I love you. Please never come back.
+[bgm comedy-club 0.08]
+OLIVER: And, of course, the weather. In Britain, we talk about the weather all the time. Not because the weather is interesting. Because it's safe. It's the only topic where nobody can get offended. "Bit grey today." "Yes, isn't it." That's a full conversation in Manchester. People have got married after less.
+OLIVER: But I can't even talk about the weather in America, because you use Fahrenheit. And I don't understand Fahrenheit. Nobody does. You're one of the very few countries in the world still using it. On my first day, the man on TV said it would be "eighty degrees today". Eighty degrees! I thought, that's the temperature of a cup of tea! I'm going to die! I bought a fan, and I hid in my flat. And it [[turned out|turn out]] to be a lovely sunny day. About twenty-seven degrees.
+OLIVER: Then in January, he said "ten degrees". And I thought, ten? That's not bad! Spring jacket! And I walked outside and my face froze. Ten degrees Fahrenheit is about minus twelve. I lost the feeling in my ears for a week.
 [bgm off]
-[sfx applause 0.5]
 
-# Tokyo
-NICK: Now. I thought the British were the most polite people in the world. And then, last year, I went to Japan.
-NICK: Oh. Oh, my friends. I had no idea. The British are [[amateurs|amateur]]. You're beginners. Japan is the [[Olympic Games]] of politeness.
-NICK: In Japan, when you walk into a shop, all the staff shout at you. All of them, together, really loud: "Irasshaimase!" It means "Welcome!" But I didn't know that. The first time it happened, I thought I'd done something wrong. I thought I was being arrested. I put my hands up. In a convenience store. Holding a rice ball.
-NICK: The cashier just bowed at me and gave me my change with two hands. Two hands! With a little smile. For a rice ball that cost about a pound. In London, if you're lucky, the man in the shop looks at you. Once. Without love.
-NICK: And then there's the bowing. In Japan, people bow to say hello, to say thank you, to say sorry, to say goodbye. And I wanted to be respectful, so I bowed back. Every time. To everyone.
-NICK: And this is where it went wrong. Because I didn't know the rules. I didn't know when to stop.
-NICK: On my last day, I was checking out of my hotel, and the manager came out to say goodbye. Lovely man. Grey suit. And he bowed. So I bowed. And then he bowed again, a bit lower, to thank me for bowing. So I bowed again, lower, to thank him for thanking me. And then he bowed again.
-NICK (fast): And we just kept going! Bow! Bow! Bow! Lower and lower! It was like two pigeons fighting over a chip! Neither of us could stop, because stopping would be rude!
-NICK: I missed my train. I genuinely missed my train to the airport. I had to get a taxi. That bow cost me eighty pounds.
-NICK: And you know what? It was worth it. Best eighty pounds I ever spent. That man and I shared something special. I think about him every day. I think he's still bowing.
-NICK: But here's my theory. If you ever put a very polite British person and a very polite Japanese person in a room together, and there's one biscuit left on the plate...
-NICK (dry): Nobody will ever eat that biscuit. They'll both say "No, please, you have it", for the rest of time. Archaeologists will find them in a thousand years. Two skeletons. One biscuit.
-[sfx applause 0.5]
+# The Things I Love
+[bgm comedy-club 0.08]
+OLIVER: But listen. I don't want you to think I'm complaining. I'm British, so of course I'm complaining. Complaining is our national sport. We're better at it than we are at football. But I love it here.
+OLIVER: I love that Americans say what they mean. When an American says "That's amazing", they mean it's amazing. When an American says "Let's have lunch some time", they actually get their phone out and choose a date. In Britain, "Let's have lunch some time" means "I hope I never see you again".
+OLIVER: I love American [[hospitality]]. I love that strangers talk to you. On the subway, in the supermarket, in the lift. Sorry, the elevator. A woman in the supermarket told me her whole life story last week, while we were both looking at tomatoes. Her [[divorce]], her daughter, her bad knee. In England, we'd have just stood there next to the tomatoes, in silence, until one of us died.
+OLIVER: And I love that you're [[optimistic]]. Americans really believe things can get better. The British believe things were better in the past, are bad now, and will be worse tomorrow, and we find that very comforting.
+OLIVER: I took my American girlfriend home to Manchester last Christmas. To meet my family. My mum met her at the door, looked at her, and said, "Well. You'll do." And my girlfriend cried in the car afterwards, because she thought my mum hated her.
+OLIVER: And I had to explain. In my family, "You'll do" is [[the highest]] compliment it's possible to give. My dad said it to my mum on their wedding day. She still talks about it.
+[sfx applause 0.4]
+[bgm off]
 
-# Home
-[bgm jazz.63 0.08]
-NICK: So, after three years here, people ask me, "Nick, do you miss Australia?"
-NICK: And, yeah. Of course I do. I miss the sun. I miss the beach. I miss the sky, that big blue sky that goes on forever. I miss people saying exactly what they mean. I miss my mum. Even though she insulted a fish.
-NICK: But I'll tell you what. I've started to love this place. I love that you're so polite, even when you're furious. I love that you say "cheers" instead of "thank you", and "cheers" instead of "goodbye", and sometimes "cheers" instead of everything. I love that a whole country can stop and have a cup of tea in the middle of a crisis.
-NICK: And I love that when something truly amazing happens, something that would make an Australian scream and jump into the sea, you just nod, very slowly, and say...
-[pause 0.6]
-NICK (dry): "Not bad."
-[pause 0.5]
-NICK: So, London. You've been a wonderful [[audience]]. I can say that, because I'm Australian, so I actually mean it.
-NICK: My name's Nick Walsh. You've been... not bad. Goodnight!
+# The End
+[bgm comedy-club 0.08]
+OLIVER: So, that's me. Three years in America. I've learned to say "fries". I've learned to tip. I've learned that "quite good" is good, and "pants" are trousers. I say "elevator" now, without even thinking. I said it to my mum on the phone, and she went very quiet, and then she said, "Oh, Oliver. What have they done to you?"
+OLIVER: But some things never change. I still say sorry when somebody else walks into me. I still don't understand Fahrenheit. And every evening, I still make a cup of tea, with a proper kettle, which I had to buy online because nobody here seems to own one.
+OLIVER: And when people ask me, "Oliver, how are you finding America?"
+OLIVER: I always tell them the [[honest]], British truth.
+OLIVER: Not bad. Not bad at all.
+OLIVER: You've been lovely. Quite good, even. Good night!
 [bgm off]
 [sfx applause]
-[music jazz.64 12]
+[bgm walk-on 0.15]
+MC: Oliver Grant, everybody! Isn't he great? I mean, quite good! Sorry, I've just learned that. We're going to take a short break, and we'll be right back with more comedy. Don't forget to tip your servers. Twenty percent!
+[bgm off]
+[music walk-on 10]

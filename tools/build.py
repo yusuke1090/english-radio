@@ -38,7 +38,7 @@ REPO = "yusuke1090/english-radio"
 SITE = "https://yusuke1090.github.io/english-radio"
 TAG = "audio"
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
-VERSION = "2"  # 音の作り方を変えたら上げる（全部の回を作り直す）
+VERSION = "3"  # 音の作り方を変えたら上げる（全部の回を作り直す）
 JST = timezone(timedelta(hours=9))
 SR = music.SR
 
@@ -57,10 +57,11 @@ MOODS = {
 }
 SHOW = {
     "title": "English Radio",
-    "description": "English for the commute: stories in three parts, talks, vlogs, comedy, "
-    "radio drama and music shows, with a different voice every time.",
+    "description": "English for the commute: mysteries, history and trivia, talks, vlogs, comedy, "
+    "radio drama and music shows, in American and British English.",
 }
-MUSIC_SRC = (Path(__file__).resolve().parent / "music.py").read_text()
+MUSIC_SRC = "".join((Path(__file__).resolve().parent / f).read_text() for f in ("music.py", "songs.py"))
+WORDS_BGM = ["rain-piano", "words-guitar", "words-harp", "words-vibes"]
 
 
 def load_dict():
@@ -82,12 +83,12 @@ def directive(s, where):
     cmd = p[0] if p else ""
     try:
         if cmd == "music":
-            music.STYLES[p[1].partition(".")[0]]
+            music.STYLES[p[1]]
             return ("music", p[1], float(p[2]) if len(p) > 2 else 12.0)
         if cmd in ("bgm", "amb"):
             name = None if p[1] == "off" else p[1]
             if name and cmd == "bgm":
-                music.STYLES[name.partition(".")[0]]
+                music.STYLES[name]
             if name and cmd == "amb":
                 music._amb_loop(name)
             return (cmd, name, float(p[2]) if len(p) > 2 else None)
@@ -151,13 +152,13 @@ def plan(n, meta, items, words):
         out.append(("bgm", None, None))
     if any(i[0] == "amb" for i in items) and [i for i in items if i[0] == "amb"][-1][1]:
         out.append(("amb", None, None))
-    out += [("head", "Words"), ("bgm", meta.get("wordsbgm", f"lofi.{n}"), 0.14),
+    out += [("head", "Words"), ("bgm", meta.get("wordsbgm", WORDS_BGM[n % len(WORDS_BGM)]), 0.14),
             ("say", host, None, "Before you go, here are some words from today."), ("pause", 0.8)]
     for w in words:
         out += [("say", host, None, w["word"] + "."), ("pause", 0.4), ("say", "JP", None, w["ja"]),
                 ("pause", 0.4), ("say", w["who"], None, w["sentence"]), ("pause", 1.2)]
     out.append(("bgm", None, None))
-    first = next((i[1] for i in items if i[0] == "music"), f"piano.{n}")
+    first = next((i[1] for i in items if i[0] == "music"), "talk-theme")
     out.append(("music", meta.get("outro", first), 10.0))
     return out
 
@@ -305,7 +306,7 @@ def render(n, meta, voices, items, out):
         fade = np.clip(tm / 1.5, 0, 1) * np.clip((ln - tm) / 2.0, 0, 1)
         place(back, y * fade * 0.35 * level, a)
     for st, y in mus:
-        place(back, y * 1.3, st)
+        place(back, y * 1.05, st)
     for st, y, g in fx:
         place(back, y * g, st)
 
@@ -352,7 +353,7 @@ def write_feed(eps):
             f"<title>{e['n']}. {escape(e['title'])}</title>",
             f"<description>{escape(e['description'])}</description>",
             f'<enclosure url="{e["url"]}" length="{e["bytes"]}" type="audio/mpeg"/>',
-            f'<guid isPermaLink="false">english-radio-v2-{e["n"]:03d}</guid>',
+            f'<guid isPermaLink="false">english-radio-v3-{e["n"]:03d}</guid>',
             f"<pubDate>{email.utils.format_datetime(date)}</pubDate>",
             f"<itunes:duration>{e['seconds']}</itunes:duration>",
             f"<itunes:episode>{e['n']}</itunes:episode>",

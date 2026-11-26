@@ -1,9 +1,11 @@
 # English Radio
 
-通勤の車で聞く英語のラジオ（ポッドキャスト）。毎回ちがう形（3話つづきの物語・TED ふうの話・Vlog・お笑い・DJ の音楽番組・昔話など）で、話す人も毎回ちがう。曲と効果音は numpy で作る（tools/music.py）。
+通勤の車で聞く英語のラジオ（ポッドキャスト）。毎回ちがう形（3話つづきの物語・TED ふうの話・Vlog・お笑い・DJ の音楽番組・クイズ・電話相談など）で、話す人も毎回ちがう。声はアメリカ英語とイギリス英語だけ。話題は歴史やうんちく（タンザニアの歴史・地図・楽器・星・紅茶など）。
+
+曲はギター・ピアノ・ベース・ドラム・歌などの生楽器の音で、このPCの GPU で動く作曲モデル ACE-Step 1.5（sft 版。turbo 版は電子音になりやすかった）で作る（tools/songs.py。歌詞も自作）。効果音と環境音は numpy で作る（tools/music.py）。
 
 - 聞く: https://yusuke1090.github.io/english-radio/ の「Podcast アプリで登録」。うまく開かないときは、Podcast アプリの「ライブラリ」→「…」→「URLで番組をフォロー」に `https://yusuke1090.github.io/english-radio/feed.xml`
-- 1回は25分くらい。最後に、その回の話し手がその回の単語（単語・日本語の意味・番組の中の文）を読む
+- 1回は20〜25分くらい（DJ の回は30分）。最後に、その回の話し手がその回の単語（単語・日本語の意味・番組の中の文）を読む
 
 ## 回を足す
 
@@ -12,6 +14,8 @@
 3. コミットしてプッシュする（Actions が Release の mp3 と一緒に Pages に出す。Release の URL のままだと iPhone でその場で再生できない）
 
 最初の準備: `python3 -m venv .venv && .venv/bin/pip install edge-tts imageio-ffmpeg mutagen numpy scipy`
+
+曲の準備: ACE-Step 1.5 を `~/.local/share/ace-step-1.5` に入れて（`git clone https://github.com/ace-step/ACE-Step-1.5` → `uv sync`）、`tools/songs.sh` でまだない曲を `audio/songs/` に作る（曲を作り直すときは名前をつける。`tools/tags.sh` で、できた曲に何の音が聞こえるか（AudioSet の分類モデル AST）と「電子音らしさ」を出す。0.10 を超える曲や曲調がずれた曲は、説明を具体的にして作り直す。説明に「no synthesizers」のような打ち消しを書くと逆に電子音になる）。PC のメモリが15GBなので、優先度を下げ、メモリを5GBまでにして動かす（そのまま動かすと VS Code が落ちた）。歌のある曲は歌なし版（`-inst`）も作り、声の後ろではそちらを使う
 
 ## 台本の形
 
@@ -23,8 +27,8 @@ voice: ELLIE = en-GB-MaisieNeural
 voice: WALTER = en-IE-ConnorNeural -12% -10Hz
 
 # 見出し（音は鳴らない。ページの区切り）
-[music mystery.1 16]      曲を16秒（mystery は曲調、.1 で調・テンポ・メロディが変わる）
-[bgm acoustic.3]          声の後ろで小さく流す（声のない所では大きくなる）。[bgm off] で止める
+[music mapmaker 16]       曲を頭から16秒（名前は tools/songs.py の SONGS）
+[bgm village-folk]        声の後ろで小さく流す（声のない所では大きくなる。歌のある曲は歌なし版）。[bgm off] で止める
 [amb rain]                環境音（rain fire waves wind night birds typing sizzle boil）。[amb off]
 [sfx knock]               効果音（knock applause thunder ring ringtone buzz doorbell whistle slam steps car beep tick swoosh static ...）。最後に & をつけると次と重ねる
 [pause 1.5]
@@ -33,6 +37,7 @@ ELLIE (whisper): 気分をつけると速さ・高さ・大きさが変わる（
 ```
 
 - 最初の `voice:` がその回の話し手（最後の単語の振り返りを読む）。声は `.venv/bin/edge-tts --list-voices`。後ろの `-12% -10Hz` で速さと高さを変える
-- 曲調: lofi citypop acoustic mystery afro space comedy orchestral jazz synthwave piano spooky sports kitchen bossa
+- 曲: tools/songs.py の SONGS に、名前・楽器と曲調の説明・テンポ・長さ・歌詞を書く。新しい曲を足したら tools/songs.py を ACE-Step の Python で動かす
+- `wordsbgm:` で単語のふり返りの曲、`outro:` で終わりの曲を決められる
 - `[[語]]`・`[[文の中の形|単語帳の形]]` は `~/apps/textbooks/books/ielts/words` にある言葉だけ使える。`tools/mark.py N --dry` で候補を探せる（意味がずれるものは `--skip=語,語` で外す）
 - 大文字だけの強調（CUP など）は読み上げで1文字ずつ読まれることがあるので書かない

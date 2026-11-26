@@ -1,141 +1,130 @@
-title: Drive Time with Maya
+title: Drive Time with Danny
 date: 2026-11-04
-description: A music show for the drive home. Maya plays six tracks made for this show – city pop, bossa nova, highlife, synthwave, swing and lo-fi – and tells the stories behind each sound.
-voice: MAYA = en-US-AvaMultilingualNeural
-voice: RAJ = en-IN-PrabhatNeural
-outro: citypop.7
+description: A music show for the drive home. Danny plays six songs made for this show – classic rock, a piano ballad, funk, Delta blues, bluegrass and swing – and tells the stories of the instruments behind them.
+voice: DANNY = en-US-AndrewNeural
+voice: ROSIE = en-US-AriaNeural +4%
+voice: CALLER = en-GB-ThomasNeural +4% +3Hz
+wordsbgm: drive-bed
 
 # Opening
 [sfx static]
-[music citypop.7 10]
-[bgm citypop.7 0.16]
-MAYA (cheerful): Good evening, good evening, and welcome to Drive Time. I'm Maya, and for the next half an hour, it's just you, me, the road, and some music.
-MAYA: Wherever you are right now, stuck in a [[traffic jam|traffic jam]], cruising down a motorway, or sitting in a car park because you don't want to go inside yet... I see you. I've done that. We've all done that.
-MAYA: Here in the studio with me, as always, is my producer, Raj. Say hello, Raj.
-RAJ (dry): Hello, Raj.
-MAYA: Every time. He does that every time.
-RAJ: It's still funny.
-MAYA: It was funny in March. Now, here's the plan for tonight. We're going on a little trip around the world. Six songs, six places, six sounds. And here's the thing, everything you're going to hear tonight was made especially for this show. You won't find these songs anywhere else.
-RAJ: Exclusive.
-MAYA: Exclusive. Very fancy. So let's get going. First stop: Tokyo. Nineteen eighty-two.
+[music drive-theme 12]
+[bgm drive-theme 0.15]
+DANNY (cheerful): Good evening, and welcome to Drive Time. It's ten past five, the sun is going down, the traffic is doing what traffic does, and you've got me, Danny, for the next half an hour.
+DANNY: With me in the studio, as always, pressing all the buttons I'm not allowed to touch, it's our producer, Rosie.
+ROSIE: Hi, everyone. Danny, please stop touching that.
+DANNY: I wasn't touching it. I was pointing at it. Lovingly.
+DANNY: Now, tonight's show is a little different. We've got six songs for you, all made for this show, and each one is built around one instrument. A guitar. A piano. A bass. A harmonica. A banjo. And a saxophone, with a drum kit for company. And between the songs, I'm going to tell you where those instruments came from. Because every instrument you've ever heard was invented by somebody, somewhere, for a reason. And some of those reasons are very strange.
+ROSIE: He's been reading again.
+DANNY: I've been reading all week. My wife has stopped speaking to me. Let's go.
 [bgm off]
 
-# City Pop
-[bgm lofi.8 0.14]
-MAYA: Imagine Japan in the early nineteen eighties. The economy is [[booming|boom]]. It's a time of incredible [[economic growth]]. Young people in Tokyo have money in their pockets for the first time. They've got new cars, and in those cars, they've got brand-new stereo systems. And a few years earlier, Sony had released a little cassette player that you could carry in your pocket. The Walkman.
-MAYA: And the music that filled those cars, and those Walkmans, was something people now call "city pop".
-RAJ: [[Back in the day]], my uncle had a whole box of those tapes.
-MAYA: Of course he did. City pop is bright, smooth, a little bit jazzy, a little bit funky. It sounds like neon lights on a wet street at night. It sounds like driving along the coast in a convertible, even if you're actually on a bus.
-MAYA: For years, almost nobody outside Japan knew about it. And then, around twenty seventeen, something strange happened. A song from nineteen eighty-four, "Plastic Love", by the singer Mariya Takeuchi, started appearing on YouTube recommendations. All over the world. Millions of people who had never heard of her, and couldn't understand the Japanese lyrics, fell in love with it.
-MAYA: It [[went viral|go viral]], nearly forty years after it came out. Then other songs followed. Suddenly teenagers in Brazil and Poland and Kenya were listening to Tokyo pop from before they were born.
-RAJ: That's the internet for you. Nothing ever really dies.
-MAYA: I love that. People feel [[nostalgic]] for a time and a place they've never even been to. So, this first track is our tribute to that sound. It's called "Neon Rain on Route 246". Turn it up.
+# The Electric Guitar
+[bgm drive-bed 0.14]
+DANNY: Let's start loud. The electric guitar.
+DANNY: For hundreds of years, the guitar was a quiet instrument. Lovely, but quiet. Fine for a living room, fine for singing round a fire. But in the 1920s and 30s, dance bands in America were getting bigger and louder, with trumpets and saxophones and drums, and the poor guitar player at the back could not be heard at all. He was basically there for decoration.
+ROSIE: Like you in this studio.
+DANNY: Thank you, Rosie. So inventors started experimenting. And the big [[breakthrough]] was electricity. One of the first successful electric guitars, in the early 1930s, was a little metal instrument that you played flat on your lap. Because of its round body and long neck, people called it the Frying Pan.
+DANNY: Then, in 1950, a radio repairman in California called Leo Fender started selling a solid-body electric guitar. A plank of wood, basically, with electronics inside. It was simple, it was cheap to make, and you could fix it with a screwdriver. It was [[affordable]], it was tough, and it became the Telecaster. A few years later came the Stratocaster. And here's my favourite fact of the week. Leo Fender, the man who designed some of the most famous guitars in history, never really learned to play the guitar.
+ROSIE: That's not true.
+DANNY: It's absolutely true. He was an engineer. He'd ask the musicians what they wanted, and then he'd build it.
+DANNY: [[Meanwhile]], a guitarist called Les Paul had been experimenting with his own solid guitar since the early 1940s. His first one was literally a piece of wood with guitar parts attached. He called it the Log. It was really just a [[prototype]]. In 1952, a company named a guitar after him, and it's still one of the most famous guitars in the world.
+DANNY: So here's song number one. Big guitars, a Hammond organ, and a long straight road. This is "Open Road".
 [bgm off]
-[music citypop.1 120]
+[music open-road 120]
 
-# Bossa Nova
-[bgm bossa.9 0.14]
-MAYA: Ah, that bass line. "Neon Rain on Route 246". If you're stuck in traffic right now, I hope that made it feel a bit more like a music video.
-RAJ: It did not. I'm in a studio with no windows.
-MAYA: Raj has no windows, everyone. Send him your sympathy.
-MAYA: Right, from Tokyo we're flying west, a long way west, to Rio de Janeiro, in Brazil. The late nineteen fifties.
-MAYA: In the apartments near Copacabana beach, a group of young musicians were getting together at night and playing quietly. Very quietly, partly because the neighbours complained. And out of those quiet nights came a new style of music. They called it "bossa nova". In Portuguese, that means something like "the new trend", or "the new way".
-MAYA: The heart of bossa nova is the guitar. A singer and guitarist called João Gilberto developed a way of playing that sounds simple, but is incredibly hard to copy. The thumb plays a soft bass note, and the fingers play the chords in a rhythm that sort of... floats. It's samba, slowed down and whispered.
-RAJ: It's music for people who don't want to wake up the baby.
-MAYA: Honestly, that's not a bad description. And in the nineteen sixties, bossa nova travelled all over the world. "The Girl from Ipanema" became one of the most recorded songs in history. It was a fantastic example of [[cultural exchange]]. American jazz musicians fell in love with Brazilian rhythms, and Brazilian musicians had grown up listening to American jazz. Each one had a huge [[influence]] on the other.
-MAYA: So, the second song tonight is a gentle one. Perfect for the moment when the traffic finally starts moving again. It's called "Saudade in the Slow Lane". "Saudade" is a beautiful Portuguese word with no perfect translation. It means a deep, sweet sadness, a longing for something you love that isn't here.
-RAJ: Like my lunch.
-MAYA: Like Raj's lunch. Here it is.
+# The Piano
+[bgm sunday-piano 0.13]
+DANNY: "Open Road". If that didn't make you put your foot down a bit, check your pulse. And, please, check your speed.
+DANNY: Next, the piano. And to understand the piano, you need to know about the instrument that came before it, the harpsichord.
+DANNY: A harpsichord looks a lot like a piano. But inside, when you press a key, a little piece of feather or leather plucks the string, like a finger plucking a guitar. The problem is, it doesn't matter how hard you press the key. It plucks the string exactly the same way. Soft or hard, you get the same volume. Every time.
+DANNY: Around the year 1700, in Florence, in Italy, an instrument maker called Bartolomeo Cristofori had an idea. Instead of plucking the string, why not hit it, with a small hammer covered in leather? Press the key gently, the hammer hits gently, and you get a soft sound. Press it hard, and you get a loud one.
+DANNY: He called his new instrument, and I'm going to try to say this properly, "gravicembalo col piano e forte". Which means, [[roughly]], a harpsichord that can play soft and loud. "Piano" means soft. "Forte" means loud. Over the next hundred and fifty years, the piano slowly [[evolved|evolve]], and the harpsichord became almost [[obsolete]]. And people got tired of saying the whole thing, and it became the pianoforte, and then just the piano. The soft.
+ROSIE: So we named the loudest thing in my grandmother's house "the soft".
+DANNY: We did. Three of Cristofori's pianos still survive. The oldest one, from 1720, is in a [[museum]] in New York.
+DANNY: A modern piano has eighty-eight keys and around two hundred and thirty strings. And all those strings are pulled very, very tight. Together, they pull on the frame of the piano with a force of around twenty tonnes. That's why a piano has a heavy iron frame inside. Without it, the whole thing would fold up like a paper cup.
+DANNY: Here's song number two. Just a voice and a piano, and a quiet Sunday morning. This is "Sunday Light".
 [bgm off]
-[music bossa.2 120]
+[music sunday-piano 120]
 
-# The Honest Traffic Report
+# Traffic and Weather
 [sfx swoosh]
-[bgm comedy.10 0.12]
-MAYA: "Saudade in the Slow Lane". Lovely. Now, it's time for our regular feature. Raj?
-RAJ (serious): It's time... for the Honest Traffic Report.
-MAYA: Every other radio station tells you where the traffic is. We tell you why. Raj, what's happening out there?
-RAJ (serious): Thank you, Maya. On the ring road, traffic is moving slowly because a man in a silver car is driving at exactly the speed limit, and everybody behind him is furious about it.
-MAYA: How dare he.
-RAJ (serious): At the big roundabout by the supermarket, there are long delays, because three drivers have all stopped and are waving at each other to go first. Nobody has moved for six minutes. They're all being very polite. It could be there for days.
-MAYA: Very British.
-RAJ (serious): On the motorway heading north, all three lanes are clear, but one driver is still sitting in the middle lane for no reason at all. Experts are trying to [[figure out|figure out]] why. They have no theories.
-MAYA: There's always one.
-RAJ (serious): And finally, in the town centre, it's [[rush hour]], there's a lot of [[congestion]], and a woman in a red car is singing along to her radio with enormous passion. She thinks nobody can see her. Everybody can see her.
-MAYA: That's beautiful. That's the best part of the commute. Madam, if you're listening, don't stop. Never stop.
-RAJ: That was the Honest Traffic Report. Back to you, Maya.
+[bgm sitcom 0.12]
+DANNY: Time for the traffic and weather. Rosie, what's the traffic doing?
+ROSIE: It's busy, Danny. It's very, very busy. There's a long line of cars on the ring road, and all of the drivers in it are listening to us. Hello! I can see you. Not literally. But emotionally.
+DANNY: Very helpful. And the weather?
+ROSIE: The weather is outside. If you look out of your window, you'll see it. Tonight it'll be dark, which is normal, and tomorrow it'll be light, which is also normal. Take a coat. Not because of the weather. Just generally. A coat is always a good idea.
+DANNY: Rosie, you're not a meteorologist.
+ROSIE: And you're not a guitarist, but here we are.
 [bgm off]
 
-# Highlife
-[bgm afro.11 0.14]
-MAYA: Our next stop is West Africa. And to understand this one, we need to go back about a hundred years, to the coast of Ghana.
-MAYA: In the early twentieth century, in the port cities, local musicians started mixing traditional Ghanaian rhythms with the instruments that sailors and soldiers brought from Europe and the Caribbean. Guitars, trumpets, saxophones. And the result was a style called "highlife".
-MAYA: There's a story about the name. People say it was called highlife because it was played at fancy parties and clubs, where the rich people went. The "high life". Ordinary people would stand outside the fence and listen.
-RAJ: The original free concert.
-MAYA: Exactly. In the nineteen fifties, a bandleader called E. T. Mensah became so famous that people called him the King of Highlife. And highlife spread to Nigeria, and across the whole region.
-MAYA: Then, in the nineteen seventies, in Lagos, a musician called Fela Kuti took highlife, mixed it with American funk and jazz, made the songs much longer, and much more political, and created something he called Afrobeat. Some of his songs are more than twenty minutes long.
-RAJ: That's a whole commute. One song.
-MAYA: One song, the whole way home. And today, the grandchildren of all that music are called Afrobeats, with an "s" at the end. Artists from Nigeria and Ghana are some of the biggest stars on the planet. Their songs are streamed billions of times. In twenty twenty-one, the Nigerian singer Burna Boy won a Grammy. Afrobeats is now a [[global]] sound.
-MAYA: Our third track tonight goes back to the roots. Bright, bouncing guitars, a busy little shaker, and a groove that makes it physically impossible to sit still in your car seat. Please keep your hands on the wheel. I'm [[a big fan of]] this one. It's called "Lagos Sunday".
+# The Bass
+[bgm drive-bed 0.13]
+DANNY: Song number three is all about the bass. And I mean the bass guitar.
+DANNY: Before 1951, if you played bass in a band, you played the double bass. The big one. Taller than a person, made of wood, with a curved body like a giant violin. It sounds wonderful. But it's very hard to carry. Have you ever tried to get a double bass onto a bus? People have written songs about less difficult journeys.
+DANNY: And with a double bass, there are no frets. Frets are the little metal lines across the neck of a guitar. They tell your fingers exactly where each note is. On a double bass, you have to find the notes by feel, which takes years of practice. And when the band gets loud, and you can't hear yourself, you can easily play out of tune.
+DANNY: So in 1951, Leo Fender, yes, him again, the man who couldn't play guitar, made a bass that looked like a guitar. Small, electric, easy to carry, with frets. He called it the Precision Bass, because with the frets, you could play every note [[precisely]] in tune. Within a few years, the electric bass was everywhere. Its [[influence]] on popular music was [[enormous]].
+DANNY: Then, in the late 1960s, a young bass player in California called Larry Graham started playing in a new way. A whole new style [[emerged|emerge]]. He hit the strings with his thumb, and pulled them so they snapped against the neck. Thump, and pop. He said he started doing it because his band didn't have a drummer, so he was trying to play the drum part on his bass. It's called slap bass. And it became the sound of funk.
+DANNY: So here's song number three. Slap bass, a horn section, and a guitar going wah-wah. This is "Backbeat".
 [bgm off]
-[music afro.3 120]
+[music backbeat 120]
 
-# A Message
-[bgm piano.12 0.13]
-MAYA: "Lagos Sunday". I was dancing. Raj was dancing. Raj, you were dancing.
-RAJ: I was adjusting my chair.
-MAYA: Rhythmically.
-MAYA: Let me slow things down for a minute. I want to talk to you directly. Yes, you. The one driving.
-MAYA: Maybe today was a good day. Maybe you got something done, or somebody said something kind to you. If so, wonderful. Hold on to it.
-MAYA: But maybe today was hard. Maybe your boss was difficult, or the train was late, or you made a mistake, and you've been thinking about it all afternoon. Maybe you're [[exhausted]], and you're driving home to a house full of people who need things from you.
-MAYA: Here's something I believe. The drive home is a little gift. It's one of the only times in the day when nobody can reach you. It's a space between work and home where you can just... [[unwind]]. Be nobody. Breathe. Sing badly.
-MAYA: So [[take advantage of]] it. Take the long way home, if you can. Open the window a little. Let the day go out of it.
-RAJ (quiet): That was nice, Maya.
-MAYA: Thank you, Raj.
-RAJ: Can I go home now?
-MAYA: No.
+# A Call
+[sfx ringtone]
+[bgm drive-bed 0.12]
+DANNY: We've got a caller on the line. Hello, you're on Drive Time!
+CALLER: Hello, Danny! My name's Martin, I'm calling from the car, it's hands-free, don't worry, and I'm stuck behind a bus.
+DANNY: Martin, we've all been there. What can we do for you?
+CALLER: You were talking about the piano. I'm a piano tuner. Have been for thirty years. And I just wanted to say, everything you said is right, except you forgot the best bit.
+DANNY: Go on.
+CALLER: A piano is a stringed instrument, yes. But because the strings are hit with hammers, lots of people say it's really a percussion instrument. Like a drum. So technically, every time you play the piano, you're playing two hundred and thirty tiny drums at once.
+DANNY: Martin, that's beautiful. I'm going to tell everyone at parties that I play the drums.
+CALLER: Also, please tell people to tune their pianos. Once a year, minimum. I've got a family to feed.
+DANNY: You heard him. Tune your pianos. Martin, enjoy the bus.
 [bgm off]
 
-# Synthwave
-[bgm synthwave.13 0.14]
-MAYA: Right, the sun is going down, the lights are coming on, and that means it's time for track number four. And this one is what I call proper night-driving music.
-MAYA: It's a style called synthwave. And it's a funny one, because it sounds like the nineteen eighties, but it isn't. Most of it was made in the two thousands and twenty tens, by people who grew up watching eighties films and playing eighties video games, and missed that sound.
-MAYA: So they took the old synthesisers, the big drums with lots of echo, the bright, shiny melodies, and they made new songs that sound like the soundtrack to a film that was never made. A film with a fast car, a city at night, and a hero in sunglasses who never speaks.
-RAJ: That's me. That's my life.
-MAYA: Raj, you drive a small grey hatchback and you wear glasses for reading.
-RAJ: In my head, I'm in the film.
-MAYA: Synthwave got a big boost in twenty eleven, from the film "Drive", which is about, yes, a man who drives at night and doesn't talk much. The soundtrack was full of this sound, and suddenly lots of people wanted more of it.
-MAYA: [[It goes without saying]] that you should not drive like the man in that film. Please. Stay in your lane. Use your indicators. But you can feel like him. Here's "Night Drive Protocol".
+# The Harmonica and the Slide
+[bgm delta-rain 0.12]
+DANNY: Song number four takes us to the Mississippi Delta. That's a wide, flat area of [[farmland]] in the American South, between two rivers, the Mississippi and the Yazoo. And it's the home of one of the most important kinds of music in history. The blues.
+DANNY: The [[origins|origin]] of the blues are in the work songs, spirituals and field hollers of African American [[communities|community]] in the South, in the late 1800s and early 1900s. And it travelled with very cheap, very portable instruments. A second-hand guitar. And a harmonica.
+DANNY: The harmonica, by the way, is a German success story. In 1857, a clockmaker called Matthias Hohner started making harmonicas in a small town in the south of Germany. He made them in large numbers, cheaply, and he sent millions of them to America. They fitted in your pocket. They cost almost nothing. You could play the tune and the chords at the same time. For a poor musician in the Delta, it was perfect.
+DANNY: And then there's the slide guitar. Instead of pressing the strings with your fingers, you slide something hard along them. A knife. A piece of metal. Or the neck of a glass bottle, broken off and smoothed down, and worn on your finger. It makes the guitar cry and moan like a human voice.
+DANNY: There's a famous story from 1903. A bandleader called W. C. Handy was waiting for a train at a little station in Mississippi, late at night. And next to him, a man sat down with a guitar, and played it by pressing a knife against the strings, and sang about where he was going. Handy said it was the weirdest music he had ever heard. He never forgot it. Years later, he became known as the Father of the Blues.
+DANNY: Most blues songs use a pattern called the twelve-bar blues. Twelve bars, three chords, and the same line sung twice before the answer comes. [[Generation]] after generation of musicians learned it. Once you know it, you'll hear it everywhere. In rock and roll. In jazz. In pop. Even in songs you'd never think of.
+DANNY: Here's song number four. Slide guitar, harmonica, and a man with a lot on his mind. This is "Delta Rain".
 [bgm off]
-[music synthwave.4 120]
+[music delta-rain 120]
 
-# Swing
-[bgm jazz.14 0.13]
-MAYA: "Night Drive Protocol". Did you speed up a little bit during that? Be honest. Raj did.
-RAJ: I'm not even in a car.
-MAYA: Next, let's go right back. Way back. New Orleans, in the south of the United States, around the beginning of the twentieth century.
-MAYA: New Orleans was a port city, and a truly [[multicultural]] city. A mix of African, French, Spanish and Caribbean cultures. And in the streets and the dance halls there, a new kind of music was born. Jazz.
-MAYA: If you had to choose one thing that makes jazz sound like jazz, a lot of musicians would say it's the swing. Listen carefully to a jazz drummer. Instead of playing "da-da da-da da-da", perfectly even, they play "daa-da daa-da daa-da". Long, short, long, short. It's like walking with a little bounce in your step.
-RAJ: You know, jazz used to be [[not my cup of tea|it's not my cup of tea]]. Then I learned to listen for the swing.
-MAYA: And now?
-RAJ: Now I walk like a man who's just been paid.
-MAYA: That's exactly it. It's very hard to write down on paper, and very easy to feel. And jazz [[evolved|evolve]] incredibly fast. It changed popular music forever. Almost everything you listen to today has some jazz in its family tree.
-MAYA: So, our fifth track. A walking bass, a piano, a drummer playing the ride cymbal, and a lot of bounce. It's called "Rush Hour Swing". Because why not make the traffic swing a little?
+# The Banjo and the Fiddle
+[bgm kitchen-table 0.12]
+DANNY: The banjo. The happiest-sounding instrument in the world. You can't play a sad song on a banjo. People have tried. It just sounds like a happy song that's a bit tired.
+ROSIE: That's not a fact, Danny.
+DANNY: It's an emotional fact.
+DANNY: Here's a real fact, though, and an important one. The banjo is an African instrument. Enslaved West Africans, brought to the Caribbean and to North America, made instruments like the ones they remembered from home. A long wooden neck, strings, and a round body made from a dried gourd, covered with animal skin. In West Africa today, there are still instruments that look and sound very much like those early banjos. Over time, the banjo spread through America, got a wooden body, more strings, and a metal frame. But its roots are in Africa. It's an important part of African American [[heritage]].
+DANNY: And the fiddle. People often ask me, what's the difference between a fiddle and a violin? And the answer is... nothing. It's the same instrument. Exactly the same. The difference is the music. If you're playing Mozart in a concert hall, it's a violin. If you're playing a dance tune in a barn and people are stamping their feet, it's a fiddle.
+DANNY: Put a banjo and a fiddle together with a guitar, a mandolin and a double bass, and you've got bluegrass. The name comes from a band in the 1940s led by a mandolin player called Bill Monroe. He was from Kentucky, which is known as the Bluegrass State, so he called his band the Blue Grass Boys. And the band gave the name to the whole style.
+DANNY: So here's song number five. Banjo, fiddle, two voices, and a big old kitchen table. This is "Kitchen Table".
 [bgm off]
-[music jazz.5 120]
+[music kitchen-table 120]
 
-# Lo-fi
-[bgm lofi.15 0.13]
-MAYA: "Rush Hour Swing". Beautiful. Okay, we're nearly home. One more song.
-MAYA: And for the last one, I want to finish with a sound that a lot of you probably know, even if you don't know its name. If you've ever studied late at night with headphones on, or tried to concentrate in a noisy office, you might have listened to it.
-MAYA: It's called lo-fi hip hop. Lo-fi means "low fidelity", which is a technical way of saying the sound is deliberately not perfect. A bit soft, a bit fuzzy, with a little crackle in the background, like an old vinyl record.
-MAYA: The beats are slow and relaxed. The chords are warm and jazzy. And there are no words, so it doesn't fight with your thoughts. It helps a lot of people [[concentrate]].
-MAYA: There's a famous channel on YouTube that has been streaming this music twenty-four hours a day, for years. The picture is a cartoon girl, sitting at her desk, writing in a notebook, with headphones on, and a cat by the window. Millions of people around the world have studied with her. She never finishes her homework.
-RAJ: Respect.
-MAYA: And here's something I love. Two of the producers who inspired this whole style were a Japanese musician called Nujabes, and an American producer called J Dilla. They never worked together. They never even met. But you can hear both of them in every one of these songs.
-MAYA: [[Time flies]]. That's our show for tonight. Thank you for spending your drive with me, and with Raj.
-RAJ: And with Raj.
-MAYA: Every time. Whatever's waiting for you at home, I hope it's something good. A hot meal. A cat. A quiet room. A sofa.
-MAYA: Here's our last song. It's called "Last Light on the Ring Road". Drive safely. Goodnight.
+# The Saxophone and the Drums
+[bgm city-lights 0.12]
+DANNY: We're nearly home. Last song. And it's got two stars.
+DANNY: First, the saxophone. It's made of brass. It's shiny. It's loud. So it's a brass instrument, right? Wrong. It's a woodwind instrument. Because, like a clarinet, you play it by blowing past a thin piece of wood called a reed, which vibrates in your mouth. The material doesn't matter. It's how the sound is made.
+DANNY: The saxophone has a very clear birthday. A Belgian instrument maker called Adolphe Sax invented it in the 1840s, and he got a [[patent]] for it in Paris in 1846. He wanted an instrument with the power of brass and the softness of woodwind. He wanted it for military bands and orchestras. He never imagined jazz. Jazz didn't exist yet.
+DANNY: And then the drum kit. One person, sitting down, playing lots of drums at once. That idea is surprisingly new. Before about 1900, in a band, you'd have one person playing the big bass drum, another person playing the snare drum, another on the cymbals. But in small [[theatres|theatre]] and dance halls, there wasn't room, or money, for three drummers.
+DANNY: So drummers started building their own setups, so that one person could play everything. In 1909, a drummer in Chicago called William Ludwig made a bass drum pedal that really worked, so you could play the big drum with your foot while your hands did something else. In the 1920s came the hi-hat, two cymbals you clap together with your other foot. And people called the whole thing a "trap kit". Many people believe "trap" was short for "contraption". Because, honestly, that's what it was. A contraption.
+ROSIE: That's what I call your car.
+DANNY: My car is vintage, Rosie.
+DANNY: So, to take you home. Saxophone, upright bass, brushes on the snare drum, and the lights of the city coming on. This is "City Lights".
 [bgm off]
-[music lofi.6 120]
+[music city-lights 130]
+
+# Goodbye
+[bgm drive-theme 0.14]
+DANNY: That was "City Lights", and that's nearly the end of Drive Time for today.
+DANNY: Six songs, six instruments. A guitar that got louder because nobody could hear it. A piano named "the soft". A bass made by a man who didn't play guitar. A harmonica from a German clockmaker. A banjo that came from Africa. And a drum kit that was basically a contraption.
+DANNY: I think what I love about all of these stories is that every [[innovation]] started as a problem. Somebody couldn't be heard. Somebody couldn't carry something. Somebody couldn't [[afford]] three drummers. And then somebody sat down and said, there must be a better way.
+ROSIE: That's actually quite deep, Danny.
+DANNY: I have my moments, Rosie. Drive safely, everybody. Be kind at roundabouts. And if you've got an old guitar in the cupboard, maybe tonight's the night you take it out.
+[bgm off]

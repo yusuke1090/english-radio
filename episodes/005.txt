@@ -1,177 +1,142 @@
-title: A Day on a Kiwi Dairy Farm (Vlog)
+title: The Endless Plains (Nature Documentary)
 date: 2026-11-05
-description: Sam runs a dairy farm in the Waikato, New Zealand. Come along from the 4 a.m. alarm to the last cow of the day – calves, a rotary shed, a cow in trouble, and a lot of mud.
-voice: SAM = en-NZ-MitchellNeural
-voice: AROHA = en-NZ-MollyNeural +3%
-voice: JOEL = en-PH-JamesNeural
-voice: LILY = en-US-AnaNeural
+description: A nature documentary from Tanzania. One year of the great migration in the Serengeti – a million and a half wildebeest, a baby born on the run, a river full of crocodiles, and the small animals nobody films.
+voice: NARRATOR = en-GB-SoniaNeural -6% -3Hz
+voice: HANNAH = en-US-MichelleNeural
+wordsbgm: words-harp
 
-# 4:15 a.m.
-[sfx buzz]
-SAM (tired): Okay. Okay, I'm up. I'm up.
-SAM (whisper): Morning, everyone. It is... quarter past four. It is dark. It is very, very cold. And I'm whispering because if I wake up my daughter, she won't go back to sleep, and then nobody in this house is having a good day.
-[sfx steps]
-SAM (whisper): Coffee first. Always coffee first. Rule number one on a dairy farm.
-[bgm acoustic.25]
-SAM: Right. Kitchen. I can talk a bit louder now. Welcome back to the channel, if you're new here, kia ora, welcome. My name's Sam. I'm thirty-one, and I'm a dairy farmer in the Waikato, which is in the North Island of New Zealand.
-SAM: So a few people in the comments last week asked me, "Sam, what does a normal day actually look like on a dairy farm?" And I thought, okay, let's do it. One full day. From the alarm to the last cow. No editing out the boring bits. Well. Some editing. Nobody wants to watch me brush my teeth.
-SAM: Bit of background first. We milk about four hundred and twenty cows here. Me and my wife Aroha run the farm together, and we've got one [[full-time]] worker, Joel, who you'll meet in a minute. He's from the Philippines, and he's the best stockman I've ever worked with. Don't tell him I said that. He'll ask for a pay rise.
-SAM: The Waikato is real dairy country. It's green, it's flat, the soil is incredibly [[fertile]], and it rains a lot. Like, a lot. The [[rainfall]] here is great for grass, and grass is the whole business. Our cows eat grass. That's basically it. That's the secret.
-SAM: That's something a lot of people overseas don't know about New Zealand. Here, most cows live outside, all year round. They [[graze]] in the paddocks. In a lot of countries, dairy cows spend most of their lives inside big sheds, eating food that's brought to them. Here, the cows go to the food. It's cheaper, and the cows seem pretty happy about it.
-SAM: Okay, coffee's done. Let's go. Gumboots on.
-[bgm off]
-
-# Getting the Cows In
-[sfx slam]
-[amb rain 0.7]
-SAM: Oh, yep. It's raining. Of course it is. Spring in the Waikato. It's not proper rain, though. It's that fine misty rain that doesn't look like much, but somehow gets inside your jacket, inside your jumper, and into your soul.
-[sfx car]
-SAM: So I'm on the farm bike now. It's a four-wheeler, a quad bike. I've got a headlight on, because it's still pitch black. I'm heading out to the paddock where the cows spent the night, to bring them in for milking.
-SAM: And here's the cool thing. Watch this. Well, you can't really see, it's dark. But trust me. I just open the gate, and I give a little shout, "Come on, girls!" and they just... start walking. By themselves. Towards the shed.
-SAM: Cows love routine. They know exactly what time it is. Some mornings, if I'm five minutes late, they're already standing at the gate, staring at me like I owe them money.
-SAM: There are four hundred of them on this track right now, walking in a long line, in the dark, through the rain. You can hear them. Just that heavy, slow, squelchy walk. I don't know why, but I find it really calming. It's the best part of the day.
-[amb off]
-[bgm off]
-
-# The Shed
-[bgm citypop.26 0.14]
-SAM: Right. Welcome to the cowshed. This is where the magic happens. And by magic, I mean a lot of hard work and a lot of poo.
-JOEL (cheerful): Morning, boss!
-SAM: There he is. Joel, say hi to the internet.
-JOEL: Hello, internet! Please subscribe. Sam needs the money.
-SAM: Thanks, mate. So this is a rotary shed. Imagine a giant round platform, like a slow merry-go-round. It holds fifty cows at once. Each cow walks onto the platform into her own little space, it turns very slowly, and by the time she's gone all the way round, about eight or nine minutes, she's finished milking, and she walks off the other side.
-SAM: My job, or Joel's job, is to stand in one spot and put the milking cups on each cow as she comes past. Four cups, one on each teat. Then the machine does the rest. When the milk stops flowing, the cups come off automatically.
-SAM: It sounds simple. It is simple. You just do it four hundred and twenty times. Twice a day.
-JOEL: Every day.
-SAM: Every day.
-SAM: And the cows all have different personalities, which I promise you is true. Some walk on calmly, like they're going to the office. Some take ages. And then there's number two three seven.
-JOEL (dry): Oh no. Here she comes.
-SAM: Number two three seven is a cow called Karen. We didn't name her Karen. She named herself Karen, through her behaviour. Every single morning, she kicks the cups off. Every morning. It's personal.
-[sfx knock]
-SAM: And... there it is. Thank you, Karen. Lovely to see you too.
-SAM: So where does the milk go? It goes through these pipes into a big steel tank called the vat, where it's cooled down quickly to keep it fresh. And every day, a big milk tanker comes and collects it.
-SAM: Most farmers in New Zealand belong to a [[cooperative]]. So the farmers own the company that buys the milk, together. Most of the milk [[ends up|end up]] overseas. New Zealand is a small country, only about five million people, and we can't drink it all. So it gets turned into milk powder, butter, and cheese, and it gets [[exported|export]] all over the world. There's a decent chance that the milk powder in your supermarket in Asia, or the Middle East, came from a farm a lot like this one.
-JOEL: Maybe even from Karen.
-SAM: Maybe even from Karen. Sorry, everyone.
-[bgm off]
-
-# Joel
-[bgm acoustic.27]
-SAM: While the cows are going round, I'm going to ask Joel a few questions, because people always ask about him in the comments. He's very popular. More popular than me.
-JOEL: It's the hair.
-SAM: It's definitely the hair. So Joel, how did you end up in the Waikato, milking cows with me at five in the morning?
-JOEL: Ah, long story. Back home in the Philippines, I studied [[agriculture]] at university. I worked on a dairy farm near Manila, but it was small, and the pay was not good. Then a friend of mine came to New Zealand to work on a farm, and he said, Joel, come, there's work here, they need people.
-SAM: And that's true. There's a big [[labour shortage]] in farming here. Lots of young Kiwis don't want to do this job. The hours are long, it's early, it's muddy. So a big part of the dairy [[workforce]] in New Zealand comes from overseas. The Philippines especially.
-JOEL: Yes, there are a lot of us. In our town, there's a Filipino church, a Filipino shop, and every Sunday, a big basketball game. Filipinos versus Kiwis.
-SAM: Who wins?
-JOEL: Filipinos. Always.
-SAM: That's true, they're unbelievable. I played once. I didn't touch the ball for forty minutes.
-SAM: What's the hardest part, mate? Honestly.
-JOEL: Honestly? Being far from my family. My mum is still in the Philippines, and my sister. We video call every Sunday. My mum always asks me, "Joel, are you eating? Are you warm?" And I'm standing in the rain in gumboots, and I say, "Yes, Mum. Very warm."
-SAM: And the best part?
-JOEL: The cows. And the boss.
-SAM: Good answer. You're getting that pay rise.
-[bgm off]
-
-# Breakfast
-[bgm kitchen.28 0.14]
-SAM: Seven thirty, milking's done, the shed's washed down, and we are back at the house for breakfast. And this is my favourite person in the whole world.
-LILY (excited): Hi! Hi! Is this the video? Am I in the video?
-SAM: You're in the video. Say hi.
-LILY (excited): Hello everyone! My name is Lily and I'm six and three quarters and I have a calf called Princess Sparkle!
-SAM: She does. We'll meet Princess Sparkle later. And this is Aroha, my wife, who is the actual boss of this farm.
-AROHA (dry): Finally he admits it. On camera.
-SAM: Aroha grew up on a sheep farm in Hawke's Bay, so she knows a lot more about animals than I do. She's the one who does all the numbers. The money, the grass, the breeding.
-AROHA: Somebody has to. Sam's idea of a budget is "we'll be right".
-SAM: And so far, we have been right.
-AROHA: Mostly.
-SAM: Breakfast on a dairy farm is serious business, by the way. You've been working for three hours already, so you're starving. Today it's eggs, toast, and a big pot of porridge. And more coffee.
-LILY: Dad, tell them about the satellite!
-SAM: Oh yes. Good idea. So this is actually really cool. Every few days, a [[satellite]] goes over the farm and takes pictures. And a computer program looks at how green each paddock is, and [[works out|work out]] how much grass is growing in each one.
-AROHA: So instead of walking around every paddock with a measuring stick, which is what my dad did, I can sit here with my porridge and see it all on a map. Which paddocks are ready for the cows, which ones need more time to grow.
-SAM: Farming's changed a lot. My grandad farmed with a notebook and a dog. I farm with an app and a dog.
-AROHA: The dog hasn't changed.
-SAM: The dog never changes. Speaking of which, that's Boss, asleep under the table. He's a huntaway. That's a breed from New Zealand. They're farm dogs that bark to move animals. Very loud. Very useful. Very lazy at breakfast time.
-LILY: Can we go and see Princess Sparkle now?
-SAM: Shoes. Then Princess Sparkle.
-[bgm off]
-
-# The Calf Shed
-[amb birds]
-[bgm acoustic.29]
-SAM: Okay, so it's spring, which means it's calving season. Here in New Zealand, almost all the cows on a farm have their calves at the same time, in late winter and early spring. That's because we want the cows to be milking hardest when the grass is growing fastest. Everything follows the grass.
-SAM: So for about ten weeks, it's mayhem. We've had about four hundred calves born on this farm since July. Some nights I'm out in the paddock at two in the morning with a torch, helping a cow who's having a difficult birth.
-SAM: You do get [[exhausted]]. I won't lie about that. By the end of calving season, everyone on a dairy farm is a bit of a zombie.
-SAM: Anyway. This is the calf shed. And this is where Lily spends most of her life.
-LILY (excited): This is Princess Sparkle! And this is Beyonce! And this is Steve!
-SAM: Lily names all the calves. As you can tell, she has a very broad range of influences.
-LILY: Steve is my favourite boy. He's a bit naughty.
-SAM: The calves get fed milk twice a day from a big feeder with lots of rubber teats on it, and they also start eating a bit of grass and some meal. They grow fast. Princess Sparkle is six weeks old, and she's already heavier than Lily.
-LILY: She's not heavier than you, Dad.
-SAM: Thank you, Lily. Thank you for that.
-[amb off]
-[bgm off]
-
-# Trouble in the Paddock
-[bgm mystery.30 0.15]
-[sfx ringtone]
-SAM: Hang on. That's Joel. Hello, mate?
-JOEL (nervous): Boss, can you come to paddock twelve? One of the new mums is down. She can't get up. I think it's milk fever.
-SAM (serious): On my way.
-[sfx car]
-SAM: Okay, so, this is the not-so-fun side of farming. I'm going to keep filming, but I'll explain as I go.
-SAM: Milk fever is something that can happen to a cow a day or two after she's given birth. She suddenly starts making a huge amount of milk, and milk is full of calcium. So all the calcium in her blood goes into the milk, faster than her body can [[replace]] it. And without enough calcium, her muscles stop working properly. She gets wobbly, and then she lies down, and she can't get up again.
-SAM: If you don't treat it quickly, it's very serious. She could die. But the good news is, if you catch it early, the treatment is simple, and it works fast. Like, really fast. It's honestly one of the most amazing things you'll ever see.
-SAM: Here we are. Okay, there she is. Number four one two. She's lying down, her head's turned round to the side. Classic milk fever. Joel's already got the bag ready.
-JOEL: Calcium's here.
-SAM: So we give her calcium, straight into the vein, slowly. Slowly is really important. Too fast, and it can be dangerous for her heart. So we just... wait. And keep talking to her.
-SAM (quiet): Easy, girl. Easy. Good girl. You're alright.
-[pause 2.0]
-SAM (quiet): Can you hear that? That's her burping. That's a good sign. Her stomach's starting to work again.
-[pause 1.5]
-SAM (excited): And... she's trying... come on, girl... yes! She's up! She's up! Look at that! Ten minutes ago, she couldn't lift her head.
-JOEL (happy): Good girl! Good girl!
-SAM: That never gets old. Seriously. I've been farming my whole life and every time I see that, I want to cry a little bit.
-SAM: Right. We'll keep her close to the shed today, so we can keep an eye on her. And her calf's fine. Her calf is already trying to drink. Brilliant.
-[bgm off]
-
-# Afternoon
-[bgm lofi.31 0.13]
-SAM: Okay, it's the afternoon now, and I wish I could tell you that I had a nice relaxing lunch. I had a sandwich, standing up, in the tractor.
-SAM: After lunch, I fed out some [[silage]]. That's grass that we cut in the summer and store in a big pile under plastic. It's like pickled grass. The cows love it, even though it smells like vinegar and socks.
-SAM: Then I spent an hour moving fences. We use electric tape to divide the paddocks into strips, so the cows only get a fresh strip of grass each time. It means the grass gets eaten evenly, and then it has time to grow back. If you let them into the whole paddock at once, they eat the best bits and walk all over the rest.
-SAM: Then at half past two, guess what? We do it all again. Afternoon milking. Four hundred and twenty cows. Karen kicked the cups off again. Of course she did.
-SAM: While the cows go round, let's do some of your questions from the comments. Joel, you read them out.
-JOEL: Okay. First one. "Do all the cows have names?"
-SAM: Honestly? No. Four hundred and twenty names is a lot. They all have numbers, on a tag in their ear, and in the computer. But maybe fifty of them have names, because they did something memorable. Karen, obviously. There's one called Houdini, because she escapes. There's one called Princess Diana, because she has very nice eyelashes. Lily named that one.
-JOEL: Next question. "Is it true that cows have best friends?"
-SAM: Yes! That's a real thing. There's been research on it. Scientists measured cows' heart rates, and found they were calmer when they were with their favourite companion than with a random cow. And you see it here every day. The same two or three cows always walk in together, stand together in the paddock, lie down together.
-JOEL: Like Karen and number one nine nine.
-SAM: Karen has one friend. One. It's number one nine nine. Nobody knows why. We think they kick things together.
-JOEL: Last one. "What do you do on your day off?"
-SAM: Ha. Day off. That's a good one. Okay, seriously, we do get time off. Joel and I share the weekends, so each of us gets every second weekend free. But during calving, no. Nobody has a day off during calving. Getting a good [[work-life balance]] in farming is really hard. But I'm working on it. Aroha's working on me.
-JOEL: She's working very hard.
-SAM: Thank you, Joel.
-SAM: And the [[milk yield]] this afternoon was really good, actually. The grass is growing well, the cows are happy. That's a good day. That's what a good day looks like for a dairy farmer.
-[bgm off]
-
-# Sunset
+# Opening
 [amb birds 0.5]
-[bgm piano.32]
-SAM: It's about half past six now. Everything's done. The cows are out in their paddock for the night. Lily's in the bath. Aroha's doing the accounts. And I'm sitting on the fence at the top of the farm, which is something I try to do most evenings, even if it's only for five minutes.
-SAM: Can you see that? The sun's going down behind the hills over there. There's mist coming up from the river. The cows are just grazing away. It's so quiet.
-SAM: I want [[to be honest]] with you, before I finish. Because I think a lot of farming videos only show the nice bits. The sunsets and the baby calves.
-SAM: This job is hard. The hours are crazy. You're always tired. You're always watching the weather, and the milk price, and the bank. A lot of farmers struggle with their [[mental health]]. Out here, you can go days without seeing anyone outside your family. And farmers are famously bad at talking about how they feel. We just say "she'll be right", and keep going, even when she won't be right.
-SAM: A couple of years ago, I had a really bad year. Drought in the summer, then a flood in the winter, then the milk price dropped. I wasn't sleeping. I was snapping at Aroha. I was close to [[burnout]], to be honest. And it was Aroha who made me go and talk to someone. Best thing I ever did.
-SAM: So if you're a farmer watching this, or honestly, anyone who works crazy hours, and you're struggling, please talk to someone. A friend. A doctor. Anyone. It's not weak. It's smart.
-SAM: Okay. Sorry. Got a bit serious there.
-[pause 0.8]
-SAM: But here's the other side. Today, I watched a cow who couldn't lift her head get up and walk. I watched my daughter teach a calf called Steve to drink. I watched four hundred cows walk to the shed in the dark like a big, slow, muddy family. I ate breakfast with the people I love. And now I'm watching the sun go down over land that I [[look after]].
-SAM: Not many people get to do that. I'm [[grateful]] for it. Every day. Well. Most days. Not at quarter past four in the morning. But by sunset, definitely.
-SAM: Right. That's a day on a Kiwi dairy farm. If you made it this far, cheers. Thank you for hanging out. Leave a comment if you've got questions, and I'll answer them next week.
-SAM: Now, I'm going to go inside, eat a very large dinner, and be asleep by eight thirty. Because guess what time the alarm goes off tomorrow?
-LILY (shout): Quarter past four!
-SAM: Quarter past four. See you next time. Ka kite.
+NARRATOR (calm): Before the sun comes up, the [[plain]] is silent. Then, far away, a single sound. A low, nasal call, like a cow with a cold.
+NARRATOR (calm): Then another. And another. And then, as the light spreads across the grass, you realise the sound is coming from everywhere. From the north, from the south, from the horizon in every direction.
+NARRATOR (calm): It's coming from more than a million animals, all waking up at once.
 [amb off]
+[music serengeti 22]
+
+# The Endless Plains
+[bgm savanna-dawn 0.13]
+NARRATOR: This is the Serengeti, in northern Tanzania, in East Africa. The name comes from the language of the Maasai people, who have lived here for centuries with their cattle. In their language, "siringet" means something like "the place where the land runs on forever". And when you stand here, you understand why. Grass, and more grass, under an [[enormous]] sky, all the way to the edge of the world.
+NARRATOR: Serengeti [[National Park]] was created in 1951. It covers almost fifteen thousand square kilometres. That's bigger than some countries. In 1981, it was named a World [[Heritage Site]]. And together with the land around it, including the Maasai Mara in Kenya to the north, it forms one of the largest and most famous wildlife systems on the planet.
+NARRATOR: But it's not famous because of its size. It's famous because of what happens here every single year. The greatest movement of land animals on Earth.
+NARRATOR: The great migration.
 [bgm off]
-[music acoustic.33 14]
+
+# The Travellers
+[bgm plains-guitar 0.12]
+NARRATOR: The stars of this journey are not the lions. They're not the elephants. They're an animal that most people find a little bit ridiculous.
+NARRATOR: The wildebeest. Also called the gnu. It has the head of a cow, a long face, a beard, curved horns, a mane like a horse, and thin legs that look like they were borrowed from a different animal. Early European visitors [[described|describe]] it as an animal built from spare parts.
+NARRATOR: But don't laugh too much. Because there are around one and a half million of them here. And they are walking in a giant circle, through Tanzania and Kenya and back again, following the rain. Hundreds of kilometres every year. Their whole lives.
+NARRATOR: They don't travel alone. Hundreds of thousands of zebras come with them. And gazelles. And, never far behind, everything that wants to eat them.
+NARRATOR: Dr Hannah Moss is an ecologist from Colorado. She has spent eleven years studying the migration.
+HANNAH: People always ask me, why do they move? And the simple answer is: grass. A wildebeest eats a lot of grass, and so do a million of its friends. No area of land can feed that many animals for very long. So they keep moving. They follow the rain, because the rain makes new grass grow.
+HANNAH: And the interesting thing is, the zebras and the wildebeest aren't really [[competing|compete]]. They're working together, without knowing it. The zebras like the tall, tough tops of the grass. They go first and eat those. That opens up the shorter, softer grass underneath, which is exactly what the wildebeest like. Then the gazelles come along afterwards and eat the tiny new shoots that are left. It's like three guests at one dinner, and each of them only likes one course.
+[bgm off]
+
+# January: The Nursery
+[bgm savanna-dawn 0.12]
+NARRATOR: Our year begins in January, in the far south of the Serengeti. The short rains have fallen, and the southern plains have turned bright green.
+NARRATOR: These plains are special. Long ago, the [[volcanoes|volcano]] in the highlands nearby covered this area in ash. That ash made the soil rich in minerals. And so the grass that grows here is full of the [[nutrients|nutrient]] a mother needs to make milk.
+NARRATOR: That's why the herds come here now. Because this is the nursery.
+NARRATOR: In just a few weeks, around February, hundreds of thousands of wildebeest calves are born. Most of them in the same short period. It's an extraordinary sight. On a single morning, you might see thousands of newborn calves standing on the grass, still wet, with legs that don't quite work yet.
+HANNAH: The timing is everything. If you're a lion or a hyena, you can only eat so much. So if all the calves are born at once, there are simply too many for the [[predators|predator]] to catch. Most of them survive, just because they're part of a crowd. Scientists call it "predator swamping". You flood the market.
+NARRATOR: A wildebeest calf has no time to rest. Within minutes of being born, it's trying to stand. It falls. It tries again. It falls again. And within a few minutes more, it's standing on its own four legs, beside its mother. Soon after that, it can run.
+NARRATOR: It has to. Because the herd will not wait.
+[bgm off]
+[pause 0.8]
+
+# The Hunters
+[bgm river-crossing 0.11]
+NARRATOR: Out on the plain, a cheetah is watching. The fastest land animal on Earth, capable of reaching more than a hundred kilometres an hour in a few seconds. But only for a short distance. A cheetah's chase is usually over in less than a minute. If it doesn't catch its prey quickly, it has to stop, [[exhausted]], to cool down.
+NARRATOR: The cheetah picks a calf at the edge of the herd. It walks, low and slow. Then it runs.
+NARRATOR: The mother turns. The calf turns with her. The herd moves like one body, swinging away across the grass.
+NARRATOR: And the cheetah stops, breathing hard, with nothing.
+NARRATOR: Not today.
+[bgm off]
+[bgm plains-guitar 0.12]
+HANNAH: Can I say something in defence of the hyena?
+NARRATOR: Please do.
+HANNAH: Everybody hates the hyena. In films, they're always the bad guys, sneaking around and stealing food from lions. But spotted hyenas are excellent hunters. They catch most of their own food. They live in big, [[complicated]] family groups, and the females are in charge. They're very intelligent. And here's a fact that surprises everyone. Hyenas look like dogs, but they're actually more closely related to cats.
+NARRATOR: To cats?
+HANNAH: To cats. And mongooses. I tell my students: never judge an animal by its face.
+[bgm off]
+
+# The Small Things
+[bgm plains-guitar 0.12]
+NARRATOR: A million and a half animals produce a lot of food. And they also produce a lot of the opposite of food.
+NARRATOR: Which is good news for the dung beetle.
+NARRATOR: Dung beetles are the cleaners of the Serengeti. They find fresh animal droppings, roll them into a ball, sometimes much bigger than themselves, and push it away to bury it. They lay their eggs in it, and their young eat it. Without them, the plains would be buried in waste.
+HANNAH: And my favourite fact in the whole of biology is about dung beetles. Once a beetle has made its ball, it needs to roll it away in a straight line, as fast as possible, before other beetles steal it. A few years ago, scientists discovered that some dung beetles in Africa use the light of the Milky Way to keep going straight. At night. They look up at the stars, and they navigate. A beetle. Pushing poo. Using the galaxy.
+NARRATOR: And high above the beetles, there are the vultures, circling on the warm air. They're the other cleaners. A group of vultures can clean a carcass down to the bones in less than an hour.
+NARRATOR: One kind of African vulture holds a remarkable record. In 1973, one was hit by a plane over West Africa, more than eleven thousand metres above the ground. That's higher than Mount Everest, and it's [[the highest]] any bird is known to have flown.
+[bgm off]
+
+# The Crater
+[bgm serengeti 0.11]
+NARRATOR: To the east of the plains is one of the great natural wonders of Africa. The Ngorongoro Crater.
+NARRATOR: Two or three million years ago, there was a huge volcano here. Some scientists believe it may once have been as tall as Kilimanjaro. Then it erupted, and collapsed in on itself, leaving a giant bowl in the ground. That kind of bowl is called a caldera. Ngorongoro is around twenty kilometres across and six hundred metres deep. It's the largest unbroken caldera in the world that isn't filled with water.
+NARRATOR: Inside the bowl, on its flat green floor, there's a whole world. A lake, swamps, forests, [[grassland]]. And around twenty-five thousand large animals, including lions, elephants, buffaloes, hippos, and the very rare black rhino. Many of them never leave. Why would they? They have everything they need.
+HANNAH: It's like a natural zoo, except nobody built the walls.
+[bgm off]
+
+# The Giants
+[bgm plains-guitar 0.12]
+NARRATOR: Not every animal on the plains is on the move. Some of them stay. And some of them are very, very big.
+NARRATOR: The African elephant is the largest animal on land. A large male can weigh six tonnes, and an elephant can eat more than a hundred kilos of plants every day. Grass, leaves, bark, fruit. And it spends most of its waking hours eating.
+NARRATOR: Elephant families are led by the oldest female, the matriarch. She remembers where the water is in a dry year, which paths are safe, and which places to avoid. In a drought, her memory can be the difference between life and death for the whole family.
+HANNAH: And elephants talk to each other in ways we can't hear. They make very low rumbling sounds, lower than the human ear can detect. Those sounds can travel for several kilometres. Some researchers think elephants may even feel those vibrations through the ground, through their feet. So an elephant family can stay in touch with another family far across the plain, without ever seeing them.
+NARRATOR: And then there's the giraffe. The tallest animal on Earth. A male can be more than five metres tall. And yet, here's a surprising fact. A giraffe's neck has exactly the same number of bones as yours. Seven. Each bone is just much, much longer.
+NARRATOR: To push blood all the way up that neck to its brain, a giraffe needs a very powerful heart, and very high blood pressure. And when it bends down to drink, special valves in its neck stop too much blood rushing to its head.
+HANNAH: People ask me about giraffes sleeping. In the wild, they seem to sleep very little, often in short naps, sometimes standing up. When you're that tall and that slow to get up, lying down is dangerous. So you don't do it often.
+NARRATOR: You may have heard of the "Big Five". Lion, leopard, elephant, rhino and buffalo. Today, safari companies use the phrase as a kind of checklist. But the name actually comes from the days of big game hunting. These were the five animals that hunters considered the most dangerous to hunt on foot. Today, almost all visitors come here to shoot them only with cameras. Which is much better for everyone. Especially the animals.
+[bgm off]
+
+# May: The Long Walk
+[amb wind 0.4]
+[bgm plains-guitar 0.12]
+NARRATOR: By May, the long rains are ending. The southern plains begin to dry out, and turn from green to gold, and then to brown. The grass is finished.
+NARRATOR: And the herds begin to walk.
+NARRATOR: They move north and west, in long lines, sometimes many kilometres long. From the air, they look like ants following a path. Thousands of animals, walking one behind the other, along the same narrow tracks their parents and grandparents used.
+HANNAH: Nobody knows for certain how they decide where to go. Some scientists think they can smell rain, or hear thunder from far away. Some think the zebras, which have very good memories, lead the way, and the wildebeest follow. Probably it's a mix. What's amazing is that they get it right, more or less, every single year.
+NARRATOR: Along the way, they pass the kopjes. These are [[islands|island]] of [[ancient]] granite rock, sticking up out of the flat plain, like the backs of sleeping giants. The rock is incredibly old, far older than the plains around it. Lions love them. From the top, a lion can see for miles. And in the cracks in the rocks, there's shade, and water, and a place to hide the cubs.
+[sfx thunder]
+NARRATOR: And then, in the distance, the sky turns dark. Thunder. The herd lifts its heads. And every animal on the plain turns towards the storm.
+[bgm off]
+[amb off]
+
+# July: The River
+[amb waves 0.3]
+[bgm river-crossing 0.12]
+NARRATOR: By July and August, the herds have reached the far north of the Serengeti, near the border with Kenya. And here, they face the most dangerous moment of the whole journey.
+NARRATOR: The Mara River.
+NARRATOR: On the other side is fresh grass. Lots of it. But to get there, they must cross. The banks are steep. The water is fast, and brown. And in the water, waiting, there are crocodiles. Nile crocodiles, some of them five metres long.
+NARRATOR: The wildebeest gather at the edge. Hundreds, then thousands. They push forward. They step back. They push forward again. Sometimes they wait for hours. Sometimes for days.
+HANNAH: You can feel the tension. It's almost unbearable. Nobody wants to go first. And then, suddenly, one animal jumps. And the moment one goes, they all go.
+NARRATOR: And then the river is full. Animals jumping, swimming, climbing, pushing. The [[noise]] is incredible. The crocodiles move in.
+NARRATOR: Most of the wildebeest make it across. Some don't. The current takes some. The crocodiles take others. It's hard to watch.
+NARRATOR: But for the crocodiles, this is the most important time of the year. A large crocodile can eat a huge meal and then go for months without eating again. For them, the migration is like a supermarket that's only open for a few weeks a year.
+[bgm off]
+[amb off]
+[pause 0.8]
+
+# Why It Matters
+[bgm savanna-dawn 0.12]
+NARRATOR: All of this, the births, the hunts, the crossings, depends on one simple thing. Space.
+NARRATOR: The migration only works because the animals can move freely, across hundreds of kilometres, without fences, roads or farms in the way. Around the world, many great animal migrations have already disappeared, because the land they needed was cut into pieces.
+HANNAH: People sometimes ask me if the migration is in danger. And the [[honest]] answer is: it's under pressure. The human [[population]] around the park is growing. People need land, and water, and roads. [[Climate change]] is making the rains less predictable. But Tanzania has protected an enormous amount of this land, for decades. That's not a small thing. It's one of the reasons the migration still exists at all.
+HANNAH: And the local [[communities|community]] matter enormously. The Maasai have lived alongside these animals for hundreds of years. If the people who live here [[benefit]] from the wildlife, from [[tourism]], from jobs, then the wildlife has a future. If they don't, it won't.
+[bgm off]
+
+# November: Home
+[bgm serengeti 0.12]
+NARRATOR: By October, the grass in the north is eaten. And far to the south, the short rains are beginning again.
+NARRATOR: So the herds turn around.
+NARRATOR: They walk back. Through the woodlands. Past the kopjes. Back across the plains. By December, they're in the south again, on the green grass that grew from the volcanic ash. And soon, the calves that were born in February will be adults. And the first calves of the new year will be born.
+NARRATOR: And the circle begins again. As it has, as far as anyone knows, for a very, very long time.
+HANNAH: People think the migration has a beginning and an end. It doesn't. There's no starting line. There's no finish. It's just a circle, going round and round, following the rain. I've been watching it for eleven years. And every year, when they come back, I still cry a little bit. Don't tell anyone.
+[bgm off]
+[amb birds 0.5]
+[pause 0.8]
+NARRATOR (calm): Evening on the endless plains. The light turns orange. A thousand wildebeest stand in the long shadows. Somewhere, a lion yawns.
+NARRATOR (calm): And tomorrow, before the sun comes up, they'll start walking again.
+[amb off]
+[music serengeti 16]

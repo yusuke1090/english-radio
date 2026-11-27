@@ -15,7 +15,9 @@
 
 最初の準備: `python3 -m venv .venv && .venv/bin/pip install edge-tts imageio-ffmpeg mutagen numpy scipy`
 
-曲の準備: ACE-Step 1.5 を `~/.local/share/ace-step-1.5` に入れて（`git clone https://github.com/ace-step/ACE-Step-1.5` → `uv sync`）、`tools/songs.sh` でまだない曲を `audio/songs/` に作る（曲を作り直すときは名前をつける。`tools/tags.sh` で、できた曲に何の音が聞こえるか（AudioSet の分類モデル AST）と「電子音らしさ」を出す。0.10 を超える曲や曲調がずれた曲は、説明を具体的にして作り直す。説明に「no synthesizers」のような打ち消しを書くと逆に電子音になる）。PC のメモリが15GBなので、優先度を下げ、メモリを5GBまでにして動かす（そのまま動かすと VS Code が落ちた）。歌のある曲は歌なし版（`-inst`）も作り、声の後ろではそちらを使う
+重い処理（build.py・songs.py・tags.py）は、tools/light.py で自分を動かし直し、優先度を最低にしてメモリを5GBまでにする（メモリ15GBのこの PC で VS Code が落ちたため）。
+
+曲の準備: ACE-Step 1.5 を `~/.local/share/ace-step-1.5` に入れて（`git clone https://github.com/ace-step/ACE-Step-1.5` → `uv sync`）、`~/.local/share/ace-step-1.5/.venv/bin/python tools/songs.py` でまだない曲を `audio/songs/` に作る（曲を作り直すときは名前をつける）。`~/.local/share/ace-step-1.5/.venv/bin/python tools/tags.py` で、できた曲に何の音が聞こえるか（AudioSet の分類モデル AST）と「電子音らしさ」を出す。0.10 を超える曲や曲調がずれた曲は、説明を具体的にして作り直す（説明に「no synthesizers」のような打ち消しを書くと逆に電子音になる）。歌のある曲は歌なし版（`-inst`）も作り、声の後ろではそちらを使う
 
 ## 台本の形
 

@@ -15,6 +15,8 @@ import sys
 import zlib
 from pathlib import Path
 
+import light
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "audio" / "songs"
 ACE = Path.home() / ".local/share/ace-step-1.5"
@@ -705,6 +707,7 @@ def generate(want):
 
 
 def main():
+    light.ensure()  # 優先度を下げ、メモリを5GBまでにして動かし直す（VS Code が落ちないように）
     args = sys.argv[1:]
     if args[:1] == ["--check"]:
         sys.path.insert(0, str(ACE))

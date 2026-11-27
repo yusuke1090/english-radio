@@ -27,6 +27,7 @@ from mutagen.mp3 import MP3
 from scipy import ndimage
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
+import light  # noqa: E402
 import music  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -365,6 +366,7 @@ def write_feed(eps):
 
 
 def main():
+    light.ensure()  # 優先度を下げ、メモリを5GBまでにして動かし直す（VS Code が落ちないように）
     ap = argparse.ArgumentParser()
     ap.add_argument("--local", action="store_true", help="Release に上げない")
     ap.add_argument("--only", type=int, help="この回だけ作る（episodes.json は書かない）")

@@ -16,6 +16,7 @@ import torch
 import torchaudio
 from transformers import ASTFeatureExtractor, ASTForAudioClassification
 
+import light
 import songs
 
 MODEL = "MIT/ast-finetuned-audioset-10-10-0.4593"
@@ -32,6 +33,7 @@ def load(path, sr=16000):
 
 
 def main():
+    light.ensure()  # 優先度を下げ、メモリを5GBまでにして動かし直す（VS Code が落ちないように）
     names = sys.argv[1:] or [n for n in songs.all_files() if songs.path(n).exists()]
     fe = ASTFeatureExtractor.from_pretrained(MODEL)
     model = ASTForAudioClassification.from_pretrained(MODEL).to("cuda").eval()
